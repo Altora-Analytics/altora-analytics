@@ -1,4 +1,10 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-11-28,Aviron Bayonnais,Castres Olympique,0.726,,W
+2026-11-28,Bordeaux Begles,Montpellier,0.651,0.664,W
+2026-11-28,Stade Toulousain,Lyon,0.540,,L
+2026-11-28,Racing 92,Section Paloise,0.551,,W
+2026-11-28,Stade Rochelais,USA Perpignan,0.865,,W
+2026-11-28,Stade Francais Paris,Vannes,0.792,0.919,VOID
 2026-11-27,Agen,Beziers,0.893,0.898,W
 2026-11-27,Colomiers,Nevers,0.912,0.914,W
 2026-11-27,Provence Rugby,Montauban,0.941,0.890,W
