@@ -1,7 +1,43 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-11-30,Nikita Belozertsev,Nino Ehrenschneider,0.617,0.636,W
+2026-11-30,Sebastian Sorger,Tomas Lanik,0.939,0.894,W
+2026-11-30,Duncan Chan,Andrej Martin,0.732,0.710,W
+2026-11-30,Filip Misolic,George Lazarov,0.776,0.773,W
+2026-11-30,Yanaki Milev,Aaron Funk,0.790,0.768,W
+2026-11-30,Milos Karol,Lukas Pokorny,0.574,0.570,W
+2026-11-30,Anna-Lena Friedsam,Lisa Pigato,0.545,0.540,L
 2026-11-30,Rares Teodor Pieleanu,Joshua Charlton,0.556,0.559,W
+2026-11-30,Imanol Lopez Morillo,Jacopo Bilardo,0.707,0.673,L
 2026-11-30,Wojciech Marek,Jannik Maute,0.530,0.543,W
+2026-11-30,Miles Jones,Matteo Fondriest,0.899,0.858,W
+2026-11-30,Josip Simundza,Dominik Recek,0.601,0.600,L
+2026-11-30,Gavin Young,Brian Bozemoj,0.831,0.806,W
+2026-11-30,Martin Borisiouk,Michael Vrbensky,0.521,0.530,L
+2026-11-30,Joshua Sheehy,Ben Jones,0.628,0.623,W
+2026-11-30,Cem Ilkel,Viktor Frydrych,0.731,0.712,W
+2026-11-30,Egor Agafonov,Samir Hamza Reguig,0.606,0.588,L
+2026-11-30,Kacper Szymkowiak,Christopher Papa,0.823,0.780,W
+2026-11-30,Mario Gonzalez Fernande,Luka Talan Lopatic,0.649,0.636,L
+2026-11-30,Alec Beckley,Faris Zakaria,0.551,0.551,L
+2026-11-30,Lorenzo Rottoli,Vladislav Melnic,0.714,0.680,W
+2026-11-30,Maxim Zhukov,Filippo Francesco Garbe,0.803,0.756,W
+2026-11-30,Oliver Okonkwo,Niklas Guttau,0.553,0.565,L
+2026-11-30,Anton Chekhov,Marwan Ehab,0.621,0.604,L
+2026-11-30,Ivan Dreycopp,Milledge Cossu,0.878,0.861,W
+2026-11-30,Luciano Emanuel Ambrogi,Brandon Perez,0.883,0.822,W
+2026-11-30,Michael Savano,Alexandr Tiutchenko,0.717,0.707,W
+2026-11-30,Stepan Baum,John Sperle,0.567,0.577,W
+2026-11-30,Tomas Farjat,Gray Voelzke,0.802,0.768,W
+2026-11-30,Adhithya Ganesan,Nicolas Hollender,0.971,0.914,W
+2026-11-30,Diego Fernandez Flores,Wilson Leite,0.548,0.557,W
+2026-11-30,Axel Nefve,Matias Olivero,0.953,0.907,W
+2026-11-30,Lorenzo Claverie,Alexander Bernard,0.714,0.681,W
+2026-11-30,Patricia Goina,Maria Rentoumi,0.882,0.870,W
+2026-11-30,Felitsata Dorofeeva-rybas,Polina Leykina,0.951,0.936,W
+2026-11-30,Marta Lombardini,Gina Dittmann,0.827,0.814,L
+2026-11-30,Elena Korokozidi,Bianca Barbulescu,0.762,0.752,W
 2026-11-30,Matteo Sciahbasi,Vardan Manukyan,0.738,0.716,VOID
+2026-11-30,Alessio Vasquez,Boris Arias,0.790,0.768,VOID
 2026-11-29,Tristan Schoolkate,Dane Sweeny,0.510,0.519,L
 2026-11-29,Katie Swan,Emerson Jones,0.539,0.560,W
 2026-11-29,Hayato Matsuoka,Masamichi Imamura,0.613,0.597,L
