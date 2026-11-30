@@ -1,4 +1,10 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-11-30,liquid,mibr,0.506,0.508,L
+2026-11-30,themongolz,astralis,0.571,0.622,L
+2026-11-30,flyquest,eternal fire,0.619,0.422,W
+2026-11-30,natus vincere,ninjas in pyjamas,0.678,0.696,L
+2026-11-30,nemiga,1win,0.614,0.597,L
+2026-11-30,parivision,100 thieves,0.503,0.522,L
 2026-11-29,nemiga,100 thieves,0.559,0.546,W
 2026-11-29,ninjas in pyjamas,mibr,0.529,0.555,W
 2026-11-29,natus vincere,liquid,0.758,0.673,W
