@@ -1,10 +1,64 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-01,Mees Rottgering,Juan Cruz Martin Manzan,0.753,0.747,W
+2026-12-01,Oleksii Krutykh,Federico Arnaboldi,0.794,0.767,W
+2026-12-01,Georgii Kravchenko,Ryan Peniston,0.543,0.562,L
+2026-12-01,Lucio Ratti,Benjamin Torrealba,0.802,0.799,W
+2026-12-01,Bruno Fernandez,Ryan Dickerson,0.523,0.539,L
+2026-12-01,Stefan Kozlov,Johan Nikles,0.673,0.672,W
+2026-12-01,Alafia Ayeni,Paulo Andre Saraiva Dos,0.728,0.694,L
+2026-12-01,Facundo Mena,Matteo Covato,0.902,0.882,W
+2026-12-01,Leo Raquillet,Bruno Pujol Navarro,0.826,0.778,W
+2026-12-01,Benjamin Pietri,Tomas Curras Abasolo,0.769,0.752,W
+2026-12-01,Radu Mihai Papoe,Sergey Fomin,0.697,0.685,L
+2026-12-01,Luca Castagnola,Ioannis Kountourakis,0.706,0.671,W
+2026-12-01,Michael Geerts,Jacopo Vasami,0.572,0.567,W
+2026-12-01,Andres Martin,Alexander Vasilev,0.816,0.808,L
+2026-12-01,Pierluigi Basile,Nikita Mashtakov,0.744,0.727,W
+2026-12-01,Philip Henning,Petros Tsitsipas,0.929,0.906,W
+2026-12-01,Ioannis Xilas,Yaroslav Demin,0.528,0.528,W
+2026-12-01,Benito Sanchez Martinez,Aleksandre Bakshi,0.886,0.851,W
+2026-12-01,Kalin Ivanovski,Denis Yevseyev,0.514,0.506,W
+2026-12-01,Kilian Feldbausch,Tuncay Duran,0.753,0.731,W
+2026-12-01,Niels Visker,Daniel De Jonge,0.627,0.640,L
 2026-12-01,Petr Bar Biryukov,Viktor Durasovic,0.508,0.534,L
+2026-12-01,Matyas Cerny,Yurii Dzhavakian,0.624,0.636,W
+2026-12-01,Paul Jubb,Adrian Oetzbach,0.835,0.782,L
+2026-12-01,Giles Hussey,Wojciech Marek,0.708,0.688,W
+2026-12-01,Jelle Sels,Samir Hamza Reguig,0.679,0.645,W
 2026-12-01,Peter Makk,Matteo Sciahbasi,0.751,0.735,W
+2026-12-01,Kacper Szymkowiak,Leo Borg,0.535,0.554,L
+2026-12-01,Iván Marrero Curbelo,Marwan Ehab,0.810,0.777,L
+2026-12-01,Oskari Paldanius,Ivan Ivanov,0.503,0.528,L
+2026-12-01,Gavin Young,John Sperle,0.800,0.783,W
+2026-12-01,Mika Petkovic,Michael Vrbensky,0.581,0.574,L
 2026-12-01,Radu Albot,Cem Ilkel,0.531,0.542,W
+2026-12-01,Mia Chudejova,Noa Krznaric Uygungul,0.605,0.590,L
+2026-12-01,Federica Urgesi,Vittoria Paganetti,0.806,0.796,W
+2026-12-01,Dimitris Sakellaridis,Pavlos Tsitsipas,0.737,0.719,L
+2026-12-01,Kai Wehnelt,Louis Wessels,0.535,0.550,W
+2026-12-01,Calvin Hemery,Kenta   Miyoshi,0.528,0.540,L
+2026-12-01,Lui Maxted,Cannon Kingsley,0.600,0.598,W
+2026-12-01,Max Wiskandt,Dominik Recek,0.729,0.702,W
+2026-12-01,Petr Brunclik,Michael Savano,0.824,0.773,W
+2026-12-01,Vadym Ursu,Stepan Baum,0.529,0.539,W
 2026-12-01,Aidan Mchugh,Rares Teodor Pieleanu,0.741,0.722,W
+2026-12-01,Patrick Schoen,Luka Talan Lopatic,0.824,0.793,L
+2026-12-01,Thomas Faurel,Niklas Guttau,0.868,0.855,W
+2026-12-01,Gabi Adrian Boitan,Lorenzo Rottoli,0.690,0.667,L
+2026-12-01,Daniel Rincon,Joshua Sheehy,0.863,0.848,W
 2026-12-01,Lucie Petruzelova,Hanna Bougouffa,0.828,0.816,W
 2026-12-01,Carolina Kuhl,Aneta Kucmova,0.615,0.611,L
+2026-12-01,Ilinca Sagmar,Viktoria Veleva,0.705,0.694,W
+2026-12-01,Dayeon Back,Paula Cembranos,0.817,0.798,L
+2026-12-01,Anastasija Cvetkovic,Marianna Argyrokastriti,0.695,0.699,W
+2026-12-01,Ariana Arseneault,Ekaterina Kazionova,0.696,0.678,W
+2026-12-01,Matilde Paoletti,Enola Chiesa,0.800,0.785,W
+2026-12-01,Katerina Mandelikova,Sofia Shapatava,0.585,0.594,L
+2026-12-01,Aneta Laboutkova,Noemi Maines,0.737,0.719,W
+2026-12-01,Alessandra Mazzola,Carlotta Moccia,0.687,0.682,W
+2026-12-01,Luciano Emanuel Ambrogi,Samuel Heredia,0.690,0.668,L
+2026-12-01,Ivan Dreycopp,Bautista De La Pena,0.797,0.777,W
+2026-12-01,Gonzalo Villanueva,Federico Aguilar Cardoz,0.688,0.677,W
 2026-12-01,Johannus Monday,Oleg Prihodko,0.652,0.653,VOID
 2026-12-01,Alexander Binda,Maxim Zhukov,0.605,0.605,VOID
 2026-12-01,Ekaterina Perelygina,Beatrice Ricci,0.772,0.756,VOID
