@@ -6,7 +6,13 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-01,Bruno Fernandez,Ryan Dickerson,0.523,0.539,L
 2026-12-01,Stefan Kozlov,Johan Nikles,0.673,0.672,W
 2026-12-01,Alafia Ayeni,Paulo Andre Saraiva Dos,0.728,0.694,L
+2026-12-01,Federico Agustin Gomez,Joao Victor Couto Loure,0.737,0.733,W
 2026-12-01,Facundo Mena,Matteo Covato,0.902,0.882,W
+2026-12-01,Miguel Tobon,Juan Sebastian Osorio,0.827,0.812,W
+2026-12-01,Radu David Turcanu,Andrey Chepelev,0.536,0.544,W
+2026-12-01,Felipe Meligeni Alves,Juan Sebastian Gomez,0.887,0.866,W
+2026-12-01,Igor Marcondes,Thomas Fancutt,0.819,0.804,W
+2026-12-01,Valerio Aboian,Mateus Alves,0.543,0.557,W
 2026-12-01,Leo Raquillet,Bruno Pujol Navarro,0.826,0.778,W
 2026-12-01,Benjamin Pietri,Tomas Curras Abasolo,0.769,0.752,W
 2026-12-01,Radu Mihai Papoe,Sergey Fomin,0.697,0.685,L
@@ -23,6 +29,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-01,Petr Bar Biryukov,Viktor Durasovic,0.508,0.534,L
 2026-12-01,Matyas Cerny,Yurii Dzhavakian,0.624,0.636,W
 2026-12-01,Paul Jubb,Adrian Oetzbach,0.835,0.782,L
+2026-12-01,Nicolas Kicker,Benjamin perez,0.913,0.893,W
 2026-12-01,Giles Hussey,Wojciech Marek,0.708,0.688,W
 2026-12-01,Jelle Sels,Samir Hamza Reguig,0.679,0.645,W
 2026-12-01,Peter Makk,Matteo Sciahbasi,0.751,0.735,W
@@ -38,6 +45,9 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-01,Kai Wehnelt,Louis Wessels,0.535,0.550,W
 2026-12-01,Calvin Hemery,Kenta   Miyoshi,0.528,0.540,L
 2026-12-01,Lui Maxted,Cannon Kingsley,0.600,0.598,W
+2026-12-01,Oceane Dodin,Alice Tubello,0.607,0.622,W
+2026-12-01,Clara Burel,Clervie Ngounoue,0.769,0.762,W
+2026-12-01,Despina Papamichail,Miriana Tona,0.764,0.720,L
 2026-12-01,Max Wiskandt,Dominik Recek,0.729,0.702,W
 2026-12-01,Petr Brunclik,Michael Savano,0.824,0.773,W
 2026-12-01,Vadym Ursu,Stepan Baum,0.529,0.539,W
@@ -56,9 +66,13 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-01,Katerina Mandelikova,Sofia Shapatava,0.585,0.594,L
 2026-12-01,Aneta Laboutkova,Noemi Maines,0.737,0.719,W
 2026-12-01,Alessandra Mazzola,Carlotta Moccia,0.687,0.682,W
+2026-12-01,Celia Cervino Ruiz,Francesca Gandolfi,0.665,0.671,L
+2026-12-01,Pedro Sakamoto,Sergio Luis Hernandez R,0.731,0.712,L
 2026-12-01,Luciano Emanuel Ambrogi,Samuel Heredia,0.690,0.668,L
+2026-12-01,Franco Agamenone,Adhithya Ganesan,0.639,0.625,W
 2026-12-01,Ivan Dreycopp,Bautista De La Pena,0.797,0.777,W
 2026-12-01,Gonzalo Villanueva,Federico Aguilar Cardoz,0.688,0.677,W
+2026-12-01,Rachel Gailis,Carson Tanguilig,0.595,0.606,L
 2026-12-01,Johannus Monday,Oleg Prihodko,0.652,0.653,VOID
 2026-12-01,Alexander Binda,Maxim Zhukov,0.605,0.605,VOID
 2026-12-01,Ekaterina Perelygina,Beatrice Ricci,0.772,0.756,VOID
