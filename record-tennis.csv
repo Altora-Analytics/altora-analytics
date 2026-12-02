@@ -1,13 +1,46 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-02,Geoffrey Blancaneaux,Gabriel Ghetu,0.715,0.678,W
 2026-12-02,Daniel Siniakov,Hunter Heck,0.670,0.650,W
+2026-12-02,Veronika Podrez,Mariam Bolkvadze,0.786,0.766,W
 2026-12-02,Svyatoslav Gulin,Yanaki Milev,0.748,0.734,W
+2026-12-02,Alina Shcherbinina,Mia Slama,0.828,0.801,W
+2026-12-02,Jack Loge,Radu Albot,0.579,0.572,W
 2026-12-02,Viktor Durasovic,Faris Zakaria,0.711,0.677,W
+2026-12-02,Petr Brunclik,Robin Catry,0.703,0.668,L
+2026-12-02,Sonay Kartal,Greet Minnen,0.666,0.650,W
 2026-12-02,Filip Jeff Planinsek,Saba Purtseladze,0.533,0.540,W
+2026-12-02,Milos Karol,Sebastian Sorger,0.514,0.535,W
+2026-12-02,Carlos Maria Zarate,Matt Kuhar,0.691,0.687,W
+2026-12-02,Jana Hossam Salah,Anita Sahdiieva,0.801,0.787,L
+2026-12-02,Teodora Kostovic,Jessika Ponchet,0.510,0.515,W
+2026-12-02,Johannus Monday,Aidan Mchugh,0.716,0.683,W
+2026-12-02,Nikita Belozertsev,Luka Talan Lopatic,0.662,0.668,L
+2026-12-02,Thomas Faurel,Kalin Ivanovski,0.712,0.699,W
+2026-12-02,Duncan Chan,Max Wiskandt,0.659,0.665,L
+2026-12-02,Hazem Naw,Jelle Sels,0.583,0.587,W
+2026-12-02,Filip Misolic,Karim Bennani,0.764,0.753,W
+2026-12-02,Julia Riera,Carolina Alves,0.811,0.809,W
+2026-12-02,Ruth Roura Llaverias,Ilinca Amariei,0.663,0.670,L
 2026-12-02,Valentini Grammatikopoulou,Elena Korokozidi,0.617,0.622,W
 2026-12-02,Anja Stankovic,Noa Krznaric Uygungul,0.939,0.889,W
+2026-12-02,Giorgia Pedone,Krystyna Pochtovyk,0.949,0.922,W
+2026-12-02,Antonia Stoyanov,Hibah Shaikh,0.786,0.750,W
+2026-12-02,Lucia Cortez Llorca,Iva Ivanova,0.685,0.665,L
 2026-12-02,Charo Esquiva Banuls,Ariana Arseneault,0.552,0.569,W
 2026-12-02,Aneta Laboutkova,Lucie Petruzelova,0.820,0.763,W
+2026-12-02,Lina Gjorcheska,Michaela Bayerlova,0.761,0.762,W
+2026-12-02,Tina Smith,Denislava Glushkova,0.768,0.753,W
+2026-12-02,Martha Matoula,Briana Szabo,0.930,0.899,W
+2026-12-02,Federica Urgesi,Beatrice Ricci,0.791,0.781,W
+2026-12-02,Alessandra Mazzola,Aneta Kucmova,0.527,0.532,W
+2026-12-02,Carlota Martinez Cirez,Patricia Goina,0.932,0.890,W
+2026-12-02,Felitsata Dorofeeva-rybas,Camilla Zanolini,0.962,0.929,L
+2026-12-02,Jasmijn Gimbrere,Paula Cembranos,0.621,0.604,L
+2026-12-02,Dalila Spiteri,Sofia Shapatava,0.635,0.626,W
+2026-12-02,Raluca Serban,Gina Dittmann,0.901,0.868,W
+2026-12-02,Iryna Shymanovich,Matilde Paoletti,0.660,0.642,W
+2026-12-02,Lisa Zaar,Francesca Gandolfi,0.858,0.839,W
+2026-12-02,Carlo Alberto Caniato,Ivan Ivanov,0.709,0.711,VOID
 2026-12-01,Mees Rottgering,Juan Cruz Martin Manzan,0.753,0.747,W
 2026-12-01,Oleksii Krutykh,Federico Arnaboldi,0.794,0.767,W
 2026-12-01,Georgii Kravchenko,Ryan Peniston,0.543,0.562,L
