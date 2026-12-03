@@ -437,10 +437,10 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-26,NB I,NEKA,Budai Farkasok,match,NEKA,0.7716,model,1
 2026-09-26,Handbollsligan,Malmo,Helsingborg,match,Malmo,0.7692,model,1
 2026-09-26,Andebol 1,Povoa,Vitoria SC,match,Povoa,0.6542,model,1
-2026-09-26,Handbollsligan,Amo HK,Alingsas,hcap,Amo HK +1.25,0.5507,model,1
+2026-09-26,1. Division,Sydhavsoerne,Norddjurs,match,Sydhavsoerne,0.6979,model,1
 2026-09-26,Superliga,Piotrkowianin Piotrkow,MMTS Kwidzyn,match,MMTS Kwidzyn,0.6974,model,1
 2026-09-26,HLA,Aon Fivers,Handball Tirol,match,Aon Fivers,0.6414,model,0
-2026-09-26,1. Division,Sydhavsoerne,Norddjurs,match,Sydhavsoerne,0.6979,model,1
+2026-09-26,Handbollsligan,Amo HK,Alingsas,hcap,Amo HK +1.25,0.5507,model,1
 2026-09-26,HLA,Krems,Alpla Hard,hcap,Krems — draw no bet,0.5728,model,0
 2026-09-26,Liga ASOBAL,Puente Genil,Torrelavega,match,Torrelavega,0.6394,model,1
 2026-09-26,2. Bundesliga,Huttenberg,Minden,hcap,Huttenberg +0.5,0.5851,model,1
@@ -454,27 +454,27 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-26,Superliga,Piotrkowianin Piotrkow,MMTS Kwidzyn,hcap,MMTS Kwidzyn — draw no bet,0.7607,model,1
 2026-09-26,NB I,Dabas,PLER,hcap,Dabas +1.25,0.5807,model,0
 2026-09-26,2. Bundesliga,Coburg 2000,Grosswallstadt,match,Coburg 2000,0.6107,model,0
-2026-09-26,Extraliga,Jicin,Zlin,total,Under 62.75,0.6076,model,1
+2026-09-26,NLA,HC Kriens,Bern,total,Under 67,0.6144,model,0
 2026-09-26,HLA,Ferlach,Voslauer,match,Voslauer,0.5982,model,0
 2026-09-26,Andebol 1,Avanca,Belenenses,match,Belenenses,0.6092,model,0
 2026-09-26,NLA,Pfadi Winterthur,Wacker Thun,total,Over 62,0.5941,model,1
-2026-09-26,HLA,Linz,HSG Graz,total,Under 59.5,0.6038,model,0
-2026-09-26,NLA,HC Kriens,Bern,total,Under 67,0.6144,model,0
+2026-09-26,NB I,NEKA,Budai Farkasok,total,Over 55.5,0.5971,model,1
+2026-09-26,Extraliga,Jicin,Zlin,total,Under 62.75,0.6076,model,1
 2026-09-26,HLA,Ferlach,Voslauer,total,Over 55.5,0.6211,model,0
 2026-09-26,Handbollsligan,Amo HK,Alingsas,total,Over 60.5,0.6217,model,0
 2026-09-26,Handbollsligan,Malmo,Helsingborg,total,Under 65.75,0.6234,model,1
 2026-09-26,2. Bundesliga,Huttenberg,Minden,total,Under 61.5,0.6399,model,0
 2026-09-26,Andebol 1,Avanca,Belenenses,total,Over 55.5,0.6402,model,1
 2026-09-26,Liga ASOBAL,Nava,La Rioja,total,Over 59.5,0.6403,model,1
-2026-09-26,NB I,NEKA,Budai Farkasok,total,Over 55.5,0.5971,model,1
+2026-09-26,HLA,Linz,HSG Graz,total,Under 59.5,0.6038,model,0
 2026-09-26,NB I,Dabas,PLER,total,Under 59,0.6635,model,0
 2026-09-26,1. Division,Sydhavsoerne,Norddjurs,total,Under 63.25,0.6683,model,1
 2026-09-26,Andebol 1,ABC Braga,Benfica,total,Under 65.5,0.6799,model,0
 2026-09-26,Handbollsligan,Skovde,Karlskrona,match,Skovde,0.567,model,1
 2026-09-26,Bundesliga,Kiel,Flensburg-H.,match,Kiel,0.5696,model,0
 2026-09-26,NB I,Csurgoi,Gyongyosi,match,Csurgoi,0.5784,model,1
-2026-09-26,2. Bundesliga,Dessauer,Potsdam,match,Potsdam,0.591,model,1
 2026-09-26,Superliga,Piotrkowianin Piotrkow,MMTS Kwidzyn,total,Under 62,0.6528,model,0
+2026-09-26,2. Bundesliga,Dessauer,Potsdam,match,Potsdam,0.591,model,1
 2026-09-26,Liga ASOBAL,Villa de Aranda,CD Bidasoa Irun,match,CD Bidasoa Irun,0.5964,model,1
 2026-09-26,Superliga,Legionowo,Kalisz,match,Legionowo,0.5982,model,0
 2026-09-27,NLA,Suhr Aarau,Zurich,match,Suhr Aarau,0.5482,model,0
@@ -661,27 +661,27 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-06,EHF European League,FH Hafnarfjordur,Limoges,total,Over 65.25,0.5181,blend,1
 2026-10-06,EHF European League,La Rioja,Gummersbach,total,Under 63.75,0.5266,blend,0
 2026-10-06,EHF European League,Maritimo,CD Bidasoa Irun,total,Under 62.5,0.5105,blend,0
-2026-10-07,Superleague,Krasnodar,Perm,match,Perm,0.6391,blend,1
+2026-10-07,Superleague,Krasnodar,Perm,hcap,Perm — draw no bet,0.6351,blend,1
 2026-10-07,AXA League,Dudelange,Differdange,match,Differdange,0.4675,blend,0
 2026-10-07,Division de Honor Women,Gran Canaria W,Bera Bera W,match,Bera Bera W,0.4725,blend,1
 2026-10-07,1. Bundesliga Women,Leipzig W,Metzingen W,match,Metzingen W,0.4824,blend,1
-2026-10-07,Superleague,Krasnodar,Perm,hcap,Perm — draw no bet,0.6351,blend,1
-2026-10-07,1. Bundesliga Women,Thuringer W,Blomberg-Lippe W,match,Thuringer W,0.4543,blend,0
+2026-10-07,Superleague,Krasnodar,Perm,match,Perm,0.6391,blend,1
+2026-10-07,1. Bundesliga Women,Leipzig W,Metzingen W,hcap,Leipzig W +1,0.5808,blend,0
 2026-10-07,Bambusa Kvindeligaen Women,Viborg W,NFH W,hcap,NFH W -0.5,0.5226,blend,0
 2026-10-07,HLA,HSG Graz,Aon Fivers,hcap,Aon Fivers -0.5,0.5305,blend,1
 2026-10-07,Division de Honor Women,Gran Canaria W,Bera Bera W,hcap,Bera Bera W -0.5,0.5659,blend,1
-2026-10-07,1. Bundesliga Women,Leipzig W,Metzingen W,hcap,Leipzig W +1,0.5808,blend,0
+2026-10-07,1. Bundesliga Women,Thuringer W,Blomberg-Lippe W,match,Thuringer W,0.4543,blend,0
 2026-10-07,1. Bundesliga Women,Thuringer W,Blomberg-Lippe W,hcap,Blomberg-Lippe W +0.5,0.5159,blend,1
 2026-10-07,HLA,HSG Graz,Aon Fivers,match,Aon Fivers,0.4464,blend,1
-2026-10-07,Division de Honor Women,Gran Canaria W,Bera Bera W,total,Over 49,0.5175,blend,1
+2026-10-07,Division 1 Women,Nice W,Dijon W,total,Under 55.5,0.5187,blend,1
 2026-10-07,NB I Women,Ferencvaros W,Mosonmagyarovar W,total,Over 61,0.5458,blend,1
 2026-10-07,AXA League,Rumelange,Berchem,total,Over 60.5,0.5544,blend,1
-2026-10-07,1. Bundesliga Women,Thuringer W,Blomberg-Lippe W,total,Under 59.5,0.5064,blend,0
+2026-10-07,1. Bundesliga Women,Leipzig W,Metzingen W,total,Under 58.5,0.503,blend,0
 2026-10-07,Superleague,Kaustik,St. Petersburg,total,Over 60.75,0.5071,blend,1
 2026-10-07,AXA League,Dudelange,Differdange,total,Under 66.5,0.5127,blend,1
 2026-10-07,HLA,HSG Graz,Aon Fivers,total,Under 63.25,0.5143,blend,0
-2026-10-07,1. Bundesliga Women,Leipzig W,Metzingen W,total,Under 58.5,0.503,blend,0
-2026-10-07,Division 1 Women,Nice W,Dijon W,total,Under 55.5,0.5187,blend,1
+2026-10-07,1. Bundesliga Women,Thuringer W,Blomberg-Lippe W,total,Under 59.5,0.5064,blend,0
+2026-10-07,Division de Honor Women,Gran Canaria W,Bera Bera W,total,Over 49,0.5175,blend,1
 2026-10-07,Liga Nationala Women,Dunarea Braila W,CSM Bucuresti W,total,Over 56.5,0.5313,blend,0
 2026-10-07,AXA League,Esch,Kaerjeng,total,Over 64.5,0.538,blend,0
 2026-10-07,Bambusa Kvindeligaen Women,Viborg W,NFH W,total,Over 55.5,0.5389,blend,1
@@ -765,8 +765,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-10,Handbollsligan,Hallby,Onnereds,total,Over 57,0.5423,blend,0
 2026-10-10,2. Bundesliga,Coburg 2000,Elbflorenz,match,Elbflorenz,0.5127,blend,1
 2026-10-11,1. Division Women,Bjerringbro W,Ejstrup/Haervejen W,match,Bjerringbro W,0.5386,blend,0
-2026-10-11,2. Bundesliga,Ferndorf,Grosswallstadt,match,Ferndorf,0.5475,blend,0
 2026-10-11,Starligue,Selestat,Dunkerque,hcap,Selestat — draw no bet,0.6542,blend,0
+2026-10-11,2. Bundesliga,Ferndorf,Grosswallstadt,match,Ferndorf,0.5475,blend,0
 2026-10-11,Starligue,Selestat,Dunkerque,match,Selestat,0.5668,blend,0
 2026-10-11,2. Bundesliga,Dessauer,Lubeck-Schwartau,match,Lubeck-Schwartau,0.6112,blend,0
 2026-10-11,1. Division Women,Bjerringbro W,Ejstrup/Haervejen W,hcap,Bjerringbro W — draw no bet,0.5432,blend,0
@@ -778,7 +778,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-11,Champions League Women,CSM Bucuresti W (Rou),Esbjerg W (Den),match,CSM Bucuresti W (Rou),0.5122,blend,1
 2026-10-11,Superleague,Chekhovskiye Medvedi,CSKA Moscow,match,CSKA Moscow,0.6176,blend,0
 2026-10-11,Superleague,Chekhovskiye Medvedi,CSKA Moscow,total,Under 60.25,0.5561,blend,0
-2026-10-11,Liga ASOBAL,Villa de Aranda,Barcelona,total,Under 67,0.5397,blend,0
+2026-10-11,1. Division Women,Bjerringbro W,Ejstrup/Haervejen W,total,Over 56,0.5447,blend,1
 2026-10-11,Liga ASOBAL,Atl. Valladolid,Puente Genil,total,Over 58,0.5495,blend,0
 2026-10-11,Champions League Women,CSM Bucuresti W (Rou),Esbjerg W (Den),total,Under 61.5,0.5496,blend,0
 2026-10-11,2. Bundesliga,Dessauer,Lubeck-Schwartau,total,Under 64,0.5096,blend,0
@@ -790,7 +790,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-11,Bundesliga,Erlangen,MT Melsungen,total,Over 56.5,0.5335,blend,1
 2026-10-11,Bundesliga,Kiel,Hamburg,total,Over 62.5,0.5346,blend,0
 2026-10-11,Starligue,Nantes,Caen,total,Under 65,0.5366,blend,0
-2026-10-11,1. Division Women,Bjerringbro W,Ejstrup/Haervejen W,total,Over 56,0.5447,blend,1
+2026-10-11,Liga ASOBAL,Villa de Aranda,Barcelona,total,Under 67,0.5397,blend,0
 2026-10-11,2. Bundesliga,Ferndorf,Grosswallstadt,total,Over 60.25,0.5217,blend,0
 2026-10-11,Bundesliga,Fuchse Berlin,Lemgo,total,Over 64.5,0.5449,blend,1
 2026-10-12,Superliga,Slask Wroclaw,Kalisz,total,Under 58,0.504,blend,0
@@ -798,7 +798,6 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-12,Superliga,Legionowo,MMTS Kwidzyn,total,Under 58.75,0.5213,blend,1
 2026-10-12,Superleague,Perm,Dinamo Astrakhan,total,Over 61.25,0.5416,blend,0
 2026-10-12,Superliga,Legionowo,MMTS Kwidzyn,match,Legionowo,0.6442,blend,0
-2026-10-13,EHF European League,Chambery Savoie,Kadetten Schaffhausen,match,Chambery Savoie,0.4741,blend,0
 2026-10-13,EHF European League,Wybrzeze Gdansk,La Rioja,match,Wybrzeze Gdansk,0.4746,blend,0
 2026-10-13,EHF European League,Valur,Tatabanya,match,Tatabanya,0.5065,blend,0
 2026-10-13,EHF European League,Limoges,CD Bidasoa Irun,match,Limoges,0.5903,blend,1
@@ -807,70 +806,71 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-13,EHF European League,Maritimo,FH Hafnarfjordur,match,Maritimo,0.6498,blend,1
 2026-10-13,EHF European League,Elverum,Nexe,match,Elverum,0.6798,blend,0
 2026-10-13,EHF European League,Valur,Tatabanya,hcap,Tatabanya — draw no bet,0.5297,blend,0
-2026-10-13,NB I Women,Gyor W,Esztergomi W,total,Over 61.25,0.5494,blend,1
-2026-10-13,EHF European League,Hammarby,St. Raphael,match,Hammarby,0.6228,blend,1
-2026-10-13,EHF European League,Maritimo,FH Hafnarfjordur,total,Under 67.25,0.544,blend,1
+2026-10-13,EHF European League,Chambery Savoie,Kadetten Schaffhausen,match,Chambery Savoie,0.4741,blend,0
 2026-10-13,EHF European League,Torrelavega,Holstebro,hcap,Torrelavega — draw no bet,0.6144,blend,1
-2026-10-13,EHF European League,Valur,Tatabanya,total,Under 65.25,0.5281,blend,0
-2026-10-13,EHF European League,Torrelavega,Holstebro,total,Under 61.5,0.5287,blend,0
-2026-10-13,EHF European League,CSM Bucuresti,Izvidac,total,Under 64.5,0.5032,blend,1
-2026-10-13,EHF European League,Presov,Savehof,total,Under 62.5,0.5064,blend,0
-2026-10-13,EHF European League,Gummersbach,Eurofarm Pelister,total,Under 61,0.5071,blend,0
-2026-10-13,EHF European League,Limoges,CD Bidasoa Irun,total,Over 64.5,0.509,blend,0
-2026-10-13,EHF European League,Elverum,Nexe,total,Over 61.75,0.5017,blend,1
-2026-10-13,EHF European League,Sesvete,Bergischer,total,Over 60.5,0.5095,blend,1
-2026-10-13,EHF European League,Chambery Savoie,Kadetten Schaffhausen,total,Over 63.5,0.5156,blend,0
+2026-10-13,EHF European League,Hammarby,St. Raphael,match,Hammarby,0.6228,blend,1
+2026-10-13,NB I Women,Gyor W,Esztergomi W,total,Over 61.25,0.5494,blend,1
 2026-10-13,EHF European League,Karvina,Benfica,total,Under 62,0.5215,blend,1
-2026-10-13,EHF European League,Wybrzeze Gdansk,La Rioja,total,Under 64,0.5238,blend,1
+2026-10-13,EHF European League,Torrelavega,Holstebro,total,Under 61.5,0.5287,blend,0
+2026-10-13,EHF European League,Valur,Tatabanya,total,Under 65.25,0.5281,blend,0
 2026-10-13,EHF European League,Mors,Slovan,total,Under 63.5,0.524,blend,0
+2026-10-13,EHF European League,Wybrzeze Gdansk,La Rioja,total,Under 64,0.5238,blend,1
+2026-10-13,EHF European League,Chambery Savoie,Kadetten Schaffhausen,total,Over 63.5,0.5156,blend,0
+2026-10-13,EHF European League,Sesvete,Bergischer,total,Over 60.5,0.5095,blend,1
 2026-10-13,EHF European League,Hammarby,St. Raphael,total,Over 63,0.5094,blend,0
+2026-10-13,EHF European League,Limoges,CD Bidasoa Irun,total,Over 64.5,0.509,blend,0
+2026-10-13,EHF European League,Gummersbach,Eurofarm Pelister,total,Under 61,0.5071,blend,0
+2026-10-13,EHF European League,Presov,Savehof,total,Under 62.5,0.5064,blend,0
+2026-10-13,EHF European League,CSM Bucuresti,Izvidac,total,Under 64.5,0.5032,blend,1
+2026-10-13,EHF European League,Elverum,Nexe,total,Over 61.75,0.5017,blend,1
+2026-10-13,EHF European League,Maritimo,FH Hafnarfjordur,total,Under 67.25,0.544,blend,1
+2026-10-14,Division 1 Women,Plan de Cuques W,Nice W,total,Under 55,0.5357,blend,0
 2026-10-14,Division 1 Women,Saint Amand W,Paris 92 W,total,Over 53.25,0.5069,blend,0
 2026-10-14,Division 1 Women,Besancon W,Metz W,total,Under 61.5,0.5215,blend,0
-2026-10-14,Division 1 Women,Plan de Cuques W,Nice W,total,Under 55,0.5357,blend,0
-2026-10-15,SHE Women,Skovde W,Onnereds W,match,Skovde W,0.5594,blend,0
+2026-10-15,Superleague Women,Zvenigorod W,Krasnodar W,total,Under 58.75,0.5066,blend,0
 2026-10-15,Superliga Women,Zaglebie W,MKS Lublin W,hcap,Zaglebie W +1.25,0.6586,blend,0
 2026-10-15,Superleague Women,Zvenigorod W,Krasnodar W,hcap,Zvenigorod W +1.25,0.6446,blend,1
 2026-10-15,SHE Women,Skovde W,Onnereds W,hcap,Skovde W +0.5,0.5605,blend,0
 2026-10-15,Bundesliga,HSG Wetzlar,Erlangen,hcap,HSG Wetzlar +1.5,0.5148,blend,0
-2026-10-15,Elkjop-ligaen Women,Tertnes W,Larvik W,match,Larvik W,0.6237,blend,1
-2026-10-15,Superliga Women,Zaglebie W,MKS Lublin W,match,Zaglebie W,0.5456,blend,0
 2026-10-15,Elkjop-ligaen Women,Fredrikstad W,Follo W,match,Fredrikstad W,0.6476,blend,1
-2026-10-15,Bundesliga,HSG Wetzlar,Erlangen,match,Erlangen,0.522,blend,1
-2026-10-15,Superleague Women,Zvenigorod W,Krasnodar W,match,Zvenigorod W,0.5394,blend,0
+2026-10-15,Elkjop-ligaen Women,Tertnes W,Larvik W,match,Larvik W,0.6237,blend,1
+2026-10-15,SHE Women,Skovde W,Onnereds W,match,Skovde W,0.5594,blend,0
 2026-10-15,Superleague Women,Luch W,Izhevsk W,total,Under 59.75,0.5089,blend,0
-2026-10-15,Bundesliga,Kiel,Rhein-Neckar,total,Over 58.5,0.5134,blend,1
-2026-10-15,Superleague Women,Zvenigorod W,Krasnodar W,total,Under 58.75,0.5066,blend,0
-2026-10-15,Bundesliga,HSG Wetzlar,Erlangen,total,Over 59.5,0.5375,blend,1
-2026-10-15,Handbollsligan,Helsingborg,Skovde,total,Under 63.25,0.5441,blend,1
+2026-10-15,Superleague Women,Zvenigorod W,Krasnodar W,match,Zvenigorod W,0.5394,blend,0
+2026-10-15,Bundesliga,HSG Wetzlar,Erlangen,match,Erlangen,0.522,blend,1
 2026-10-15,Handbollsligan,Helsingborg,Skovde,match,Helsingborg,0.4769,blend,0
+2026-10-15,Handbollsligan,Helsingborg,Skovde,total,Under 63.25,0.5441,blend,1
+2026-10-15,Bundesliga,HSG Wetzlar,Erlangen,total,Over 59.5,0.5375,blend,1
 2026-10-15,Superliga Women,Zaglebie W,MKS Lublin W,total,Over 55.25,0.5155,blend,0
-2026-10-18,2. Bundesliga,Nordhorn-Lingen,Ferndorf,match,Nordhorn-Lingen,0.6614,blend,0
+2026-10-15,Bundesliga,Kiel,Rhein-Neckar,total,Over 58.5,0.5134,blend,1
+2026-10-15,Superliga Women,Zaglebie W,MKS Lublin W,match,Zaglebie W,0.5456,blend,0
+2026-10-18,Liga Nationala Women,Dunarea Braila W,Iasi W,total,Over 54.5,0.552,blend,1
+2026-10-18,Bundesliga,SC Magdeburg,Stuttgart,total,Over 61.5,0.5548,blend,0
+2026-10-18,Liga Nationala,Suceava,CSM Bucuresti,match,CSM Bucuresti,0.4846,blend,1
+2026-10-18,2. Bundesliga,N-Lubbecke,Huttenberg,match,N-Lubbecke,0.4971,blend,1
 2026-10-18,Elkjop-ligaen Women,Fjellhammer W,Fana W,match,Fana W,0.5845,blend,0
 2026-10-18,Liga Nationala Women,SCM Craiova W,Baia Mare W,match,SCM Craiova W,0.5824,blend,1
-2026-10-18,Superleague,Stavropol,Dynamo Sungul,match,Stavropol,0.5186,blend,1
-2026-10-18,2. Bundesliga,N-Lubbecke,Huttenberg,match,N-Lubbecke,0.4971,blend,1
-2026-10-18,Liga Nationala,Suceava,CSM Bucuresti,match,CSM Bucuresti,0.4846,blend,1
-2026-10-18,Bundesliga,SC Magdeburg,Stuttgart,total,Over 61.5,0.5548,blend,0
-2026-10-18,Liga Nationala Women,Dunarea Braila W,Iasi W,total,Over 54.5,0.552,blend,1
 2026-10-18,Bundesliga,Flensburg-H.,Fuchse Berlin,total,Under 69,0.551,blend,1
+2026-10-18,2. Bundesliga,Nordhorn-Lingen,Ferndorf,match,Nordhorn-Lingen,0.6614,blend,0
+2026-10-18,Bundesliga,Lemgo,Goppingen,match,Lemgo,0.7028,blend,1
+2026-10-18,Superleague,Stavropol,Dynamo Sungul,match,Stavropol,0.5186,blend,1
 2026-10-18,2. Bundesliga,Nordhorn-Lingen,Ferndorf,total,Over 59.5,0.5468,blend,1
+2026-10-18,Liga ASOBAL,Morrazo Cangas,Barcelona,total,Under 69.5,0.5319,blend,1
 2026-10-18,Liga Nationala,Suceava,CSM Bucuresti,total,Over 58.25,0.5407,blend,1
 2026-10-18,Bundesliga,Lemgo,Goppingen,total,Over 59.5,0.534,blend,0
-2026-10-18,Liga ASOBAL,Morrazo Cangas,Barcelona,total,Under 69.5,0.5319,blend,1
+2026-10-18,1. Division,Tonder,Raekker Molle,total,Under 60.5,0.5309,blend,1
 2026-10-18,Andebol 1,Povoa,Porto,total,Under 65.25,0.5292,blend,0
 2026-10-18,Superleague Women,Izhevsk W,Krasnodar W,total,Under 60.75,0.5285,blend,1
 2026-10-18,Liga Nationala Women,SCM Craiova W,Baia Mare W,total,Over 55.5,0.5245,blend,1
-2026-10-18,Herre Handbold Ligaen,Fredericia,Skive,total,Over 63.25,0.5234,blend,1
+2026-10-18,2. Bundesliga,N-Lubbecke,Huttenberg,hcap,N-Lubbecke — draw no bet,0.5202,blend,1
 2026-10-18,Herre Handbold Ligaen,Aalborg,Mors,total,Over 64.25,0.5223,blend,0
 2026-10-18,Superleague,Stavropol,Dynamo Sungul,total,Under 57.75,0.5204,blend,0
 2026-10-18,Liga Nationala Women,Targu Jiu W,Ramnicu Valcea W,total,Under 55.5,0.5179,blend,1
-2026-10-18,Bundesliga,Lemgo,Goppingen,match,Lemgo,0.7028,blend,1
 2026-10-18,NB I,NEKA,Szeged,total,Over 63.25,0.5442,blend,1
-2026-10-18,1. Division,Tonder,Raekker Molle,total,Under 60.5,0.5309,blend,1
-2026-10-18,2. Bundesliga,N-Lubbecke,Huttenberg,hcap,N-Lubbecke — draw no bet,0.5202,blend,1
-2026-10-18,Bundesliga,Flensburg-H.,Fuchse Berlin,hcap,Flensburg-H. +1.5,0.5716,blend,1
-2026-10-18,Liga Nationala Women,SCM Craiova W,Baia Mare W,hcap,SCM Craiova W — draw no bet,0.6433,blend,1
+2026-10-18,Herre Handbold Ligaen,Fredericia,Skive,total,Over 63.25,0.5234,blend,1
 2026-10-18,Liga Nationala,Suceava,CSM Bucuresti,hcap,CSM Bucuresti — draw no bet,0.5292,blend,1
+2026-10-18,Liga Nationala Women,SCM Craiova W,Baia Mare W,hcap,SCM Craiova W — draw no bet,0.6433,blend,1
+2026-10-18,Bundesliga,Flensburg-H.,Fuchse Berlin,hcap,Flensburg-H. +1.5,0.5716,blend,1
 2026-10-19,Handbollsligan,Savehof,Kristianstad,hcap,Kristianstad — draw no bet,0.5355,blend,0
 2026-10-19,2. Bundesliga,Essen,Emsdetten,hcap,Emsdetten -0.5,0.5152,blend,0
 2026-10-19,Handbollsligan,Savehof,Kristianstad,match,Kristianstad,0.5207,blend,0
@@ -967,7 +967,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-24,1. Division,Raekker Molle,Vendsyssel,match,Raekker Molle,0.5873,blend,0
 2026-10-24,Bundesliga,HBW Balingen-Weilstetten,MT Melsungen,match,MT Melsungen,0.5948,blend,1
 2026-10-24,NB I,Gyongyosi,Ferencvaros,hcap,Ferencvaros +0.5,0.5286,blend,0
-2026-10-24,Division 1,Kraainem,Lebbeke,match,Kraainem,0.6736,blend,0
+2026-10-24,Premijer liga,Porec,Bjelovar,match,Porec,0.6661,blend,0
 2026-10-24,2. Bundesliga,Dessauer,Leipzig,match,Leipzig,0.6753,blend,0
 2026-10-24,HLA,Bregenz,Alpla Hard,hcap,Bregenz +1.25,0.5279,blend,1
 2026-10-24,Superleague,St. Petersburg,CSKA Moscow,hcap,CSKA Moscow — draw no bet,0.5334,blend,1
@@ -975,15 +975,15 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-24,NB I,Gyongyosi,Ferencvaros,match,Gyongyosi,0.4788,blend,1
 2026-10-24,Liga ASOBAL,Nava,Atl. Valladolid,match,Atl. Valladolid,0.6508,blend,0
 2026-10-24,1. Division,Midtjylland,Grindsted,match,Midtjylland,0.4657,blend,1
-2026-10-24,Premijer liga,Porec,Bjelovar,match,Porec,0.6661,blend,0
+2026-10-24,Division 1,Kraainem,Lebbeke,match,Kraainem,0.6736,blend,0
 2026-10-24,Superleague,St. Petersburg,CSKA Moscow,total,Under 58,0.5556,blend,1
 2026-10-24,1. Division,Midtjylland,Grindsted,total,Over 59.25,0.5103,blend,1
 2026-10-24,1. NLB Liga,Skofljica,Krka,total,Over 61.5,0.5116,blend,1
 2026-10-24,Starligue,Nantes,Chambery Savoie,total,Under 64.25,0.5126,blend,0
 2026-10-24,1. Division,Raekker Molle,Vendsyssel,total,Over 58.5,0.5127,blend,0
 2026-10-24,Division 1,Kraainem,Lebbeke,total,Over 58.5,0.52,blend,1
-2026-10-24,HLA,Atzgersdorf,Fuchse,total,Under 61,0.5258,blend,1
 2026-10-24,Andebol 1,Santo Tirso,Porto,total,Over 63.75,0.5103,blend,1
+2026-10-24,HLA,Atzgersdorf,Fuchse,total,Under 61,0.5258,blend,1
 2026-10-24,Liga Nationala,Minaur Baia Mare,Suceava,total,Over 55.5,0.5578,blend,1
 2026-10-24,Superleague,Dynamo Sungul,Kaustik,total,Under 63.5,0.5266,blend,1
 2026-10-24,2. Bundesliga,Dessauer,Leipzig,total,Under 64.25,0.5389,blend,0
@@ -1102,11 +1102,11 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-31,Liga ASOBAL,Puente Genil,Villa de Aranda,match,Puente Genil,0.5778,blend,0
 2026-10-31,Liga ASOBAL,Puente Genil,Villa de Aranda,hcap,Puente Genil — draw no bet,0.5571,blend,0
 2026-10-31,1. NLB Liga,Jeruzalem Ormoz,Gorenje,match,Gorenje,0.5757,blend,0
-2026-10-31,Bundesliga,Kiel,Stuttgart,total,Over 59.5,0.5321,blend,0
+2026-10-31,Division de Honor Plata,Cisne,Benidorm,match,Benidorm,0.5239,blend,0
 2026-10-31,1. Division,Norddjurs,Raekker Molle,match,Norddjurs,0.566,blend,1
-2026-10-31,HLA,Barnbach/K.,Aon Fivers,match,Aon Fivers,0.5707,blend,0
 2026-10-31,NB I Women,Ferencvaros W,Gyor W,total,Over 56.5,0.5325,blend,1
 2026-10-31,Liga ASOBAL,Nava,Cuenca,total,Over 63,0.5343,blend,1
+2026-10-31,Bundesliga,Hannover-Burgdorf,Bergischer,total,Under 60.5,0.536,blend,1
 2026-10-31,NB I Women,Vaci W,Kisvardai KC W,total,Over 55.25,0.5364,blend,1
 2026-10-31,Extraliga,Dukla Prague,Jicin,total,Over 61.75,0.5381,blend,0
 2026-10-31,Andebol 1,Povoa,Avanca,total,Over 59,0.5406,blend,0
@@ -1114,46 +1114,46 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-31,Liga ASOBAL,Ademar,CD Bidasoa Irun,total,Over 65.5,0.5442,blend,1
 2026-10-31,Elkjop-ligaen,Arendal,Sandnes,total,Over 57.5,0.545,blend,0
 2026-10-31,Superleague Women,Rostov-Don W,Togliatti W,total,Over 56.75,0.5453,blend,1
-2026-10-31,Bundesliga,Hannover-Burgdorf,Bergischer,total,Under 60.5,0.536,blend,1
+2026-10-31,HLA,Barnbach/K.,Aon Fivers,match,Aon Fivers,0.5707,blend,0
 2026-10-31,NB I,Veszprem,Gyongyosi,total,Over 66.5,0.5505,blend,1
 2026-10-31,1. NLB Liga,Slovenj Gradec,Celje,total,Under 65.5,0.5466,blend,1
 2026-10-31,1. NLB Liga,Slovenj Gradec,Celje,match,Celje,0.5636,blend,0
-2026-10-31,Division de Honor Plata,Antequera,Amenabar,match,Antequera,0.5604,blend,1
-2026-10-31,Extraliga,Strakonice,Koprivnice,match,Strakonice,0.5567,blend,0
 2026-10-31,HLA,Krems,Linz,match,Krems,0.559,blend,1
-2026-10-31,Division de Honor Plata,Cisne,Benidorm,match,Benidorm,0.5239,blend,0
+2026-10-31,Extraliga,Strakonice,Koprivnice,match,Strakonice,0.5567,blend,0
+2026-10-31,Division de Honor Plata,Antequera,Amenabar,match,Antequera,0.5604,blend,1
+2026-10-31,Bundesliga,Kiel,Stuttgart,total,Over 59.5,0.5321,blend,0
 2026-10-31,NB I,PLER,Gyor,total,Under 61.5,0.5618,blend,1
 2026-10-31,NB I,Budai Farkasok,Eger,total,Over 55.75,0.5576,blend,1
 2026-10-31,2. Bundesliga,Grosswallstadt,Potsdam,total,Under 62.5,0.5508,blend,1
 2026-10-31,NB I,PLER,Gyor,match,Gyor,0.5282,blend,1
-2026-11-01,2. Bundesliga,Lubeck-Schwartau,Hagen,match,Lubeck-Schwartau,0.5605,blend,1
 2026-11-01,Olis Deildin,IBV Vestmannaeyjar,Stjarnan,match,IBV Vestmannaeyjar,0.6349,blend,1
+2026-11-01,2. Bundesliga,Lubeck-Schwartau,Hagen,match,Lubeck-Schwartau,0.5605,blend,1
 2026-11-01,Elkjop-ligaen Women,Larvik W,Molde W,match,Larvik W,0.5818,blend,1
 2026-11-01,Handbollsligan,Malmo,Skovde,match,Malmo,0.601,blend,1
 2026-11-01,2. Bundesliga,Nordhorn-Lingen,Dessauer,match,Nordhorn-Lingen,0.6074,blend,1
 2026-11-01,Handbollsligan,Amo HK,Onnereds,match,Amo HK,0.6075,blend,1
 2026-11-01,Andebol 1,Porto,Sporting,match,Sporting,0.6496,blend,0
 2026-11-01,Liga ASOBAL,Morrazo Cangas,Horneo Alicante,hcap,Morrazo Cangas +0.5,0.5683,blend,0
+2026-11-01,Elkjop-ligaen Women,Fana W,Oppsal W,match,Fana W,0.6983,blend,1
 2026-11-01,Bundesliga,HSG Wetzlar,MT Melsungen,match,MT Melsungen,0.7202,blend,1
 2026-11-01,Liga Nationala Women,Zalau W,Targu Jiu W,hcap,Targu Jiu W +0.5,0.5304,blend,1
-2026-11-01,Superleague Women,Krasnodar W,Chernomorochka W,hcap,Krasnodar W +1.25,0.5316,blend,0
 2026-11-01,2. Bundesliga,Lubeck-Schwartau,Hagen,hcap,Lubeck-Schwartau — draw no bet,0.5551,blend,1
+2026-11-01,Liga ASOBAL,Morrazo Cangas,Horneo Alicante,match,Morrazo Cangas,0.5474,blend,0
 2026-11-01,Handbollsligan,Malmo,Skovde,hcap,Malmo — draw no bet,0.6789,blend,1
 2026-11-01,Extraliga,Frydek-Mistek,Zubri,hcap,Zubri — draw no bet,0.7532,blend,1
-2026-11-01,Liga ASOBAL,Morrazo Cangas,Horneo Alicante,match,Morrazo Cangas,0.5474,blend,0
-2026-11-01,Elkjop-ligaen Women,Fana W,Oppsal W,match,Fana W,0.6983,blend,1
-2026-11-01,Liga Nationala Women,Zalau W,Targu Jiu W,match,Targu Jiu W,0.5219,blend,0
 2026-11-01,Herre Handbold Ligaen,Skanderborg AGF,Sonderjyske,match,Skanderborg AGF,0.6731,blend,0
+2026-11-01,Liga Nationala Women,Zalau W,Targu Jiu W,match,Targu Jiu W,0.5219,blend,0
+2026-11-01,Superleague Women,Krasnodar W,Chernomorochka W,hcap,Krasnodar W +1.25,0.5316,blend,0
 2026-11-01,Superleague Women,Krasnodar W,Chernomorochka W,match,Chernomorochka W,0.5072,blend,1
-2026-11-01,Elkjop-ligaen Women,Follo W,Fjellhammer W,match,Fjellhammer W,0.5123,blend,1
+2026-11-01,2. Bundesliga,Nordhorn-Lingen,Dessauer,total,Under 63.5,0.5155,blend,0
 2026-11-01,Olis Deildin,IBV Vestmannaeyjar,Stjarnan,total,Under 62.5,0.5164,blend,1
 2026-11-01,Herre Handbold Ligaen,Fredericia,Mors,total,Under 62.25,0.5179,blend,1
 2026-11-01,Handbollsligan,Amo HK,Onnereds,total,Under 63.5,0.5201,blend,0
 2026-11-01,2. Bundesliga,Lubeck-Schwartau,Hagen,total,Under 62.75,0.524,blend,1
+2026-11-01,Elkjop-ligaen,Bergsoy,Follo,total,Under 59.5,0.5256,blend,1
 2026-11-01,Starligue,PSG,Montpellier,total,Over 62.5,0.5324,blend,0
 2026-11-01,Bambusa Kvindeligaen Women,Esbjerg W,Silkeborg-Voel W,total,Over 60.5,0.5338,blend,1
-2026-11-01,Liga ASOBAL,Morrazo Cangas,Horneo Alicante,total,Over 61.5,0.5389,blend,0
-2026-11-01,Elkjop-ligaen,Bergsoy,Follo,total,Under 59.5,0.5256,blend,1
+2026-11-01,Elkjop-ligaen Women,Follo W,Fjellhammer W,match,Fjellhammer W,0.5123,blend,1
 2026-11-01,Elkjop-ligaen,Runar,Fjellhammer,total,Over 57,0.5415,blend,0
 2026-11-01,Handbollsligan,Malmo,Skovde,total,Over 63.5,0.5427,blend,1
 2026-11-01,Extraliga,Frydek-Mistek,Zubri,total,Under 60.5,0.544,blend,0
@@ -1161,61 +1161,60 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-01,Bundesliga,HSG Wetzlar,MT Melsungen,total,Over 60.5,0.5485,blend,0
 2026-11-01,Liga Nationala Women,Zalau W,Targu Jiu W,total,Over 53.5,0.5494,blend,0
 2026-11-01,Olis Deildin,Thor Akureyri,FH Hafnarfjordur,total,Over 64.5,0.5717,blend,1
-2026-11-01,2. Bundesliga,Nordhorn-Lingen,Dessauer,total,Under 63.5,0.5155,blend,0
+2026-11-01,Liga ASOBAL,Morrazo Cangas,Horneo Alicante,total,Over 61.5,0.5389,blend,0
 2026-11-03,NB I Women,Ferencvaros W,Esztergomi W,total,Over 62.5,0.5193,blend,1
-2026-11-04,Bambusa Kvindeligaen Women,Odense W,Sonderjyske W,total,Over 58.75,0.5402,blend,1
+2026-11-04,Division 1 Women,Besancon W,Dijon W,match,Dijon W,0.476,blend,0
 2026-11-04,Division 1 Women,Besancon W,Dijon W,hcap,Besancon W +1,0.5263,blend,1
 2026-11-04,SHE Women,Boden W,Skovde W,match,Boden W,0.649,blend,1
 2026-11-04,Elkjop-ligaen Women,Sola W,Larvik W,match,Sola W,0.6147,blend,1
-2026-11-04,Division 1 Women,Besancon W,Dijon W,match,Dijon W,0.476,blend,0
-2026-11-04,Elkjop-ligaen Women,Molde W,Tertnes W,total,Under 59,0.5379,blend,1
 2026-11-04,Liga Nationala Women,Dunarea Braila W,Ramnicu Valcea W,match,Ramnicu Valcea W,0.5014,blend,1
+2026-11-04,Bambusa Kvindeligaen Women,Odense W,Sonderjyske W,total,Over 58.75,0.5402,blend,1
+2026-11-04,Elkjop-ligaen Women,Sola W,Larvik W,total,Under 57.75,0.5056,blend,0
+2026-11-04,SHE Women,Skara W,Kristianstad W,total,Over 54.75,0.5334,blend,0
 2026-11-04,Division 1 Women,Plan de Cuques W,Paris 92 W,total,Under 56.25,0.532,blend,0
 2026-11-04,Elkjop-ligaen Women,Flint Tonsberg W,Storhamar W,total,Over 55.75,0.5314,blend,1
 2026-11-04,Liga Nationala Women,Dunarea Braila W,Ramnicu Valcea W,total,Over 55.5,0.5147,blend,0
 2026-11-04,Division 1 Women,Metz W,Chambray Touraine W,total,Over 58.25,0.5137,blend,0
 2026-11-04,Division 1 Women,Besancon W,Dijon W,total,Under 56.5,0.5095,blend,0
-2026-11-04,Elkjop-ligaen Women,Sola W,Larvik W,total,Under 57.75,0.5056,blend,0
-2026-11-04,SHE Women,Skara W,Kristianstad W,total,Over 54.75,0.5334,blend,0
+2026-11-04,Elkjop-ligaen Women,Molde W,Tertnes W,total,Under 59,0.5379,blend,1
 2026-11-05,Bambusa Kvindeligaen Women,Viborg W,Esbjerg W,total,Under 60.25,0.5007,blend,0
 2026-11-06,NB I Women,Mosonmagyarovar W,Vaci W,hcap,Mosonmagyarovar W +1.25,0.5017,blend,1
 2026-11-06,NB I Women,Mosonmagyarovar W,Vaci W,match,Vaci W,0.4873,blend,1
-2026-11-06,NB I Women,Mosonmagyarovar W,Vaci W,total,Over 59.25,0.5607,blend,1
-2026-11-06,Superleague Women,Luch W,Dinamo-Sinara W,total,Under 61.5,0.5479,blend,1
 2026-11-06,NB I Women,Kisvardai KC W,Vasas W,total,Under 55.25,0.5124,blend,1
-2026-11-07,EHF European League Women,Molde W (Nor),Dunarea Braila W (Rou),hcap,Dunarea Braila W (Rou) — draw no bet,0.5985,blend,0
+2026-11-06,Superleague Women,Luch W,Dinamo-Sinara W,total,Under 61.5,0.5479,blend,1
+2026-11-06,NB I Women,Mosonmagyarovar W,Vaci W,total,Over 59.25,0.5607,blend,1
 2026-11-07,Champions League Women,Krim W (Slo),Sola W (Nor),hcap,Sola W (Nor) — draw no bet,0.5901,blend,1
 2026-11-07,Champions League Women,NFH W (Den),Storhamar W (Nor),hcap,NFH W (Den) — draw no bet,0.5286,blend,0
 2026-11-07,Bambusa Kvindeligaen Women,Ringkobing W,EH Aalborg W,match,Ringkobing W,0.72,blend,1
 2026-11-07,1. Division Women,Rodovre W,Bjerringbro W,match,Rodovre W,0.6442,blend,1
+2026-11-07,EHF European League Women,Molde W (Nor),Dunarea Braila W (Rou),match,Dunarea Braila W (Rou),0.4953,blend,0
+2026-11-07,EHF European League Women,Molde W (Nor),Dunarea Braila W (Rou),hcap,Dunarea Braila W (Rou) — draw no bet,0.5985,blend,0
+2026-11-07,Superleague Women,Chernomorochka W,Izhevsk W,total,Over 59.5,0.5607,blend,1
+2026-11-07,Champions League Women,NFH W (Den),Storhamar W (Nor),match,NFH W (Den),0.4919,blend,0
+2026-11-07,Champions League Women,Blomberg-Lippe W (Ger),Gyor W (Hun),total,Over 58.5,0.5102,blend,0
+2026-11-07,Champions League Women,NFH W (Den),Storhamar W (Nor),total,Under 55,0.5211,blend,0
 2026-11-07,Champions League Women,Krim W (Slo),Sola W (Nor),match,Sola W (Nor),0.531,blend,1
 2026-11-07,Champions League Women,Krim W (Slo),Sola W (Nor),total,Over 55,0.53,blend,0
-2026-11-07,Champions League Women,NFH W (Den),Storhamar W (Nor),match,NFH W (Den),0.4919,blend,0
-2026-11-07,Superleague Women,Chernomorochka W,Izhevsk W,total,Over 59.5,0.5607,blend,1
 2026-11-07,Bambusa Kvindeligaen Women,Ringkobing W,EH Aalborg W,total,Under 61.75,0.5475,blend,1
 2026-11-07,Superleague Women,Togliatti W,Adyif W,total,Under 61.5,0.5277,blend,0
-2026-11-07,Champions League Women,NFH W (Den),Storhamar W (Nor),total,Under 55,0.5211,blend,0
-2026-11-07,Champions League Women,Blomberg-Lippe W (Ger),Gyor W (Hun),total,Over 58.5,0.5102,blend,0
-2026-11-07,EHF European League Women,Molde W (Nor),Dunarea Braila W (Rou),match,Dunarea Braila W (Rou),0.4953,blend,0
-2026-11-08,Champions League Women,Esbjerg W (Den),Ferencvaros W (Hun),match,Esbjerg W (Den),0.5833,blend,1
 2026-11-08,Elkjop-ligaen Women,Oppsal W,Follo W,hcap,Oppsal W — draw no bet,0.5876,blend,0
 2026-11-08,Bambusa Kvindeligaen Women,Skanderborg W,Horsens W,match,Horsens W,0.678,blend,1
 2026-11-08,Elkjop-ligaen Women,Gjerpen W,Fana W,match,Fana W,0.591,blend,0
+2026-11-08,Champions League Women,Esbjerg W (Den),Ferencvaros W (Hun),match,Esbjerg W (Den),0.5833,blend,1
 2026-11-08,EHF European League Women,Zaglebie W (Pol),Tertnes W (Nor),match,Zaglebie W (Pol),0.5191,blend,0
-2026-11-08,Elkjop-ligaen Women,Gjerpen W,Fana W,total,Over 56.25,0.502,blend,0
-2026-11-08,Elkjop-ligaen Women,Oppsal W,Follo W,total,Under 59.5,0.5422,blend,0
+2026-11-08,Elkjop-ligaen Women,Oppsal W,Follo W,match,Oppsal W,0.4522,blend,0
 2026-11-08,Champions League Women,Esbjerg W (Den),Ferencvaros W (Hun),total,Under 59.5,0.5339,blend,1
-2026-11-08,Bambusa Kvindeligaen Women,Skanderborg W,Horsens W,total,Over 53.5,0.5234,blend,0
 2026-11-08,Elkjop-ligaen Women,Fjellhammer W,Utleira W,total,Over 54.75,0.5196,blend,1
 2026-11-08,Champions League Women,Metz W (Fra),Odense W (Den),total,Over 59,0.5118,blend,1
-2026-11-08,Elkjop-ligaen Women,Oppsal W,Follo W,match,Oppsal W,0.4522,blend,0
+2026-11-08,Elkjop-ligaen Women,Gjerpen W,Fana W,total,Over 56.25,0.502,blend,0
+2026-11-08,Elkjop-ligaen Women,Oppsal W,Follo W,total,Under 59.5,0.5422,blend,0
+2026-11-08,Bambusa Kvindeligaen Women,Skanderborg W,Horsens W,total,Over 53.5,0.5234,blend,0
 2026-11-10,SHE Women,H 65 Hoor W,Boden W,hcap,Boden W +0.5,0.511,blend,0
-2026-11-10,SHE Women,H 65 Hoor W,Boden W,match,H 65 Hoor W,0.4582,blend,1
 2026-11-10,Liga Nationala Women,Zalau W,Dunarea Braila W,hcap,Dunarea Braila W — draw no bet,0.7363,blend,1
+2026-11-10,SHE Women,H 65 Hoor W,Boden W,match,H 65 Hoor W,0.4582,blend,1
 2026-11-10,SHE Women,H 65 Hoor W,Boden W,total,Over 59,0.5269,blend,1
 2026-11-10,Liga Nationala Women,Zalau W,Dunarea Braila W,total,Over 55.5,0.5043,blend,0
 2026-11-10,Bambusa Kvindeligaen Women,Esbjerg W,Ikast Handbold W,total,Under 61.25,0.546,blend,1
-2026-11-11,Bambusa Kvindeligaen Women,Horsens W,Ringkobing W,match,Horsens W,0.5475,blend,1
 2026-11-11,Division de Honor Women,Sporting La Rioja W,Malaga W,hcap,Malaga W — draw no bet,0.6624,blend,1
 2026-11-11,HLA,Bregenz,Krems,hcap,Bregenz — draw no bet,0.5972,blend,0
 2026-11-11,NLA,RTV Basel,Wacker Thun,hcap,Wacker Thun +0.5,0.5444,blend,1
@@ -1225,31 +1224,32 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-11,Division 1 Women,Besancon W,Plan de Cuques W,match,Besancon W,0.589,blend,1
 2026-11-11,HLA,Bregenz,Krems,match,Bregenz,0.5769,blend,0
 2026-11-11,NLA,RTV Basel,Wacker Thun,match,RTV Basel,0.4598,blend,0
-2026-11-11,HLA,Bregenz,Krems,total,Over 60.25,0.5297,blend,1
+2026-11-11,Bambusa Kvindeligaen Women,Horsens W,Ringkobing W,match,Horsens W,0.5475,blend,1
 2026-11-11,NLA,Pfadi Winterthur,HC Kriens,total,Under 64,0.5325,blend,0
-2026-11-11,Bambusa Kvindeligaen Women,EH Aalborg W,NFH W,total,Under 58.5,0.5204,blend,1
-2026-11-11,Division 1 Women,Saint Amand W,Metz W,total,Over 57.25,0.5183,blend,1
-2026-11-11,Division 1 Women,Besancon W,Plan de Cuques W,total,Under 56,0.518,blend,0
-2026-11-11,NLA,Zurich,Bern,total,Over 60.5,0.5099,blend,0
-2026-11-11,Liga Nationala Women,Targu Jiu W,Bistrita W,total,Under 57.5,0.5081,blend,0
-2026-11-11,Bambusa Kvindeligaen Women,Horsens W,Ringkobing W,total,Over 59.5,0.5069,blend,1
-2026-11-11,Bambusa Kvindeligaen Women,HOJ W,Viborg W,total,Over 56.75,0.5041,blend,1
 2026-11-11,Division 1 Women,Nice W,Paris 92 W,total,Under 55.75,0.5016,blend,1
+2026-11-11,Bambusa Kvindeligaen Women,HOJ W,Viborg W,total,Over 56.75,0.5041,blend,1
 2026-11-11,NLA,RTV Basel,Wacker Thun,total,Under 64.75,0.5525,blend,1
-2026-11-12,Elkjop-ligaen Women,Utleira W,Oppsal W,match,Utleira W,0.4845,blend,0
+2026-11-11,Liga Nationala Women,Targu Jiu W,Bistrita W,total,Under 57.5,0.5081,blend,0
+2026-11-11,NLA,Zurich,Bern,total,Over 60.5,0.5099,blend,0
+2026-11-11,Bambusa Kvindeligaen Women,Horsens W,Ringkobing W,total,Over 59.5,0.5069,blend,1
+2026-11-11,Division 1 Women,Saint Amand W,Metz W,total,Over 57.25,0.5183,blend,1
+2026-11-11,Bambusa Kvindeligaen Women,EH Aalborg W,NFH W,total,Under 58.5,0.5204,blend,1
+2026-11-11,HLA,Bregenz,Krems,total,Over 60.25,0.5297,blend,1
+2026-11-11,Division 1 Women,Besancon W,Plan de Cuques W,total,Under 56,0.518,blend,0
+2026-11-12,1. Division,Midtjylland,Sydhavsoerne,match,Midtjylland,0.5115,blend,1
 2026-11-12,Elkjop-ligaen Women,Utleira W,Oppsal W,hcap,Utleira W +0.5,0.575,blend,0
 2026-11-12,1. Division,Midtjylland,Sydhavsoerne,hcap,Midtjylland — draw no bet,0.5651,blend,1
-2026-11-12,Olis Deildin,Afturelding,IBV Vestmannaeyjar,match,Afturelding,0.5984,blend,1
-2026-11-12,1. Division,Midtjylland,Sydhavsoerne,match,Midtjylland,0.5115,blend,1
-2026-11-12,Olis Deildin,FH Hafnarfjordur,Valur,match,FH Hafnarfjordur,0.4481,blend,1
 2026-11-12,Olis Deildin,FH Hafnarfjordur,Valur,hcap,FH Hafnarfjordur +1.25,0.5332,blend,1
+2026-11-12,Olis Deildin,Afturelding,IBV Vestmannaeyjar,match,Afturelding,0.5984,blend,1
+2026-11-12,Elkjop-ligaen Women,Utleira W,Oppsal W,match,Utleira W,0.4845,blend,0
+2026-11-12,DHB Pokal,Flensburg-H.,Gummersbach,total,Under 64.25,0.5124,blend,0
+2026-11-12,1. Division,Midtjylland,Sydhavsoerne,total,Under 62.5,0.5534,blend,0
 2026-11-12,SHE Women,Skovde W,Savehof W,total,Over 56.5,0.5508,blend,0
 2026-11-12,Elkjop-ligaen Women,Utleira W,Oppsal W,total,Under 55.5,0.5288,blend,1
 2026-11-12,Olis Deildin,Afturelding,IBV Vestmannaeyjar,total,Over 61.5,0.5144,blend,0
-2026-11-12,DHB Pokal,Flensburg-H.,Gummersbach,total,Under 64.25,0.5124,blend,0
 2026-11-12,Superleague,CSKA Moscow,Krasnodar,total,Over 60.75,0.5043,blend,1
 2026-11-12,DHB Pokal,MT Melsungen,Bergischer,total,Over 58.25,0.5021,blend,1
-2026-11-12,1. Division,Midtjylland,Sydhavsoerne,total,Under 62.5,0.5534,blend,0
+2026-11-12,Olis Deildin,FH Hafnarfjordur,Valur,match,FH Hafnarfjordur,0.4481,blend,1
 2026-11-13,Starligue,Selestat,Saran,match,Selestat,0.4813,blend,0
 2026-11-13,Starligue,Chambery Savoie,Nimes,match,Chambery Savoie,0.5251,blend,0
 2026-11-13,Starligue,Cesson Rennes-Metropole,Toulouse,match,Toulouse,0.5266,blend,1
@@ -1257,10 +1257,10 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-13,Proligue,Besancon,Frontignan,match,Besancon,0.5905,blend,1
 2026-11-13,Starligue,Selestat,Saran,hcap,Selestat +1.25,0.5416,blend,1
 2026-11-13,Proligue,Creteil,Pontault,hcap,Pontault -1.25,0.5037,blend,0
-2026-11-13,Premijer liga,Gorica,Sesvete,match,Gorica,0.4514,blend,0
 2026-11-13,Starligue,Chambery Savoie,Nimes,hcap,Chambery Savoie — draw no bet,0.568,blend,0
 2026-11-13,Liga ASOBAL,Villa de Aranda,Nava,hcap,Villa de Aranda — draw no bet,0.5793,blend,1
 2026-11-13,Starligue,Cesson Rennes-Metropole,Toulouse,hcap,Toulouse — draw no bet,0.583,blend,1
+2026-11-13,Premijer liga,Gorica,Sesvete,match,Gorica,0.4514,blend,0
 2026-11-13,Proligue,Saintes,Cherbourg,match,Cherbourg,0.6678,blend,1
 2026-11-13,1. NLB Liga,Krka,Slovan,total,Over 59.5,0.5531,blend,1
 2026-11-13,Proligue,Creteil,Pontault,match,Pontault,0.4914,blend,0
@@ -1278,7 +1278,6 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-13,Starligue,Cesson Rennes-Metropole,Toulouse,total,Over 60.5,0.525,blend,1
 2026-11-13,Superleague Women,Dinamo-Sinara W,Rostov-Don W,total,Over 59.5,0.5298,blend,0
 2026-11-13,Proligue,Creteil,Pontault,total,Under 61.75,0.5197,blend,1
-2026-11-14,Bundesliga,Bergischer,Eisenach,match,Bergischer,0.5306,blend,1
 2026-11-14,Herre Handbold Ligaen,Holstebro,Mors,match,Holstebro,0.5758,blend,1
 2026-11-14,Proligue,Sarrebourg,Valence,match,Valence,0.6287,blend,0
 2026-11-14,Champions League Women,Storhamar W (Nor),NFH W (Den),match,Storhamar W (Nor),0.652,blend,0
@@ -1286,11 +1285,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-14,Herre Handbold Ligaen,Kolding,Ringsted,hcap,Kolding +0.5,0.6135,blend,1
 2026-11-14,Liga ASOBAL,Cuenca,Caserio Ciudad Real,hcap,Cuenca +0.5,0.548,blend,0
 2026-11-14,Bundesliga,Bergischer,Eisenach,hcap,Bergischer — draw no bet,0.6277,blend,1
-2026-11-14,Liga ASOBAL,Cuenca,Caserio Ciudad Real,match,Cuenca,0.5271,blend,0
+2026-11-14,Herre Handbold Ligaen,Holstebro,Mors,hcap,Holstebro — draw no bet,0.6459,blend,1
 2026-11-14,Champions League Women,Storhamar W (Nor),NFH W (Den),hcap,Storhamar W (Nor) — draw no bet,0.6981,blend,0
+2026-11-14,Liga ASOBAL,Cuenca,Caserio Ciudad Real,match,Cuenca,0.5271,blend,0
 2026-11-14,Superleague Women,Krasnodar W,Togliatti W,hcap,Krasnodar W +1.25,0.5421,blend,1
 2026-11-14,Herre Handbold Ligaen,Kolding,Ringsted,match,Kolding,0.5248,blend,1
-2026-11-14,Herre Handbold Ligaen,Holstebro,Mors,hcap,Holstebro — draw no bet,0.6459,blend,1
+2026-11-14,Bundesliga,Bergischer,Eisenach,match,Bergischer,0.5306,blend,1
 2026-11-14,Bundesliga,Erlangen,Hamburg,match,Erlangen,0.5084,blend,1
 2026-11-14,Liga ASOBAL,Puente Genil,Morrazo Cangas,match,Puente Genil,0.5221,blend,1
 2026-11-14,Proligue,Sarrebourg,Valence,total,Under 59.75,0.5008,blend,0
@@ -1311,50 +1311,51 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-15,EHF European League Women,Dunarea Braila W (Rou),Molde W (Nor),match,Dunarea Braila W (Rou),0.6406,blend,1
 2026-11-15,2. Bundesliga,Ferndorf,Leipzig,match,Leipzig,0.6467,blend,1
 2026-11-15,Herre Handbold Ligaen,Nordsjaelland,Skive,match,Nordsjaelland,0.6614,blend,1
-2026-11-15,Handbollsligan,Skovde,Kristianstad,hcap,Kristianstad — draw no bet,0.6124,blend,0
+2026-11-15,NB I,Budai Farkasok,PLER,hcap,PLER — draw no bet,0.6204,blend,0
 2026-11-15,Bundesliga,Gummersbach,Hannover-Burgdorf,match,Gummersbach,0.7154,blend,1
 2026-11-15,Bundesliga,SC Magdeburg,Flensburg-H.,match,SC Magdeburg,0.719,blend,1
 2026-11-15,Champions League Women,Ferencvaros W (Hun),Esbjerg W (Den),hcap,Ferencvaros W (Hun) — draw no bet,0.5397,blend,0
 2026-11-15,1. Division,Koge,Vendsyssel,hcap,Vendsyssel — draw no bet,0.5715,blend,0
-2026-11-15,NB I,Budai Farkasok,PLER,match,PLER,0.5763,blend,0
-2026-11-15,NB I,Budai Farkasok,PLER,hcap,PLER — draw no bet,0.6204,blend,0
+2026-11-15,Handbollsligan,Skovde,Kristianstad,hcap,Kristianstad — draw no bet,0.6124,blend,0
 2026-11-15,Extraliga,Plzen,Dukla Prague,hcap,Plzen +1.25,0.6708,blend,1
+2026-11-15,NB I,Budai Farkasok,PLER,match,PLER,0.5763,blend,0
 2026-11-15,Superleague,Dynamo Sungul,Saratov,match,Dynamo Sungul,0.672,blend,1
 2026-11-15,Handbollsligan,Skovde,Kristianstad,match,Kristianstad,0.5726,blend,0
-2026-11-15,2. Bundesliga,Grosswallstadt,Nordhorn-Lingen,total,Under 62.5,0.5478,blend,1
-2026-11-15,2. Bundesliga,Grosswallstadt,Nordhorn-Lingen,match,Grosswallstadt,0.5149,blend,0
 2026-11-15,2. Bundesliga,Coburg 2000,Lubeck-Schwartau,total,Over 59.25,0.5169,blend,0
-2026-11-15,2. Bundesliga,Ferndorf,Leipzig,total,Over 59.5,0.5181,blend,0
+2026-11-15,2. Bundesliga,Grosswallstadt,Nordhorn-Lingen,match,Grosswallstadt,0.5149,blend,0
+2026-11-15,EHF European League Women,Bera Bera W (Esp),Gran Canaria W (Esp),match,Bera Bera W (Esp),0.5531,blend,0
 2026-11-15,1. Division,Tonder,Lemvig,total,Under 60.25,0.519,blend,0
 2026-11-15,Bundesliga,MT Melsungen,Bietigheim-Metterzimmern,total,Over 59.5,0.5262,blend,1
 2026-11-15,Herre Handbold Ligaen,Nordsjaelland,Skive,total,Under 63.5,0.5278,blend,0
 2026-11-15,Champions League Women,Ferencvaros W (Hun),Esbjerg W (Den),total,Under 58.5,0.5314,blend,0
 2026-11-15,Superleague,Stavropol,Chekhovskiye Medvedi,total,Under 60,0.5363,blend,0
-2026-11-15,EHF European League Women,Bera Bera W (Esp),Gran Canaria W (Esp),match,Bera Bera W (Esp),0.5531,blend,0
 2026-11-15,Liga Nationala Women,Baia Mare W,Iasi W,total,Over 54.5,0.541,blend,0
-2026-11-15,Liga Nationala Women,SCM Craiova W,Targu Jiu W,total,Over 52.5,0.5419,blend,0
+2026-11-15,Extraliga,Plzen,Dukla Prague,total,Over 58.25,0.5416,blend,0
+2026-11-15,2. Bundesliga,Ferndorf,Leipzig,total,Over 59.5,0.5181,blend,0
 2026-11-15,Bundesliga,SC Magdeburg,Flensburg-H.,total,Under 64.5,0.5434,blend,0
+2026-11-15,Liga Nationala Women,SCM Craiova W,Targu Jiu W,total,Over 52.5,0.5419,blend,0
+2026-11-15,Liga ASOBAL,Atl. Valladolid,Horneo Alicante,total,Over 59.5,0.5549,blend,0
+2026-11-15,Champions League Women,Odense W (Den),Metz W (Fra),total,Under 60.5,0.5518,blend,0
+2026-11-15,Champions League Women,Ferencvaros W (Hun),Esbjerg W (Den),match,Ferencvaros W (Hun),0.4943,blend,0
+2026-11-15,2. Bundesliga,Grosswallstadt,Nordhorn-Lingen,total,Under 62.5,0.5478,blend,1
 2026-11-15,Superleague,Dynamo Sungul,Saratov,total,Under 58.75,0.5456,blend,1
 2026-11-15,NB I,Balatonfuredi,Dabas,total,Over 60.5,0.5493,blend,0
-2026-11-15,Champions League Women,Odense W (Den),Metz W (Fra),total,Under 60.5,0.5518,blend,0
-2026-11-15,Liga ASOBAL,Atl. Valladolid,Horneo Alicante,total,Over 59.5,0.5549,blend,0
-2026-11-15,Champions League Women,Ferencvaros W (Hun),Esbjerg W (Den),match,Ferencvaros W (Hun),0.4943,blend,0
-2026-11-15,Extraliga,Plzen,Dukla Prague,total,Over 58.25,0.5416,blend,0
+2026-11-16,Herre Handbold Ligaen,Fredericia,Skjern,total,Over 59.75,0.5002,blend,1
+2026-11-16,Superleague,Kaustik,Dinamo Astrakhan,total,Under 64.75,0.5332,blend,0
 2026-11-16,Herre Handbold Ligaen,Fredericia,Skjern,match,Fredericia,0.5262,blend,0
 2026-11-16,Superleague,Kaustik,Dinamo Astrakhan,match,Dinamo Astrakhan,0.558,blend,1
-2026-11-16,Superleague,Kaustik,Dinamo Astrakhan,total,Under 64.75,0.5332,blend,0
-2026-11-16,Herre Handbold Ligaen,Fredericia,Skjern,total,Over 59.75,0.5002,blend,1
-2026-11-17,EHF European League,FH Hafnarfjordur,Maritimo,hcap,Maritimo — draw no bet,0.6131,blend,1
-2026-11-17,EHF European League,Tatabanya,Valur,hcap,Tatabanya — draw no bet,0.6045,blend,1
-2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,hcap,CD Bidasoa Irun — draw no bet,0.5446,blend,1
-2026-11-17,EHF European League,Holstebro,Torrelavega,hcap,Torrelavega — draw no bet,0.5368,blend,1
-2026-11-17,EHF European League,St. Raphael,Hammarby,hcap,Hammarby — draw no bet,0.5168,blend,1
-2026-11-17,Liga Nationala Women,Ramnicu Valcea W,CSM Bucuresti W,match,CSM Bucuresti W,0.6886,blend,0
-2026-11-17,EHF European League,La Rioja,Wybrzeze Gdansk,match,La Rioja,0.6345,blend,0
 2026-11-17,EHF European League,FH Hafnarfjordur,Maritimo,match,Maritimo,0.5329,blend,1
-2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,match,CD Bidasoa Irun,0.4841,blend,1
-2026-11-17,EHF European League,Holstebro,Torrelavega,match,Holstebro,0.4653,blend,0
 2026-11-17,EHF European League,Tatabanya,Valur,match,Tatabanya,0.61,blend,1
+2026-11-17,EHF European League,La Rioja,Wybrzeze Gdansk,match,La Rioja,0.6345,blend,0
+2026-11-17,Liga Nationala Women,Ramnicu Valcea W,CSM Bucuresti W,match,CSM Bucuresti W,0.6886,blend,0
+2026-11-17,EHF European League,Tatabanya,Valur,hcap,Tatabanya — draw no bet,0.6045,blend,1
+2026-11-17,EHF European League,Holstebro,Torrelavega,hcap,Torrelavega — draw no bet,0.5368,blend,1
+2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,hcap,CD Bidasoa Irun — draw no bet,0.5446,blend,1
+2026-11-17,EHF European League,FH Hafnarfjordur,Maritimo,hcap,Maritimo — draw no bet,0.6131,blend,1
+2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,match,CD Bidasoa Irun,0.4841,blend,1
+2026-11-17,EHF European League,St. Raphael,Hammarby,hcap,Hammarby — draw no bet,0.5168,blend,1
+2026-11-17,EHF European League,Holstebro,Torrelavega,match,Holstebro,0.4653,blend,0
+2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,total,Over 63.75,0.5354,blend,1
 2026-11-17,EHF European League,FH Hafnarfjordur,Maritimo,total,Under 67.75,0.5713,blend,0
 2026-11-17,EHF European League,St. Raphael,Hammarby,total,Under 60.5,0.5086,blend,0
 2026-11-17,EHF European League,St. Raphael,Hammarby,match,St. Raphael,0.4534,blend,0
@@ -1366,8 +1367,6 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-17,EHF European League,Bergischer,Sesvete,total,Under 62.5,0.5426,blend,0
 2026-11-17,EHF European League,Slovan,Mors,total,Under 65.25,0.5563,blend,1
 2026-11-17,EHF European League,Izvidac,Kadetten Schaffhausen,total,Under 67.75,0.5693,blend,1
-2026-11-17,EHF European League,CD Bidasoa Irun,Limoges,total,Over 63.75,0.5354,blend,1
-2026-11-18,Bambusa Kvindeligaen Women,Odense W,EH Aalborg W,total,Under 61.75,0.5568,blend,1
 2026-11-18,1. NLB Liga,Gorenje,Krka,hcap,Gorenje — draw no bet,0.5782,blend,0
 2026-11-18,Bambusa Kvindeligaen Women,Ringkobing W,Silkeborg-Voel W,hcap,Ringkobing W — draw no bet,0.5266,blend,0
 2026-11-18,Champions League,Aalborg,Fuchse Berlin,hcap,Aalborg — draw no bet,0.5097,blend,1
@@ -1375,189 +1374,189 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-18,Bambusa Kvindeligaen Women,Ringkobing W,Silkeborg-Voel W,match,Ringkobing W,0.5087,blend,0
 2026-11-18,1. NLB Liga,Gorenje,Krka,match,Gorenje,0.5069,blend,0
 2026-11-18,Champions League,Aalborg,Fuchse Berlin,match,Fuchse Berlin,0.4605,blend,0
+2026-11-18,Bambusa Kvindeligaen Women,Odense W,EH Aalborg W,total,Under 61.75,0.5568,blend,1
 2026-11-18,Liga Nationala,Timisoara,Cluj,total,Over 56.5,0.542,blend,1
-2026-11-18,Champions League,Wisla Plock,Veszprem,total,Over 61.5,0.506,blend,0
-2026-11-18,Bambusa Kvindeligaen Women,Skanderborg W,Ikast Handbold W,total,Under 56.5,0.5364,blend,1
-2026-11-18,1. NLB Liga,Skofljica,Slovenj Gradec,total,Under 64.5,0.5304,blend,1
-2026-11-18,Division 1 Women,Brest Bretagne W,Saint Amand W,total,Over 57.25,0.5304,blend,0
 2026-11-18,Division 1 Women,Nice W,Chambray Touraine W,total,Over 53.75,0.523,blend,1
-2026-11-18,Division 1 Women,Paris 92 W,Dijon W,total,Over 56,0.521,blend,1
-2026-11-18,Bambusa Kvindeligaen Women,HOJ W,Esbjerg W,total,Over 59.25,0.5138,blend,1
-2026-11-18,Bambusa Kvindeligaen Women,Viborg W,Sonderjyske W,total,Under 60.25,0.5127,blend,0
-2026-11-18,Bambusa Kvindeligaen Women,NFH W,Horsens W,total,Over 56.75,0.5067,blend,0
-2026-11-18,Champions League,Aalborg,Fuchse Berlin,total,Under 64.5,0.5037,blend,0
+2026-11-18,Bambusa Kvindeligaen Women,Skanderborg W,Ikast Handbold W,total,Under 56.5,0.5364,blend,1
 2026-11-18,Bambusa Kvindeligaen Women,Ringkobing W,Silkeborg-Voel W,total,Under 63.25,0.5378,blend,1
-2026-11-19,Olis Deildin,IBV Vestmannaeyjar,Fram,match,IBV Vestmannaeyjar,0.6262,blend,0
-2026-11-19,Elkjop-ligaen,Bergen,Follo,match,Bergen,0.6484,blend,1
-2026-11-19,Champions League,MT Melsungen,PSG,match,PSG,0.5824,blend,1
-2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,hcap,Cesson Rennes-Metropole -1.25,0.517,blend,0
-2026-11-19,Champions League,MT Melsungen,PSG,hcap,PSG — draw no bet,0.6979,blend,1
-2026-11-19,Herre Handbold Ligaen,Ringsted,Fredericia,match,Fredericia,0.6893,blend,1
-2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,match,Dunkerque,0.4642,blend,0
+2026-11-18,Bambusa Kvindeligaen Women,NFH W,Horsens W,total,Over 56.75,0.5067,blend,0
+2026-11-18,Bambusa Kvindeligaen Women,Viborg W,Sonderjyske W,total,Under 60.25,0.5127,blend,0
+2026-11-18,Bambusa Kvindeligaen Women,HOJ W,Esbjerg W,total,Over 59.25,0.5138,blend,1
+2026-11-18,Champions League,Wisla Plock,Veszprem,total,Over 61.5,0.506,blend,0
+2026-11-18,Champions League,Aalborg,Fuchse Berlin,total,Under 64.5,0.5037,blend,0
+2026-11-18,Division 1 Women,Brest Bretagne W,Saint Amand W,total,Over 57.25,0.5304,blend,0
+2026-11-18,1. NLB Liga,Skofljica,Slovenj Gradec,total,Under 64.5,0.5304,blend,1
+2026-11-18,Division 1 Women,Paris 92 W,Dijon W,total,Over 56,0.521,blend,1
 2026-11-19,Starligue,Caen,Nimes,match,Nimes,0.5223,blend,0
+2026-11-19,Champions League,MT Melsungen,PSG,hcap,PSG — draw no bet,0.6979,blend,1
+2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,hcap,Cesson Rennes-Metropole -1.25,0.517,blend,0
+2026-11-19,Herre Handbold Ligaen,Ringsted,Fredericia,match,Fredericia,0.6893,blend,1
+2026-11-19,Olis Deildin,IBV Vestmannaeyjar,Fram,match,IBV Vestmannaeyjar,0.6262,blend,0
+2026-11-19,Champions League,MT Melsungen,PSG,match,PSG,0.5824,blend,1
+2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,match,Dunkerque,0.4642,blend,0
+2026-11-19,Elkjop-ligaen,Bergen,Follo,match,Bergen,0.6484,blend,1
 2026-11-19,Olis Deildin,IBV Vestmannaeyjar,Fram,total,Over 60.5,0.5564,blend,0
-2026-11-19,Liga Nationala,Minaur Baia Mare,Steaua Bucuresti,total,Over 59.5,0.5116,blend,1
-2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,total,Over 58.5,0.5227,blend,0
-2026-11-19,Starligue,Caen,Nimes,total,Under 63.25,0.5247,blend,0
-2026-11-19,Herre Handbold Ligaen,Ringsted,Fredericia,total,Under 62.5,0.5592,blend,1
-2026-11-19,Champions League,GOG,SC Magdeburg,total,Under 66.5,0.5391,blend,0
 2026-11-19,Elkjop-ligaen,Bergen,Follo,total,Under 61.5,0.545,blend,1
-2026-11-19,Champions League,Kielce,Barcelona,total,Over 62.5,0.5081,blend,0
+2026-11-19,Champions League,GOG,SC Magdeburg,total,Under 66.5,0.5391,blend,0
 2026-11-19,Champions League,Sporting,Din. Bucuresti,total,Over 62.5,0.5389,blend,1
-2026-11-20,Olis Deildin,Stjarnan,Selfoss,match,Stjarnan,0.7062,blend,1
-2026-11-20,Superliga,Piotrkowianin Piotrkow,Stal Mielec,match,Stal Mielec,0.5691,blend,1
-2026-11-20,Bundesliga,Erlangen,HBW Balingen-Weilstetten,match,Erlangen,0.6054,blend,0
-2026-11-20,Bundesliga,Hannover-Burgdorf,Stuttgart,match,Hannover-Burgdorf,0.6207,blend,0
-2026-11-20,Handbollsligan,Hallby,Skovde,match,Skovde,0.6442,blend,1
-2026-11-20,2. Bundesliga,Minden,Nordhorn-Lingen,match,Minden,0.6726,blend,1
+2026-11-19,Starligue,Caen,Nimes,total,Under 63.25,0.5247,blend,0
+2026-11-19,Starligue,Dunkerque,Cesson Rennes-Metropole,total,Over 58.5,0.5227,blend,0
+2026-11-19,Liga Nationala,Minaur Baia Mare,Steaua Bucuresti,total,Over 59.5,0.5116,blend,1
+2026-11-19,Champions League,Kielce,Barcelona,total,Over 62.5,0.5081,blend,0
+2026-11-19,Herre Handbold Ligaen,Ringsted,Fredericia,total,Under 62.5,0.5592,blend,1
 2026-11-20,Starligue,St. Raphael,Chartres,match,St. Raphael,0.677,blend,1
+2026-11-20,2. Bundesliga,Minden,Nordhorn-Lingen,match,Minden,0.6726,blend,1
+2026-11-20,Superliga,Piotrkowianin Piotrkow,Stal Mielec,match,Stal Mielec,0.5691,blend,1
+2026-11-20,Bundesliga,Hannover-Burgdorf,Stuttgart,match,Hannover-Burgdorf,0.6207,blend,0
+2026-11-20,Bundesliga,Erlangen,HBW Balingen-Weilstetten,match,Erlangen,0.6054,blend,0
+2026-11-20,Olis Deildin,Stjarnan,Selfoss,match,Stjarnan,0.7062,blend,1
+2026-11-20,Handbollsligan,Hallby,Skovde,match,Skovde,0.6442,blend,1
 2026-11-20,HLA,Fuchse,Ferlach,hcap,Ferlach +0.5,0.5066,blend,1
 2026-11-20,Handbollsligan,Helsingborg,Karlskrona,hcap,Helsingborg — draw no bet,0.6364,blend,1
 2026-11-20,Handbollsligan,Savehof,Malmo,hcap,Savehof +0.5,0.5858,blend,1
 2026-11-20,Herre Handbold Ligaen,Kolding,Holstebro,hcap,Holstebro — draw no bet,0.6158,blend,1
 2026-11-20,Bundesliga,Erlangen,HBW Balingen-Weilstetten,hcap,Erlangen — draw no bet,0.6202,blend,0
-2026-11-20,Herre Handbold Ligaen,Kolding,Holstebro,match,Holstebro,0.5642,blend,1
 2026-11-20,2. Bundesliga,Essen,Hagen,hcap,Hagen — draw no bet,0.6386,blend,1
 2026-11-20,Liga ASOBAL,Caserio Ciudad Real,Torrelavega,hcap,Torrelavega — draw no bet,0.6575,blend,0
 2026-11-20,2. Bundesliga,Minden,Nordhorn-Lingen,hcap,Minden — draw no bet,0.6918,blend,1
 2026-11-20,Superliga,Piotrkowianin Piotrkow,Stal Mielec,hcap,Stal Mielec — draw no bet,0.6924,blend,1
+2026-11-20,Herre Handbold Ligaen,Kolding,Holstebro,match,Holstebro,0.5642,blend,1
 2026-11-20,Proligue,Valence,Pontault,hcap,Pontault +0.5,0.567,blend,1
 2026-11-20,Liga ASOBAL,Caserio Ciudad Real,Torrelavega,match,Torrelavega,0.5628,blend,0
 2026-11-20,Proligue,Istres,Besancon,match,Istres,0.6465,blend,0
 2026-11-20,2. Bundesliga,Essen,Hagen,match,Hagen,0.5514,blend,1
-2026-11-20,2. Bundesliga,Lubeck-Schwartau,Grosswallstadt,total,Under 61.25,0.5155,blend,1
 2026-11-20,Handbollsligan,Helsingborg,Karlskrona,match,Helsingborg,0.5574,blend,1
 2026-11-20,Proligue,Ivry,Saintes,total,Over 61,0.5156,blend,1
 2026-11-20,Superliga Women,Start Elblag W,MKS Lublin W,total,Over 58.5,0.5163,blend,1
 2026-11-20,Bundesliga,Hannover-Burgdorf,Stuttgart,total,Under 59.5,0.5176,blend,0
 2026-11-20,Proligue,Cherbourg,Massy Essonne,total,Over 62,0.5176,blend,0
-2026-11-20,Handbollsligan,Helsingborg,Karlskrona,total,Under 61.5,0.5211,blend,1
+2026-11-20,Liga Nationala Women,Dunarea Braila W,Bistrita W,total,Under 57.5,0.5205,blend,1
 2026-11-20,2. Bundesliga,Minden,Nordhorn-Lingen,total,Over 59.25,0.5252,blend,1
 2026-11-20,Olis Deildin,Stjarnan,Selfoss,total,Over 62.75,0.5289,blend,1
 2026-11-20,2. Bundesliga,Essen,Hagen,total,Under 62.5,0.5375,blend,0
-2026-11-20,Liga Nationala Women,Dunarea Braila W,Bistrita W,total,Under 57.5,0.5205,blend,1
+2026-11-20,Handbollsligan,Helsingborg,Karlskrona,total,Under 61.5,0.5211,blend,1
 2026-11-20,Liga ASOBAL,Caserio Ciudad Real,Torrelavega,total,Under 62.5,0.5382,blend,1
-2026-11-20,1. NLB Liga,Jeruzalem Ormoz,Loka,match,Loka,0.5473,blend,0
-2026-11-20,Herre Handbold Ligaen,Kolding,Holstebro,total,Under 65.25,0.5377,blend,0
-2026-11-20,HLA,Fuchse,Ferlach,match,Fuchse,0.4731,blend,0
-2026-11-20,Proligue,Valence,Pontault,match,Pontault,0.4694,blend,1
-2026-11-20,Handbollsligan,Savehof,Malmo,match,Savehof,0.5342,blend,1
-2026-11-20,HLA,Fuchse,Ferlach,total,Over 58,0.5479,blend,0
 2026-11-20,Bundesliga,Erlangen,HBW Balingen-Weilstetten,total,Over 58,0.5397,blend,1
+2026-11-20,HLA,Fuchse,Ferlach,total,Over 58,0.5479,blend,0
+2026-11-20,1. NLB Liga,Jeruzalem Ormoz,Loka,match,Loka,0.5473,blend,0
+2026-11-20,2. Bundesliga,Lubeck-Schwartau,Grosswallstadt,total,Under 61.25,0.5155,blend,1
 2026-11-20,1. Division,Stoholm,Raekker Molle,total,Under 62,0.5782,blend,1
-2026-11-21,HLA,Aon Fivers,Linz,match,Aon Fivers,0.6122,blend,1
-2026-11-21,Bundesliga,Bietigheim-Metterzimmern,Bergischer,hcap,Bietigheim-Metterzimmern — draw no bet,0.5518,blend,0
-2026-11-21,Handbollsligan,Onnereds,Skanela,match,Onnereds,0.6245,blend,0
-2026-11-21,2. Bundesliga,N-Lubbecke,Ferndorf,match,N-Lubbecke,0.6251,blend,1
-2026-11-21,Herre Handbold Ligaen,Mors,Skjern,match,Skjern,0.6257,blend,1
-2026-11-21,Handbollsligan,Hammarby,Amo HK,match,Hammarby,0.6752,blend,1
-2026-11-21,Elkjop-ligaen Women,Sola W,Molde W,match,Sola W,0.677,blend,0
+2026-11-20,Proligue,Valence,Pontault,match,Pontault,0.4694,blend,1
+2026-11-20,HLA,Fuchse,Ferlach,match,Fuchse,0.4731,blend,0
+2026-11-20,Handbollsligan,Savehof,Malmo,match,Savehof,0.5342,blend,1
+2026-11-20,Herre Handbold Ligaen,Kolding,Holstebro,total,Under 65.25,0.5377,blend,0
 2026-11-21,Bundesliga,Eisenach,MT Melsungen,match,MT Melsungen,0.6858,blend,0
+2026-11-21,Elkjop-ligaen Women,Sola W,Molde W,match,Sola W,0.677,blend,0
+2026-11-21,Handbollsligan,Hammarby,Amo HK,match,Hammarby,0.6752,blend,1
+2026-11-21,HLA,Aon Fivers,Linz,match,Aon Fivers,0.6122,blend,1
+2026-11-21,2. Bundesliga,N-Lubbecke,Ferndorf,match,N-Lubbecke,0.6251,blend,1
+2026-11-21,Handbollsligan,Onnereds,Skanela,match,Onnereds,0.6245,blend,0
 2026-11-21,Liga ASOBAL,Puerto Sagunto,Cuenca,hcap,Puerto Sagunto — draw no bet,0.5496,blend,0
-2026-11-21,NB I,Dabas,Szigetszentmiklosi,hcap,Szigetszentmiklosi — draw no bet,0.5775,blend,1
-2026-11-21,Handbollsligan,Onnereds,Skanela,hcap,Onnereds — draw no bet,0.6783,blend,0
+2026-11-21,Herre Handbold Ligaen,Mors,Skjern,match,Skjern,0.6257,blend,1
+2026-11-21,Bundesliga,Bietigheim-Metterzimmern,Bergischer,hcap,Bietigheim-Metterzimmern — draw no bet,0.5518,blend,0
+2026-11-21,Herre Handbold Ligaen,Mors,Skjern,hcap,Skjern — draw no bet,0.6925,blend,1
+2026-11-21,Bambusa Kvindeligaen Women,Sonderjyske W,HOJ W,hcap,Sonderjyske W — draw no bet,0.6083,blend,0
 2026-11-21,Division 1 Women,Saint Amand W,Plan de Cuques W,hcap,Saint Amand W — draw no bet,0.6152,blend,1
-2026-11-21,Liga ASOBAL,Nava,Puente Genil,hcap,Nava — draw no bet,0.6212,blend,0
 2026-11-21,HLA,Alpla Hard,Handball Tirol,hcap,Alpla Hard — draw no bet,0.625,blend,1
 2026-11-21,Division de Honor Plata,Zamora,Amenabar,hcap,Zamora — draw no bet,0.6252,blend,0
 2026-11-21,Division 1,Sasja,Lebbeke,hcap,Sasja — draw no bet,0.6275,blend,0
 2026-11-21,1. Division,Vendsyssel,Tonder,hcap,Tonder — draw no bet,0.6578,blend,1
 2026-11-21,HLA,Aon Fivers,Linz,hcap,Aon Fivers — draw no bet,0.6639,blend,1
-2026-11-21,Herre Handbold Ligaen,Mors,Skjern,hcap,Skjern — draw no bet,0.6925,blend,1
+2026-11-21,Handbollsligan,Onnereds,Skanela,hcap,Onnereds — draw no bet,0.6783,blend,0
 2026-11-21,HLA,Barnbach/K.,Bregenz,match,Barnbach/K.,0.6094,blend,0
-2026-11-21,Bambusa Kvindeligaen Women,Sonderjyske W,HOJ W,hcap,Sonderjyske W — draw no bet,0.6083,blend,0
+2026-11-21,NB I,Dabas,Szigetszentmiklosi,hcap,Szigetszentmiklosi — draw no bet,0.5775,blend,1
 2026-11-21,Bambusa Kvindeligaen Women,Sonderjyske W,HOJ W,match,Sonderjyske W,0.5988,blend,0
-2026-11-21,Division 1,Eynatten-Raeren,Tournai,total,Under 69.5,0.5323,blend,1
+2026-11-21,Liga ASOBAL,Nava,Puente Genil,hcap,Nava — draw no bet,0.6212,blend,0
 2026-11-21,Division 1,Sasja,Lebbeke,match,Sasja,0.5846,blend,0
 2026-11-21,NB I,NEKA,Csurgoi,total,Over 54.5,0.5257,blend,0
 2026-11-21,Handbollsligan,Onnereds,Skanela,total,Under 61.25,0.5258,blend,0
 2026-11-21,1. Division,Norddjurs,Koge,total,Under 64.75,0.5301,blend,0
 2026-11-21,Bambusa Kvindeligaen Women,Skanderborg W,Esbjerg W,total,Under 59.75,0.5307,blend,0
-2026-11-21,Premijer liga,Osijek,Metkovic,match,Osijek,0.5986,blend,1
+2026-11-21,Herre Handbold Ligaen,Mors,Skjern,total,Under 62.5,0.5332,blend,0
 2026-11-21,AXA League,Dudelange,Esch,total,Over 67,0.5344,blend,0
 2026-11-21,Liga ASOBAL,La Rioja,Ademar,total,Over 66,0.5362,blend,0
 2026-11-21,NB I Women,Esztergomi W,NEKA W,total,Over 61.5,0.5378,blend,1
 2026-11-21,Starligue,Saran,Chambery Savoie,total,Under 64.75,0.5433,blend,0
 2026-11-21,Division de Honor Plata,Zamora,Amenabar,total,Under 62.5,0.5437,blend,0
-2026-11-21,Herre Handbold Ligaen,Mors,Skjern,total,Under 62.5,0.5332,blend,0
+2026-11-21,Division 1,Eynatten-Raeren,Tournai,total,Under 69.5,0.5323,blend,1
 2026-11-21,NB I,Veszprem,Tatabanya,total,Over 65.75,0.5473,blend,1
-2026-11-21,Liga ASOBAL,Nava,Puente Genil,total,Over 60,0.5589,blend,1
-2026-11-21,AXA League,Berchem,Kaerjeng,total,Over 64.5,0.5733,blend,1
-2026-11-21,NB I,Dabas,Szigetszentmiklosi,total,Over 60.25,0.5744,blend,1
-2026-11-21,NB I Women,Vasas W,Mosonmagyarovar W,match,Vasas W,0.5531,blend,0
-2026-11-21,Division 1 Women,Saint Amand W,Plan de Cuques W,match,Saint Amand W,0.5707,blend,1
-2026-11-21,Division de Honor Plata,Zamora,Amenabar,match,Zamora,0.5764,blend,0
-2026-11-21,HLA,Alpla Hard,Handball Tirol,match,Alpla Hard,0.5795,blend,1
-2026-11-21,AXA League,Rumelange,Diekirch,match,Rumelange,0.5808,blend,0
 2026-11-21,Bambusa Kvindeligaen Women,Copenhagen W,Viborg W,total,Under 60.75,0.5463,blend,0
-2026-11-22,1. Division Women,Fredericia W,AGF W,match,AGF W,0.5526,blend,1
-2026-11-22,2. Bundesliga,Elbflorenz,Potsdam,match,Elbflorenz,0.587,blend,1
-2026-11-22,Extraliga,Brno,Nove Veseli,match,Brno,0.6001,blend,1
-2026-11-22,Olis Deildin,Thor Akureyri,KA,match,KA,0.6073,blend,1
-2026-11-22,Division de Honor Plata,Quabit Guadalajara,Cisne,match,Quabit Guadalajara,0.6181,blend,1
-2026-11-22,Starligue,Toulouse,Montpellier,match,Montpellier,0.5447,blend,1
-2026-11-22,Herre Handbold Ligaen,Bjerringbro/Silkeborg,GOG,match,GOG,0.6709,blend,0
-2026-11-22,Elkjop-ligaen Women,Fana W,Utleira W,match,Fana W,0.6805,blend,1
-2026-11-22,1. Division Women,Fredericia W,AGF W,hcap,AGF W — draw no bet,0.6219,blend,1
+2026-11-21,AXA League,Rumelange,Diekirch,match,Rumelange,0.5808,blend,0
+2026-11-21,HLA,Alpla Hard,Handball Tirol,match,Alpla Hard,0.5795,blend,1
+2026-11-21,Division de Honor Plata,Zamora,Amenabar,match,Zamora,0.5764,blend,0
+2026-11-21,Division 1 Women,Saint Amand W,Plan de Cuques W,match,Saint Amand W,0.5707,blend,1
+2026-11-21,Premijer liga,Osijek,Metkovic,match,Osijek,0.5986,blend,1
+2026-11-21,NB I Women,Vasas W,Mosonmagyarovar W,match,Vasas W,0.5531,blend,0
+2026-11-21,NB I,Dabas,Szigetszentmiklosi,total,Over 60.25,0.5744,blend,1
+2026-11-21,AXA League,Berchem,Kaerjeng,total,Over 64.5,0.5733,blend,1
+2026-11-21,Liga ASOBAL,Nava,Puente Genil,total,Over 60,0.5589,blend,1
 2026-11-22,2. Bundesliga,Elbflorenz,Potsdam,hcap,Elbflorenz — draw no bet,0.6878,blend,1
+2026-11-22,1. Division Women,Fredericia W,AGF W,hcap,AGF W — draw no bet,0.6219,blend,1
+2026-11-22,Elkjop-ligaen Women,Fana W,Utleira W,match,Fana W,0.6805,blend,1
+2026-11-22,Herre Handbold Ligaen,Bjerringbro/Silkeborg,GOG,match,GOG,0.6709,blend,0
 2026-11-22,Liga ASOBAL,Horneo Alicante,Villa de Aranda,match,Horneo Alicante,0.6671,blend,1
-2026-11-22,Elkjop-ligaen Women,Gjerpen W,Follo W,match,Follo W,0.4914,blend,0
+2026-11-22,Division de Honor Plata,Quabit Guadalajara,Cisne,match,Quabit Guadalajara,0.6181,blend,1
+2026-11-22,Olis Deildin,Thor Akureyri,KA,match,KA,0.6073,blend,1
+2026-11-22,Extraliga,Brno,Nove Veseli,match,Brno,0.6001,blend,1
+2026-11-22,2. Bundesliga,Elbflorenz,Potsdam,match,Elbflorenz,0.587,blend,1
+2026-11-22,1. Division Women,Fredericia W,AGF W,match,AGF W,0.5526,blend,1
+2026-11-22,Starligue,Toulouse,Montpellier,match,Montpellier,0.5447,blend,1
 2026-11-22,Starligue,Toulouse,Montpellier,hcap,Montpellier — draw no bet,0.6596,blend,1
+2026-11-22,Elkjop-ligaen Women,Gjerpen W,Follo W,match,Follo W,0.4914,blend,0
 2026-11-22,Bundesliga,Hamburg,SC Magdeburg,total,Over 62,0.5469,blend,0
-2026-11-22,Andebol 1,Avanca,Sporting,total,Under 66.5,0.55,blend,1
 2026-11-22,Starligue,Toulouse,Montpellier,total,Under 60.75,0.5014,blend,0
 2026-11-22,Herre Handbold Ligaen,Bjerringbro/Silkeborg,GOG,total,Under 64,0.5031,blend,1
 2026-11-22,Superleague,St. Petersburg,Stavropol,total,Under 57.75,0.5047,blend,1
 2026-11-22,NB I,Budai Farkasok,Gyor,total,Under 60.5,0.5099,blend,1
+2026-11-22,1. Division Women,Fredericia W,AGF W,total,Under 50.5,0.5128,blend,1
 2026-11-22,Bundesliga,Flensburg-H.,Rhein-Neckar,total,Over 62.5,0.5057,blend,1
-2026-11-22,Bambusa Kvindeligaen Women,Silkeborg-Voel W,NFH W,total,Over 57.5,0.516,blend,0
 2026-11-22,Bundesliga,Kiel,HSG Wetzlar,total,Over 61,0.5238,blend,0
 2026-11-22,Liga ASOBAL,Horneo Alicante,Villa de Aranda,total,Over 60.5,0.5302,blend,0
 2026-11-22,Extraliga,Brno,Nove Veseli,total,Under 61,0.5319,blend,1
 2026-11-22,Starligue,PSG,Tremblay,total,Over 64.75,0.5429,blend,1
-2026-11-22,1. Division Women,Fredericia W,AGF W,total,Under 50.5,0.5128,blend,1
-2026-11-23,2. Bundesliga,Dormagen,Dessauer,match,Dormagen,0.5736,blend,1
+2026-11-22,Bambusa Kvindeligaen Women,Silkeborg-Voel W,NFH W,total,Over 57.5,0.516,blend,0
+2026-11-22,Andebol 1,Avanca,Sporting,total,Under 66.5,0.55,blend,1
+2026-11-23,Allsvenskan,Kroppskultur,Varberg,match,Varberg,0.5685,blend,1
 2026-11-23,2. Bundesliga,Dormagen,Dessauer,hcap,Dormagen — draw no bet,0.6205,blend,1
 2026-11-23,Allsvenskan,Kroppskultur,Varberg,hcap,Kroppskultur +1.25,0.504,blend,0
-2026-11-23,Allsvenskan,Kroppskultur,Varberg,match,Varberg,0.5685,blend,1
+2026-11-23,2. Bundesliga,Dormagen,Dessauer,match,Dormagen,0.5736,blend,1
 2026-11-23,2. Bundesliga,Dormagen,Dessauer,total,Under 66,0.5653,blend,0
-2026-11-23,Superleague,Saratov,Chekhovskiye Medvedi,total,Under 61.25,0.5379,blend,1
 2026-11-23,Superleague,Dinamo Astrakhan,UOR No.2 Moscow,total,Under 60.5,0.5206,blend,1
 2026-11-23,Superleague,Kaustik,CSKA Moscow,total,Over 66.5,0.5196,blend,1
 2026-11-23,Allsvenskan,Kroppskultur,Varberg,total,Under 58.5,0.5059,blend,0
 2026-11-23,Superleague,Perm,Dynamo Sungul,total,Over 59.25,0.5024,blend,0
+2026-11-23,Superleague,Saratov,Chekhovskiye Medvedi,total,Under 61.25,0.5379,blend,1
 2026-11-24,EHF European League,Presov,Sesvete,match,Presov,0.5066,blend,0
 2026-11-24,Handbollsligan,Kristianstad,Alingsas,match,Kristianstad,0.5234,blend,1
 2026-11-24,EHF European League,Mors,Valur,match,Mors,0.5476,blend,1
 2026-11-24,EHF European League,Savehof,Bergischer,match,Savehof,0.5631,blend,1
 2026-11-24,EHF European League,Eurofarm Pelister,Wybrzeze Gdansk,match,Eurofarm Pelister,0.5918,blend,1
-2026-11-24,EHF European League,Slovan,Tatabanya,hcap,Slovan — draw no bet,0.6116,blend,1
-2026-11-24,EHF European League,Torrelavega,Benfica,hcap,Torrelavega — draw no bet,0.5271,blend,0
 2026-11-24,EHF European League,Torrelavega,Benfica,match,Torrelavega,0.503,blend,0
+2026-11-24,EHF European League,Torrelavega,Benfica,hcap,Torrelavega — draw no bet,0.5271,blend,0
+2026-11-24,EHF European League,Slovan,Tatabanya,hcap,Slovan — draw no bet,0.6116,blend,1
 2026-11-24,Handbollsligan,Kristianstad,Alingsas,hcap,Kristianstad +1.25,0.6123,blend,1
 2026-11-24,EHF European League,Presov,Sesvete,hcap,Presov — draw no bet,0.6177,blend,0
 2026-11-24,EHF European League,Savehof,Bergischer,hcap,Savehof — draw no bet,0.69,blend,1
 2026-11-24,EHF European League,Hammarby,Elverum,match,Elverum,0.6364,blend,1
 2026-11-24,Asian Championship Women,Kazakhstan W,India W,total,Under 60.5,0.5586,blend,1
-2026-11-24,Asian Championship Women,Hong Kong W,Japan W,total,Over 54.75,0.5298,blend,0
+2026-11-24,EHF European League,Gummersbach,La Rioja,total,Over 63.5,0.5145,blend,1
 2026-11-24,EHF European League,Savehof,Bergischer,total,Under 60.5,0.5488,blend,1
-2026-11-24,EHF European League,Slovan,Tatabanya,total,Over 63.5,0.5059,blend,0
 2026-11-24,EHF European League,Mors,Valur,total,Under 67.5,0.553,blend,0
+2026-11-24,EHF European League,Maritimo,Limoges,total,Under 63.5,0.506,blend,0
 2026-11-24,EHF European League,FH Hafnarfjordur,CD Bidasoa Irun,total,Under 68.25,0.5085,blend,0
 2026-11-24,EHF European League,Izvidac,CSM Bucuresti,total,Over 61.5,0.5143,blend,0
-2026-11-24,EHF European League,Gummersbach,La Rioja,total,Over 63.5,0.5145,blend,1
 2026-11-24,EHF European League,St. Raphael,Nexe,total,Under 63.5,0.5184,blend,0
-2026-11-24,EHF European League,Maritimo,Limoges,total,Under 63.5,0.506,blend,0
-2026-11-24,EHF European League,Holstebro,Karvina,total,Over 60.5,0.523,blend,1
+2026-11-24,EHF European League,Torrelavega,Benfica,total,Under 61.5,0.5215,blend,1
+2026-11-24,EHF European League,Slovan,Tatabanya,total,Over 63.5,0.5059,blend,0
 2026-11-24,EHF European League,Presov,Sesvete,total,Under 64.5,0.5284,blend,1
+2026-11-24,Asian Championship Women,Hong Kong W,Japan W,total,Over 54.75,0.5298,blend,0
 2026-11-24,EHF European League,Hammarby,Elverum,total,Under 63.5,0.5343,blend,1
 2026-11-24,Handbollsligan,Kristianstad,Alingsas,total,Over 59.5,0.5389,blend,1
 2026-11-24,EHF European League,Buzau,Granollers,total,Under 65.5,0.5439,blend,0
-2026-11-24,EHF European League,Torrelavega,Benfica,total,Under 61.5,0.5215,blend,1
+2026-11-24,EHF European League,Holstebro,Karvina,total,Over 60.5,0.523,blend,1
 2026-11-25,Allsvenskan,Torslanda,Redbergslids,match,Torslanda,0.5599,blend,0
 2026-11-25,1. NLB Liga,Slovenj Gradec,Trimo Trebnje,match,Trimo Trebnje,0.5679,blend,0
 2026-11-25,Handbollsligan,Karlskrona,Onnereds,match,Karlskrona,0.5722,blend,0
-2026-11-25,Herre Handbold Ligaen,Nordsjaelland,Kolding,match,Nordsjaelland,0.6274,blend,1
 2026-11-25,NLA,Bern,Wacker Thun,match,Bern,0.6353,blend,0
 2026-11-25,1. Division,Nordstrand,Haslum HK,hcap,Nordstrand — draw no bet,0.5626,blend,0
 2026-11-25,Allsvenskan,Tumba,Vasteras Irsta HF,hcap,Tumba — draw no bet,0.5139,blend,1
@@ -1566,12 +1565,13 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-25,HLA,Handball Tirol,Voslauer,match,Handball Tirol,0.5539,blend,0
 2026-11-25,Division de Honor Plata,Amenabar,Anaitasuna,match,Anaitasuna,0.7072,blend,0
 2026-11-25,Division de Honor Plata,Zamora,Contazara Zaragoza,match,Zamora,0.529,blend,0
-2026-11-25,Allsvenskan,Tumba,Vasteras Irsta HF,total,Over 64.5,0.5026,blend,0
+2026-11-25,Herre Handbold Ligaen,Nordsjaelland,Kolding,match,Nordsjaelland,0.6274,blend,1
 2026-11-25,Champions League,Din. Bucuresti,Kielce,match,Kielce,0.4699,blend,1
 2026-11-25,Allsvenskan,Tumba,Vasteras Irsta HF,match,Vasteras Irsta HF,0.4484,blend,0
 2026-11-25,Champions League,Din. Bucuresti,Kielce,total,Over 59.5,0.5408,blend,0
 2026-11-25,NB I,Szeged,PLER,total,Under 65.5,0.538,blend,1
 2026-11-25,Allsvenskan,Torslanda,Redbergslids,total,Over 61,0.5194,blend,0
+2026-11-25,Allsvenskan,Tumba,Vasteras Irsta HF,total,Over 64.5,0.5026,blend,0
 2026-11-25,HLA,Handball Tirol,Voslauer,total,Under 59.75,0.5181,blend,0
 2026-11-25,Champions League,SC Magdeburg,Sporting,total,Under 65.5,0.5159,blend,0
 2026-11-25,1. Division,Nordstrand,Haslum HK,total,Over 57.25,0.5157,blend,1
@@ -1579,107 +1579,106 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-25,Handbollsligan,Karlskrona,Onnereds,total,Under 61.5,0.5056,blend,0
 2026-11-25,NLA,HC Kriens,Zurich,total,Under 65.5,0.5038,blend,1
 2026-11-25,1. Division,Nordstrand,Haslum HK,match,Nordstrand,0.5102,blend,0
-2026-11-26,Bundesliga,HBW Balingen-Weilstetten,Lemgo,match,Lemgo,0.6317,blend,1
+2026-11-26,Champions League,PSG,Wisla Plock,match,PSG,0.6785,blend,0
 2026-11-26,Bundesliga,HBW Balingen-Weilstetten,Lemgo,total,Over 59,0.5394,blend,0
 2026-11-26,Champions League,PSG,Wisla Plock,total,Under 60.5,0.5152,blend,1
-2026-11-26,Champions League,PSG,Wisla Plock,match,PSG,0.6785,blend,0
+2026-11-26,Bundesliga,HBW Balingen-Weilstetten,Lemgo,match,Lemgo,0.6317,blend,1
 2026-11-26,Champions League,Barcelona,GOG,total,Over 67.5,0.5116,blend,0
 2026-11-26,Champions League,Fuchse Berlin,MT Melsungen,total,Under 63,0.5093,blend,1
 2026-11-26,Champions League,Veszprem,Aalborg,total,Under 64.5,0.5053,blend,1
 2026-11-26,Herre Handbold Ligaen,Ribe-Esbjerg,Ringsted,total,Under 63.25,0.5119,blend,1
-2026-11-27,2. Bundesliga,Nordhorn-Lingen,Lubeck-Schwartau,match,Lubeck-Schwartau,0.4982,blend,0
 2026-11-27,Liga ASOBAL,Torrelavega,CD Bidasoa Irun,match,Torrelavega,0.5162,blend,0
 2026-11-27,Starligue,Chambery Savoie,Limoges,match,Limoges,0.5529,blend,0
 2026-11-27,Starligue,Selestat,St. Raphael,match,St. Raphael,0.5656,blend,0
 2026-11-27,Proligue,Creteil,Cournon d&apos;Auvergne,match,Creteil,0.5836,blend,0
 2026-11-27,Handbollsligan,Skanela,Hallby,match,Skanela,0.6048,blend,0
 2026-11-27,1. Division,Lemvig,Vendsyssel,match,Lemvig,0.671,blend,1
-2026-11-27,2. Bundesliga,Hagen,Elbflorenz,hcap,Hagen — draw no bet,0.5023,blend,0
+2026-11-27,Handbollsligan,Skovde,Hammarby,hcap,Skovde +1,0.5009,blend,1
 2026-11-27,2. Bundesliga,Ferndorf,Dormagen,hcap,Ferndorf -0.5,0.5219,blend,0
 2026-11-27,Liga ASOBAL,Atl. Valladolid,La Rioja,hcap,Atl. Valladolid +1.5,0.5395,blend,1
 2026-11-27,Liga ASOBAL,Torrelavega,CD Bidasoa Irun,hcap,Torrelavega — draw no bet,0.5521,blend,0
 2026-11-27,Starligue,Selestat,St. Raphael,hcap,St. Raphael -1.25,0.5551,blend,0
-2026-11-27,2. Bundesliga,Ferndorf,Dormagen,match,Ferndorf,0.4925,blend,0
+2026-11-27,Bundesliga,HSG Wetzlar,Goppingen,hcap,Goppingen — draw no bet,0.5649,blend,0
 2026-11-27,2. Bundesliga,Nordhorn-Lingen,Lubeck-Schwartau,hcap,Lubeck-Schwartau +0.5,0.5806,blend,0
 2026-11-27,Proligue,Besancon,Ivry,hcap,Ivry — draw no bet,0.6643,blend,1
-2026-11-27,Handbollsligan,Skovde,Hammarby,hcap,Skovde +1,0.5009,blend,1
+2026-11-27,2. Bundesliga,Nordhorn-Lingen,Lubeck-Schwartau,match,Lubeck-Schwartau,0.4982,blend,0
+2026-11-27,2. Bundesliga,Hagen,Elbflorenz,hcap,Hagen — draw no bet,0.5023,blend,0
+2026-11-27,2. Bundesliga,Ferndorf,Dormagen,match,Ferndorf,0.4925,blend,0
+2026-11-27,Starligue,Chambery Savoie,Limoges,total,Over 66,0.517,blend,0
+2026-11-27,2. Bundesliga,Hagen,Elbflorenz,match,Hagen,0.4814,blend,0
 2026-11-27,Handbollsligan,Skovde,Hammarby,match,Hammarby,0.4844,blend,0
-2026-11-27,Bundesliga,HSG Wetzlar,Goppingen,hcap,Goppingen — draw no bet,0.5649,blend,0
-2026-11-27,Liga ASOBAL,Atl. Valladolid,La Rioja,match,Atl. Valladolid,0.4717,blend,1
-2026-11-27,1. Division,Lemvig,Vendsyssel,total,Under 61,0.513,blend,0
 2026-11-27,Proligue,Pau Billere,Dijon,total,Over 59,0.5134,blend,0
 2026-11-27,Liga ASOBAL,Torrelavega,CD Bidasoa Irun,total,Over 62,0.514,blend,1
 2026-11-27,HLA,Alpla Hard,Fuchse,total,Under 62,0.5146,blend,0
-2026-11-27,Starligue,Chambery Savoie,Limoges,total,Over 66,0.517,blend,0
-2026-11-27,2. Bundesliga,Ferndorf,Dormagen,total,Under 59.25,0.5186,blend,1
+2026-11-27,1. Division,Lemvig,Vendsyssel,total,Under 61,0.513,blend,0
 2026-11-27,Herre Handbold Ligaen,Skjern,Holstebro,total,Over 61.5,0.521,blend,0
 2026-11-27,2. Bundesliga,Hagen,Elbflorenz,total,Under 63.5,0.5211,blend,1
-2026-11-27,2. Bundesliga,Hagen,Elbflorenz,match,Hagen,0.4814,blend,0
-2026-11-27,Herre Handbold Ligaen,Bjerringbro/Silkeborg,Mors,total,Under 64,0.5342,blend,1
+2026-11-27,Handbollsligan,Skanela,Hallby,total,Under 60.5,0.5302,blend,1
+2026-11-27,2. Bundesliga,Ferndorf,Dormagen,total,Under 59.25,0.5186,blend,1
 2026-11-27,Bundesliga,HSG Wetzlar,Goppingen,total,Over 57.5,0.5375,blend,1
 2026-11-27,Olis Deildin,Valur,Selfoss,total,Over 65.5,0.5451,blend,0
 2026-11-27,Starligue,Montpellier,Cesson Rennes-Metropole,total,Over 62.5,0.5479,blend,0
 2026-11-27,Bundesliga,Gummersbach,Erlangen,total,Over 61,0.5504,blend,0
 2026-11-27,Olis Deildin,Vikingur,Afturelding,total,Over 63.5,0.5568,blend,0
 2026-11-27,Bundesliga,HSG Wetzlar,Goppingen,match,Goppingen,0.4491,blend,0
-2026-11-27,Handbollsligan,Skanela,Hallby,total,Under 60.5,0.5302,blend,1
+2026-11-27,Liga ASOBAL,Atl. Valladolid,La Rioja,match,Atl. Valladolid,0.4717,blend,1
+2026-11-27,Herre Handbold Ligaen,Bjerringbro/Silkeborg,Mors,total,Under 64,0.5342,blend,1
+2026-11-28,Premijer liga,Vinkovci,Bjelovar,match,Vinkovci,0.6305,blend,1
+2026-11-28,Liga ASOBAL,Ademar,Granollers,match,Granollers,0.506,blend,1
 2026-11-28,Division de Honor Plata,Cisne,Barcelona II,match,Barcelona II,0.5104,blend,0
 2026-11-28,Starligue,Tremblay,Toulouse,match,Tremblay,0.5444,blend,1
 2026-11-28,Andebol 1,Santo Tirso,Avanca,match,Santo Tirso,0.6052,blend,1
 2026-11-28,AXA League,Differdange,Berchem,match,Differdange,0.6152,blend,1
-2026-11-28,Premijer liga,Vinkovci,Bjelovar,match,Vinkovci,0.6305,blend,1
 2026-11-28,Liga ASOBAL,Cuenca,Villa de Aranda,match,Cuenca,0.6342,blend,1
-2026-11-28,Division de Honor Plata,Huesca,Quabit Guadalajara,match,Huesca,0.646,blend,0
-2026-11-28,NB I,Szigetszentmiklosi,Ferencvaros,hcap,Ferencvaros — draw no bet,0.5179,blend,0
+2026-11-28,Starligue,Tremblay,Toulouse,hcap,Tremblay +1.25,0.6209,blend,1
+2026-11-28,HLA,Aon Fivers,Bregenz,match,Aon Fivers,0.6635,blend,1
 2026-11-28,Division de Honor Plata,Antequera,Eivissa,hcap,Antequera — draw no bet,0.5049,blend,0
 2026-11-28,HLA,Linz,Ferlach,hcap,Linz -0.5,0.5127,blend,0
+2026-11-28,NB I,Szigetszentmiklosi,Ferencvaros,hcap,Ferencvaros — draw no bet,0.5179,blend,0
 2026-11-28,1. NLB Liga,Ivancna Gorica,Jeruzalem Ormoz,hcap,Ivancna Gorica +1.25,0.5356,blend,1
 2026-11-28,Division de Honor Plata,Cisne,Barcelona II,hcap,Barcelona II — draw no bet,0.5747,blend,0
 2026-11-28,Liga ASOBAL,Ademar,Granollers,hcap,Granollers — draw no bet,0.6069,blend,1
-2026-11-28,Starligue,Tremblay,Toulouse,hcap,Tremblay +1.25,0.6209,blend,1
-2026-11-28,Liga ASOBAL,Ademar,Granollers,match,Granollers,0.506,blend,1
-2026-11-28,HLA,Aon Fivers,Bregenz,match,Aon Fivers,0.6635,blend,1
 2026-11-28,Elkjop-ligaen,Viking TIF,Follo,match,Follo,0.5019,blend,1
+2026-11-28,Division de Honor Plata,Huesca,Quabit Guadalajara,match,Huesca,0.646,blend,0
 2026-11-28,Division de Honor Plata,Antequera,Eivissa,match,Antequera,0.4792,blend,0
-2026-11-28,Asian Championship Women,Japan W,Iran W,total,Under 53.5,0.5256,blend,1
-2026-11-28,1. NLB Liga,Ivancna Gorica,Jeruzalem Ormoz,match,Jeruzalem Ormoz,0.4683,blend,0
+2026-11-28,HLA,Linz,Ferlach,match,Linz,0.4432,blend,0
+2026-11-28,NB I,Szigetszentmiklosi,Ferencvaros,match,Szigetszentmiklosi,0.4535,blend,1
+2026-11-28,Proligue,Sarrebourg,Cherbourg,total,Over 59.25,0.5204,blend,1
 2026-11-28,1. NLB Liga,Krka,Loka,total,Over 58.5,0.5205,blend,1
 2026-11-28,1. Division,Midtjylland,HOJ,total,Under 61,0.5206,blend,1
 2026-11-28,Andebol 1,Sporting,ABC Braga,total,Under 69.5,0.5232,blend,1
-2026-11-28,1. NLB Liga,Ribnica,Slovan,total,Over 64.5,0.5238,blend,1
-2026-11-28,Proligue,Sarrebourg,Cherbourg,total,Over 59.25,0.5204,blend,1
+2026-11-28,Asian Championship Women,Japan W,Iran W,total,Under 53.5,0.5256,blend,1
 2026-11-28,Liga ASOBAL,Barcelona,Nava,total,Under 68.5,0.5292,blend,0
 2026-11-28,HLA,Linz,Ferlach,total,Over 58,0.5297,blend,0
-2026-11-28,Andebol 1,Povoa,Belenenses,total,Over 59,0.532,blend,1
-2026-11-28,Liga ASOBAL,Cuenca,Villa de Aranda,total,Over 61,0.5336,blend,0
-2026-11-28,NB I,Balatonfuredi,Veszprem,total,Over 63.5,0.5363,blend,0
-2026-11-28,Andebol 1,Porto,Benfica,total,Under 64,0.5364,blend,0
-2026-11-28,Asian Championship Women,India W,Uzbekistan W,total,Over 57.25,0.5453,blend,0
-2026-11-28,Olis Deildin,Stjarnan,FH Hafnarfjordur,total,Over 64.5,0.5561,blend,0
-2026-11-28,NB I,Gyongyosi,Budai Farkasok,total,Over 58.75,0.5588,blend,1
-2026-11-28,HLA,Linz,Ferlach,match,Linz,0.4432,blend,0
-2026-11-28,NB I,Szigetszentmiklosi,Ferencvaros,match,Szigetszentmiklosi,0.4535,blend,1
+2026-11-28,1. NLB Liga,Ribnica,Slovan,total,Over 64.5,0.5238,blend,1
 2026-11-28,NB I,Csurgoi,Dabas,total,Over 60.25,0.5323,blend,1
+2026-11-28,Andebol 1,Povoa,Belenenses,total,Over 59,0.532,blend,1
+2026-11-28,NB I,Gyongyosi,Budai Farkasok,total,Over 58.75,0.5588,blend,1
+2026-11-28,Olis Deildin,Stjarnan,FH Hafnarfjordur,total,Over 64.5,0.5561,blend,0
+2026-11-28,Asian Championship Women,India W,Uzbekistan W,total,Over 57.25,0.5453,blend,0
+2026-11-28,1. NLB Liga,Ivancna Gorica,Jeruzalem Ormoz,match,Jeruzalem Ormoz,0.4683,blend,0
+2026-11-28,NB I,Balatonfuredi,Veszprem,total,Over 63.5,0.5363,blend,0
+2026-11-28,Liga ASOBAL,Cuenca,Villa de Aranda,total,Over 61,0.5336,blend,0
+2026-11-28,Andebol 1,Porto,Benfica,total,Under 64,0.5364,blend,0
+2026-11-29,Handbollsligan,Alingsas,Helsingborg,match,Alingsas,0.6956,blend,0
+2026-11-29,Superliga,Stal Mielec,Slask Wroclaw,match,Stal Mielec,0.6159,blend,1
+2026-11-29,Superleague,CSKA Moscow,Perm,match,CSKA Moscow,0.6511,blend,1
+2026-11-29,NB I,NEKA,Gyor,match,Gyor,0.66,blend,0
 2026-11-29,Elkjop-ligaen,Sandnes,Sandefjord TIF,match,Sandefjord TIF,0.6786,blend,0
 2026-11-29,Herre Handbold Ligaen,Fredericia,Aalborg,match,Aalborg,0.6844,blend,0
-2026-11-29,NB I,NEKA,Gyor,match,Gyor,0.66,blend,0
-2026-11-29,2. Bundesliga,Grosswallstadt,Minden,match,Minden,0.5987,blend,1
-2026-11-29,Superliga,Stal Mielec,Slask Wroclaw,match,Stal Mielec,0.6159,blend,1
-2026-11-29,1. Division,Koge,Grindsted,match,Grindsted,0.6081,blend,1
-2026-11-29,Superleague,CSKA Moscow,Perm,match,CSKA Moscow,0.6511,blend,1
 2026-11-29,Elkjop-ligaen,Drammen,Kolstad,match,Kolstad,0.6944,blend,1
+2026-11-29,1. Division,Koge,Grindsted,match,Grindsted,0.6081,blend,1
 2026-11-29,Starligue,Saran,Caen,hcap,Saran — draw no bet,0.6244,blend,1
-2026-11-29,Division de Honor Plata,Anaitasuna,Benidorm,match,Anaitasuna,0.699,blend,1
-2026-11-29,1. Division,Raekker Molle,Sydhavsoerne,hcap,Sydhavsoerne -1.25,0.5009,blend,0
 2026-11-29,Herre Handbold Ligaen,Sonderjyske,Skanderborg AGF,hcap,Skanderborg AGF — draw no bet,0.5251,blend,0
 2026-11-29,Elkjop-ligaen,Arendal,Naerbo,hcap,Arendal +1.25,0.5537,blend,1
 2026-11-29,2. Bundesliga,Emsdetten,Huttenberg,hcap,Huttenberg +0.5,0.5786,blend,0
 2026-11-29,Handbollsligan,Malmo,Kristianstad,hcap,Malmo +1,0.5927,blend,0
 2026-11-29,1. Division,Koge,Grindsted,hcap,Grindsted — draw no bet,0.6061,blend,1
 2026-11-29,Division de Honor Plata,Contazara Zaragoza,Agustinos Alicante,hcap,Agustinos Alicante — draw no bet,0.6223,blend,1
-2026-11-29,Handbollsligan,Alingsas,Helsingborg,match,Alingsas,0.6956,blend,0
+2026-11-29,2. Bundesliga,Grosswallstadt,Minden,match,Minden,0.5987,blend,1
+2026-11-29,1. Division,Raekker Molle,Sydhavsoerne,hcap,Sydhavsoerne -1.25,0.5009,blend,0
 2026-11-29,Starligue,Saran,Caen,match,Saran,0.5958,blend,1
-2026-11-29,Starligue,Dunkerque,PSG,total,Over 59.75,0.5308,blend,0
+2026-11-29,Division de Honor Plata,Anaitasuna,Benidorm,match,Anaitasuna,0.699,blend,1
 2026-11-29,Division de Honor Plata,Contazara Zaragoza,Agustinos Alicante,match,Agustinos Alicante,0.5368,blend,1
 2026-11-29,Handbollsligan,Amo HK,Ystads IF,match,Ystads IF,0.5525,blend,0
 2026-11-29,1. Division,Koge,Grindsted,total,Under 61,0.5182,blend,1
@@ -1689,16 +1688,17 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-29,1. Division,Tonder,Norddjurs,total,Under 64.75,0.5226,blend,1
 2026-11-29,Handbollsligan,Malmo,Kristianstad,total,Over 63.5,0.5242,blend,0
 2026-11-29,Superleague,CSKA Moscow,Perm,total,Under 62,0.5258,blend,1
+2026-11-29,Herre Handbold Ligaen,Fredericia,Aalborg,total,Over 60.25,0.5292,blend,1
 2026-11-29,2. Bundesliga,Emsdetten,Huttenberg,total,Under 63.25,0.5287,blend,1
-2026-11-29,Bundesliga,Stuttgart,Flensburg-H.,total,Under 64.5,0.5298,blend,0
 2026-11-29,2. Bundesliga,Grosswallstadt,Minden,total,Under 61,0.53,blend,1
+2026-11-29,Starligue,Dunkerque,PSG,total,Over 59.75,0.5308,blend,0
 2026-11-29,Handbollsligan,Lugi,Savehof,total,Over 61.75,0.5312,blend,0
 2026-11-29,Bundesliga,SC Magdeburg,Eisenach,total,Over 61.5,0.5416,blend,1
 2026-11-29,Elkjop-ligaen,Arendal,Naerbo,total,Under 60.5,0.5474,blend,1
 2026-11-29,Handbollsligan,Malmo,Kristianstad,match,Malmo,0.4979,blend,0
 2026-11-29,Liga ASOBAL,Morrazo Cangas,Caserio Ciudad Real,match,Caserio Ciudad Real,0.5123,blend,0
 2026-11-29,1. Division,Raekker Molle,Sydhavsoerne,match,Sydhavsoerne,0.535,blend,0
-2026-11-29,Herre Handbold Ligaen,Fredericia,Aalborg,total,Over 60.25,0.5292,blend,1
+2026-11-29,Bundesliga,Stuttgart,Flensburg-H.,total,Under 64.5,0.5298,blend,0
 2026-11-30,A1,Zafeirakis,Ionikos,match,Ionikos,0.633,blend,1
 2026-11-30,2. Bundesliga,Dessauer,Essen,hcap,Dessauer — draw no bet,0.6029,blend,1
 2026-11-30,2. Bundesliga,Dessauer,Essen,match,Dessauer,0.5827,blend,1
@@ -1708,8 +1708,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-30,A1,Zafeirakis,Ionikos,total,Over 53.5,0.5652,blend,0
 2026-12-01,Liga Nationala,Vaslui,Potaissa Turda,hcap,Potaissa Turda — draw no bet,0.544,blend,1
 2026-12-01,Extraliga,Lovosice,Plzen,hcap,Plzen -0.5,0.5391,blend,0
-2026-12-01,EHF European League,Bergischer,Presov,total,Under 62.5,0.5581,blend,1
 2026-12-01,EHF European League,La Rioja,Eurofarm Pelister,hcap,Eurofarm Pelister — draw no bet,0.5199,blend,1
+2026-12-01,EHF European League,Bergischer,Presov,total,Under 62.5,0.5581,blend,1
 2026-12-01,EHF European League,Nexe,Hammarby,match,Nexe,0.6834,blend,1
 2026-12-01,Handbollsligan,Kristianstad,Skovde,match,Kristianstad,0.6562,blend,1
 2026-12-01,EHF European League,Sesvete,Savehof,match,Sesvete,0.5784,blend,1
@@ -1718,14 +1718,14 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-12-01,Liga Nationala,Vaslui,Potaissa Turda,match,Potaissa Turda,0.4803,blend,1
 2026-12-01,EHF European League,Valur,Slovan,match,Valur,0.4689,blend,1
 2026-12-01,EHF European League,Chambery Savoie,Izvidac,total,Under 66.5,0.5492,blend,1
-2026-12-01,EHF European League,Valur,Slovan,total,Under 66.5,0.5069,blend,1
+2026-12-01,Extraliga,Lovosice,Plzen,total,Under 59,0.5137,blend,1
 2026-12-01,EHF European League,La Rioja,Eurofarm Pelister,total,Over 59.5,0.5335,blend,0
 2026-12-01,EHF European League,Limoges,FH Hafnarfjordur,total,Over 67.75,0.5009,blend,1
-2026-12-01,EHF European League,Nexe,Hammarby,total,Under 62.5,0.5029,blend,0
 2026-12-01,EHF European League,Wybrzeze Gdansk,Gummersbach,total,Under 65,0.5343,blend,0
+2026-12-01,EHF European League,Valur,Slovan,total,Under 66.5,0.5069,blend,1
 2026-12-01,EHF European League,Benfica,Holstebro,total,Over 61.5,0.514,blend,1
 2026-12-01,Liga Nationala,Vaslui,Potaissa Turda,total,Under 57.5,0.5205,blend,0
-2026-12-01,Extraliga,Lovosice,Plzen,total,Under 59,0.5137,blend,1
+2026-12-01,EHF European League,Nexe,Hammarby,total,Under 62.5,0.5029,blend,0
 2026-12-01,EHF European League,Sesvete,Savehof,total,Under 62.5,0.5311,blend,0
 2026-12-01,EHF European League,CSM Bucuresti,Kadetten Schaffhausen,total,Under 64.5,0.5312,blend,1
 2026-12-01,EHF European League,Tatabanya,Mors,total,Under 65,0.5319,blend,1
@@ -1736,3 +1736,5 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-12-02,Champions League,GOG,Kielce,match,Kielce,0.4745,blend,0
 2026-12-02,Champions League,Aalborg,Wisla Plock,match,Aalborg,0.6086,blend,1
 2026-12-02,Champions League,GOG,Kielce,hcap,Kielce — draw no bet,0.5891,blend,0
+2026-12-03,Superleague Women,Adyif W,Dinamo-Sinara W,total,Over 59,0.5243,blend,1
+2026-12-03,African Championship Women,Guinea W,Algeria W,total,Under 53.75,0.5252,blend,1
