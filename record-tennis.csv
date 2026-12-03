@@ -4,12 +4,15 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-02,Veronika Podrez,Mariam Bolkvadze,0.786,0.766,W
 2026-12-02,Svyatoslav Gulin,Yanaki Milev,0.748,0.734,W
 2026-12-02,Alina Shcherbinina,Mia Slama,0.828,0.801,W
+2026-12-02,Jessica Hinojosa Gomez,Arina Bulatova,0.609,0.608,L
 2026-12-02,Jack Loge,Radu Albot,0.579,0.572,W
 2026-12-02,Viktor Durasovic,Faris Zakaria,0.711,0.677,W
 2026-12-02,Petr Brunclik,Robin Catry,0.703,0.668,L
 2026-12-02,Sonay Kartal,Greet Minnen,0.666,0.650,W
 2026-12-02,Filip Jeff Planinsek,Saba Purtseladze,0.533,0.540,W
+2026-12-02,Shuai Zhang,Sarah Iliev,0.945,0.914,W
 2026-12-02,Milos Karol,Sebastian Sorger,0.514,0.535,W
+2026-12-02,Elena Pridankina,Lisa Pigato,0.655,0.638,W
 2026-12-02,Carlos Maria Zarate,Matt Kuhar,0.691,0.687,W
 2026-12-02,Jana Hossam Salah,Anita Sahdiieva,0.801,0.787,L
 2026-12-02,Teodora Kostovic,Jessika Ponchet,0.510,0.515,W
@@ -21,6 +24,8 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-02,Filip Misolic,Karim Bennani,0.764,0.753,W
 2026-12-02,Julia Riera,Carolina Alves,0.811,0.809,W
 2026-12-02,Ruth Roura Llaverias,Ilinca Amariei,0.663,0.670,L
+2026-12-02,Nicolas Jarry,Ignacio Monzon,0.897,0.844,W
+2026-12-02,Maxime Janvier,Gonzalo Villanueva,0.554,0.561,L
 2026-12-02,Valentini Grammatikopoulou,Elena Korokozidi,0.617,0.622,W
 2026-12-02,Anja Stankovic,Noa Krznaric Uygungul,0.939,0.889,W
 2026-12-02,Giorgia Pedone,Krystyna Pochtovyk,0.949,0.922,W
@@ -38,6 +43,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-02,Jasmijn Gimbrere,Paula Cembranos,0.621,0.604,L
 2026-12-02,Dalila Spiteri,Sofia Shapatava,0.635,0.626,W
 2026-12-02,Raluca Serban,Gina Dittmann,0.901,0.868,W
+2026-12-02,Sapfo Sakellaridi,Ilinca Sagmar,0.832,0.783,L
 2026-12-02,Iryna Shymanovich,Matilde Paoletti,0.660,0.642,W
 2026-12-02,Lisa Zaar,Francesca Gandolfi,0.858,0.839,W
 2026-12-02,Carlo Alberto Caniato,Ivan Ivanov,0.709,0.711,VOID
