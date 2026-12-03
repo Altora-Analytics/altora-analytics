@@ -4,32 +4,63 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-01T14:54,2026-12-02 01:00,CS2,CROSSFIRE,d,3,Without a Roof,Marsborne,Marsborne,0.6231,1,2,0-2
 2026-12-01T14:54,2026-12-02 02:00,CS2,CROSSFIRE,d,3,Iowa Stormboar,Detonate,Iowa Stormboar,0.576,1,2,1-2
 2026-12-01T14:54,2026-12-02 02:00,CS2,CROSSFIRE,d,3,Swole Patrol,regain,Swole Patrol,0.5387,1,2,0-2
-2026-12-01T14:54,2026-12-02 09:00,CS2,European Pro League,d,3,Spirit Academy Green,Revise,Revise,0.5164,0,,
+2026-12-01T14:54,2026-12-02 09:00,CS2,European Pro League,d,3,Spirit Academy Green,Revise,Revise,0.5164,1,1,2-1
 2026-12-01T14:54,2026-12-01 22:00,Valorant,VCT,c,3,Cloud9,QoR,Cloud9,0.584,1,1,2-0
 2026-12-01T14:54,2026-12-02 06:00,Valorant,VCT,c,3,VARREL,Kiwoom DRX,Kiwoom DRX,0.6208,1,1,2-0
-2026-12-01T14:54,2026-12-02 10:00,Valorant,VCT,d,3,DetonatioN FocusMe,Murash,DetonatioN FocusMe,0.6617,0,,
+2026-12-01T14:54,2026-12-02 10:00,Valorant,VCT,d,3,DetonatioN FocusMe,Murash,DetonatioN FocusMe,0.6617,1,2,1-2
 2026-12-01T17:00,2026-12-01 17:15,CS2,ROG Journey,c,3,Sangal,Iberian Soul,Sangal,0.5346,1,1,2-0
-2026-12-01T17:00,2026-12-02 11:00,CS2,ROG Journey,c,3,Envy,Metizport,Metizport,0.7759,0,,
-2026-12-01T17:00,2026-12-02 11:00,CS2,ROG Journey,c,3,Inner Circle Esports,Nexus,Inner Circle Esports,0.705,0,,
-2026-12-01T17:00,2026-12-02 11:30,CS2,United21,d,3,STATE,NAVI Junior,STATE,0.6714,0,,
-2026-12-01T17:00,2026-12-02 11:30,CS2,European Pro League,d,3,Fortress,MASONIC,MASONIC,0.6782,0,,
-2026-12-01T17:00,2026-12-02 12:00,CS2,CCT Europe,c,3,Johnny Speeds,BakS eSports,Johnny Speeds,0.5137,0,,
-2026-12-02T08:55,2026-12-02 15:00,CS2,ESEA,d,3,TTG Esports,Falcons Force,TTG Esports,0.6562,0,,
-2026-12-02T08:55,2026-12-02 15:00,CS2,CCT Europe,c,3,maybe,Phantom,Phantom,0.7544,0,,
-2026-12-02T08:55,2026-12-02 15:00,CS2,CCT Europe,c,3,FORZE Reload,Noir Verse,FORZE Reload,0.6887,0,,
-2026-12-02T08:55,2026-12-02 17:30,CS2,ESEA,d,3,Fortress,Vitality Academy,Vitality Academy,0.7066,0,,
-2026-12-02T08:55,2026-12-02 18:00,CS2,CCT Europe,c,3,Butterfly,MOUZ NXT,Butterfly,0.6959,0,,
-2026-12-02T08:55,2026-12-02 19:00,CS2,Gamers Club Liga Série A,d,1,Grêmio Esports,MIBR fe,Grêmio Esports,0.6648,0,,
-2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,PARTIZAN,Spirit Academy Green,Spirit Academy Green,0.6249,0,,
-2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,eSuba,B8 Academy,B8 Academy,0.5853,0,,
-2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,SINQU,Al Ahli,Al Ahli,0.6355,0,,
-2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,ZOTIX,BANGARANGA,BANGARANGA,0.5346,0,,
-2026-12-02T08:55,2026-12-02 22:30,CS2,Gamers Club Liga Série A,d,1,ALKA GAMING,underw0rld,ALKA GAMING,0.7164,0,,
-2026-12-02T08:55,2026-12-03 01:00,CS2,CROSSFIRE,d,3,LAG Gaming,Detonate,LAG Gaming,0.7306,0,,
-2026-12-02T08:55,2026-12-03 01:00,CS2,CROSSFIRE,d,3,Overtake Sector,Elusive,Overtake Sector,0.5643,0,,
-2026-12-02T08:55,2026-12-02 14:30,Valorant,VCT,c,3,Eternal Fire,Pcific Esports,Eternal Fire,0.6801,0,,
-2026-12-02T08:55,2026-12-02 17:30,Valorant,VCT,c,3,Galatasaray Esports,Fire Flux Esports,Fire Flux Esports,0.5859,0,,
-2026-12-02T08:55,2026-12-02 22:00,Valorant,VCT,c,3,Cloud9,YFP Gaming,Cloud9,0.6078,0,,
+2026-12-01T17:00,2026-12-02 11:00,CS2,ROG Journey,c,3,Envy,Metizport,Metizport,0.7759,1,1,2-0
+2026-12-01T17:00,2026-12-02 11:00,CS2,ROG Journey,c,3,Inner Circle Esports,Nexus,Inner Circle Esports,0.705,1,2,1-2
+2026-12-01T17:00,2026-12-02 11:30,CS2,United21,d,3,STATE,NAVI Junior,STATE,0.6714,1,1,2-0
+2026-12-01T17:00,2026-12-02 11:30,CS2,European Pro League,d,3,Fortress,MASONIC,MASONIC,0.6782,1,2,0-2
+2026-12-01T17:00,2026-12-02 12:00,CS2,CCT Europe,c,3,Johnny Speeds,BakS eSports,Johnny Speeds,0.5137,1,1,2-1
+2026-12-02T08:55,2026-12-02 15:00,CS2,ESEA,d,3,TTG Esports,Falcons Force,TTG Esports,0.6562,1,2,1-2
+2026-12-02T08:55,2026-12-02 15:00,CS2,CCT Europe,c,3,maybe,Phantom,Phantom,0.7544,1,2,0-2
+2026-12-02T08:55,2026-12-02 15:00,CS2,CCT Europe,c,3,FORZE Reload,Noir Verse,FORZE Reload,0.6887,1,1,2-0
+2026-12-02T08:55,2026-12-02 17:30,CS2,ESEA,d,3,Fortress,Vitality Academy,Vitality Academy,0.7066,1,2,0-2
+2026-12-02T08:55,2026-12-02 18:00,CS2,CCT Europe,c,3,Butterfly,MOUZ NXT,Butterfly,0.6959,1,1,2-1
+2026-12-02T08:55,2026-12-02 19:00,CS2,Gamers Club Liga Série A,d,1,Grêmio Esports,MIBR fe,Grêmio Esports,0.6648,1,1,1-0
+2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,PARTIZAN,Spirit Academy Green,Spirit Academy Green,0.6249,1,2,0-2
+2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,eSuba,B8 Academy,B8 Academy,0.5853,1,2,0-2
+2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,SINQU,Al Ahli,Al Ahli,0.6355,1,2,1-2
+2026-12-02T08:55,2026-12-02 19:00,CS2,ESEA,d,3,ZOTIX,BANGARANGA,BANGARANGA,0.5346,1,2,0-2
+2026-12-02T08:55,2026-12-02 22:30,CS2,Gamers Club Liga Série A,d,1,ALKA GAMING,underw0rld,ALKA GAMING,0.7164,1,1,1-0
+2026-12-02T08:55,2026-12-03 01:00,CS2,CROSSFIRE,d,3,LAG Gaming,Detonate,LAG Gaming,0.7306,1,2,0-2
+2026-12-02T08:55,2026-12-03 01:00,CS2,CROSSFIRE,d,3,Overtake Sector,Elusive,Overtake Sector,0.5643,1,2,1-2
+2026-12-02T08:55,2026-12-02 14:30,Valorant,VCT,c,3,Eternal Fire,Pcific Esports,Eternal Fire,0.6801,1,1,2-0
+2026-12-02T08:55,2026-12-02 17:30,Valorant,VCT,c,3,Galatasaray Esports,Fire Flux Esports,Fire Flux Esports,0.5859,1,1,2-0
+2026-12-02T08:55,2026-12-02 22:00,Valorant,VCT,c,3,Cloud9,YFP Gaming,Cloud9,0.6078,1,2,1-2
 2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,GamerLegion,SAW,GamerLegion,0.7661,0,,
 2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,BIG,EYEBALLERS,BIG,0.6155,0,,
 2026-12-02T17:00,2026-12-03 10:00,Valorant,VCT,d,3,Fennel,SCARZ,Fennel,0.5453,0,,
+2026-12-03T08:55,2026-12-03 11:30,CS2,United21,d,3,Inner Circle Academy,Esport Academy Copenhagen,Inner Circle Academy,0.6328,0,,
+2026-12-03T08:55,2026-12-03 11:30,CS2,European Pro League,d,3,Donstu Esports,Ryvex,Donstu Esports,0.7069,0,,
+2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,BakS eSports,BASEMENT BOYS,BASEMENT BOYS,0.5128,0,,
+2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,Lunacy Team,Drama eSports,Lunacy Team,0.6104,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Nice Try,mellren,mellren,0.5694,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Lavked,Lavked,0.5079,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,PRIVATE,MOUZ NXT,PRIVATE,0.7341,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Johnny Speeds,WRAITH PCIFIC,WRAITH PCIFIC,0.6216,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,magic,SAW Youngsters,magic,0.8925,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Morningstar,Revenge,Morningstar,0.7281,0,,
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Kaleido Gaming,Xi'anTaiChangGui,Kaleido Gaming,0.6566,0,,
+2026-12-03T08:55,2026-12-03 15:00,CS2,CCT Europe,c,3,ex-RUSTEC,Leo Team,ex-RUSTEC,0.5677,0,,
+2026-12-03T08:55,2026-12-03 18:00,CS2,CCT Europe,c,3,Butterfly,Noir Verse,Butterfly,0.6726,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,MEIA NOITE,BESTIA,BESTIA,0.81,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Turma do Pagode,Low Cortisol,Turma do Pagode,0.6509,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Isurus,Galorys,Galorys,0.7271,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,paiN,RED Canids Academy,paiN,0.7571,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,ShindeN,BORRACHEIROS,ShindeN,0.7699,0,,
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,LAG Gaming,NuTorious,LAG Gaming,0.8076,0,,
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,FarmVille,Marsborne,Marsborne,0.816,0,,
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Villainous,Overtake Sector,0.6757,0,,
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Detonate,Iowa Stormboar,Detonate,0.5128,0,,
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Voca,Wanted Goons,Voca,0.902,0,,
+2026-12-03T08:55,2026-12-03 14:30,Valorant,VCT,c,3,Eternal Fire,Galatasaray Esports,Eternal Fire,0.7136,0,,
+2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,NAVI Junior,F9 EICAR,NAVI Junior,0.7646,0,,
+2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.6354,0,,
+2026-12-03T08:55,2026-12-03 17:30,Valorant,VCT,c,3,Pcific Esports,Fire Flux Esports,Fire Flux Esports,0.5306,0,,
+2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,UCAM Esports Club,Barça eSports,UCAM Esports Club,0.5354,0,,
+2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,MIR,CGN Esports,CGN Esports,0.7242,0,,
+2026-12-03T08:55,2026-12-03 19:00,Valorant,VCT,c,3,9z Team,University War,University War,0.5521,0,,
+2026-12-03T08:55,2026-12-03 22:00,Valorant,VCT,c,3,Cloud9,Shopify Rebellion Black,Shopify Rebellion Black,0.5298,0,,
