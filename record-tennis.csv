@@ -14,7 +14,9 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-03,Michael Vrbensky,Tadeas Paroulek,0.595,0.604,W
 2026-12-03,Matyas Cerny,Adrian Oetzbach,0.524,0.510,L
 2026-12-03,Lui Maxted,Vadym Ursu,0.724,0.721,W
+2026-12-03,Elsa Jacquemot,Aliona Falei,0.551,0.548,L
 2026-12-03,Facundo Mena,Lorenzo Claverie,0.697,0.694,W
+2026-12-03,Tatjana Maria,Laura Pigossi,0.599,0.601,L
 2026-12-03,Miguel Tobon,Radu David Turcanu,0.662,0.657,L
 2026-12-03,Franco Agamenone,Sergio Luis Hernandez R,0.781,0.759,W
 2026-12-03,Valeriya Strakhova,Mell Reasco Gonzalez,0.680,0.647,W
@@ -22,6 +24,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-03,Papa/Vasa,Beaven/Hignett,0.620,0.603,L
 2026-12-03,Veronika Podrez,Weronika Falkowska,0.880,0.862,L
 2026-12-03,Manukyan/Radovanovic,Hamza Reguig/Ouakaa,0.523,0.532,L
+2026-12-03,Clara Burel,Katarina Zavatska,0.828,0.807,W
 2026-12-03,Antonia Stoyanov,Iva Ivanova,0.788,0.761,W
 2026-12-03,Giorgia Pedone,Anja Stankovic,0.681,0.675,W
 2026-12-03,Valentini Grammatikopoulou,Victoria Allen,0.594,0.601,L
@@ -37,6 +40,10 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-03,Nuria Brancaccio,Maria Herazo,0.967,0.930,W
 2026-12-03,Arantxa Rus,Ann Ceuca,0.955,0.936,W
 2026-12-03,Daria Yesypchuk,Isabella Marton,0.912,0.894,W
+2026-12-03,Aurora Zantedeschi,Laetitia Pulchartova,0.981,0.936,W
+2026-12-03,Nicolas Kicker,Alessio Vasquez,0.818,0.798,W
+2026-12-03,Agamenone/Hollender,Claverie/Perez,0.583,0.575,W
+2026-12-03,Kennedy Drenser-hagmann,Carolina Bohrer Martins,0.742,0.713,W
 2026-12-03,Leo Raquillet,Yshai Oliel,0.701,0.668,VOID
 2026-12-03,Matias Soto,Axel Nefve,0.675,0.652,VOID
 2026-12-02,Geoffrey Blancaneaux,Gabriel Ghetu,0.715,0.678,W
