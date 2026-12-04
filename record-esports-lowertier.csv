@@ -30,49 +30,76 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-02T08:55,2026-12-02 14:30,Valorant,VCT,c,3,Eternal Fire,Pcific Esports,Eternal Fire,0.6801,1,1,2-0
 2026-12-02T08:55,2026-12-02 17:30,Valorant,VCT,c,3,Galatasaray Esports,Fire Flux Esports,Fire Flux Esports,0.5859,1,1,2-0
 2026-12-02T08:55,2026-12-02 22:00,Valorant,VCT,c,3,Cloud9,YFP Gaming,Cloud9,0.6078,1,2,1-2
-2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,GamerLegion,SAW,GamerLegion,0.7661,0,,
-2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,BIG,EYEBALLERS,BIG,0.6155,0,,
-2026-12-02T17:00,2026-12-03 10:00,Valorant,VCT,d,3,Fennel,SCARZ,Fennel,0.5453,0,,
-2026-12-03T08:55,2026-12-03 11:30,CS2,United21,d,3,Inner Circle Academy,Esport Academy Copenhagen,Inner Circle Academy,0.6328,0,,
-2026-12-03T08:55,2026-12-03 11:30,CS2,European Pro League,d,3,Donstu Esports,Ryvex,Donstu Esports,0.7069,0,,
-2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,BakS eSports,BASEMENT BOYS,BASEMENT BOYS,0.5128,0,,
-2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,Lunacy Team,Drama eSports,Lunacy Team,0.6104,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Nice Try,mellren,mellren,0.5694,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Lavked,Lavked,0.5079,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,PRIVATE,MOUZ NXT,PRIVATE,0.7341,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Johnny Speeds,WRAITH PCIFIC,WRAITH PCIFIC,0.6216,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,magic,SAW Youngsters,magic,0.8925,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Morningstar,Revenge,Morningstar,0.7281,0,,
-2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Kaleido Gaming,Xi'anTaiChangGui,Kaleido Gaming,0.6566,0,,
-2026-12-03T08:55,2026-12-03 15:00,CS2,CCT Europe,c,3,ex-RUSTEC,Leo Team,ex-RUSTEC,0.5677,0,,
-2026-12-03T08:55,2026-12-03 18:00,CS2,CCT Europe,c,3,Butterfly,Noir Verse,Butterfly,0.6726,0,,
+2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,GamerLegion,SAW,GamerLegion,0.7661,1,1,2-0
+2026-12-02T17:00,2026-12-03 11:00,CS2,ROG Journey,c,3,BIG,EYEBALLERS,BIG,0.6155,1,1,2-0
+2026-12-02T17:00,2026-12-03 10:00,Valorant,VCT,d,3,Fennel,SCARZ,Fennel,0.5453,1,2,1-2
+2026-12-03T08:55,2026-12-03 11:30,CS2,United21,d,3,Inner Circle Academy,Esport Academy Copenhagen,Inner Circle Academy,0.6328,1,2,1-2
+2026-12-03T08:55,2026-12-03 11:30,CS2,European Pro League,d,3,Donstu Esports,Ryvex,Donstu Esports,0.7069,1,1,2-0
+2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,BakS eSports,BASEMENT BOYS,BASEMENT BOYS,0.5128,1,2,0-2
+2026-12-03T08:55,2026-12-03 12:00,CS2,CCT Europe,c,3,Lunacy Team,Drama eSports,Lunacy Team,0.6104,1,1,2-1
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Nice Try,mellren,mellren,0.5694,1,2,1-2
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Lavked,Lavked,0.5079,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,PRIVATE,MOUZ NXT,PRIVATE,0.7341,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,Johnny Speeds,WRAITH PCIFIC,WRAITH PCIFIC,0.6216,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,c,3,magic,SAW Youngsters,magic,0.8925,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Morningstar,Revenge,Morningstar,0.7281,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:00,CS2,ESL Challenger League,d,3,Kaleido Gaming,Xi'anTaiChangGui,Kaleido Gaming,0.6566,1,1,2-0
+2026-12-03T08:55,2026-12-03 15:00,CS2,CCT Europe,c,3,ex-RUSTEC,Leo Team,ex-RUSTEC,0.5677,1,1,2-0
+2026-12-03T08:55,2026-12-03 18:00,CS2,CCT Europe,c,3,Butterfly,Noir Verse,Butterfly,0.6726,1,2,0-2
 2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,MEIA NOITE,BESTIA,BESTIA,0.81,0,,
-2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Turma do Pagode,Low Cortisol,Turma do Pagode,0.6509,0,,
-2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Isurus,Galorys,Galorys,0.7271,0,,
-2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,paiN,RED Canids Academy,paiN,0.7571,0,,
-2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,ShindeN,BORRACHEIROS,ShindeN,0.7699,0,,
-2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,LAG Gaming,NuTorious,LAG Gaming,0.8076,0,,
-2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,FarmVille,Marsborne,Marsborne,0.816,0,,
-2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Villainous,Overtake Sector,0.6757,0,,
-2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Detonate,Iowa Stormboar,Detonate,0.5128,0,,
-2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Voca,Wanted Goons,Voca,0.902,0,,
-2026-12-03T08:55,2026-12-03 14:30,Valorant,VCT,c,3,Eternal Fire,Galatasaray Esports,Eternal Fire,0.7136,0,,
-2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,NAVI Junior,F9 EICAR,NAVI Junior,0.7646,0,,
-2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.6354,0,,
-2026-12-03T08:55,2026-12-03 17:30,Valorant,VCT,c,3,Pcific Esports,Fire Flux Esports,Fire Flux Esports,0.5306,0,,
-2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,UCAM Esports Club,Barça eSports,UCAM Esports Club,0.5354,0,,
-2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,MIR,CGN Esports,CGN Esports,0.7242,0,,
-2026-12-03T08:55,2026-12-03 19:00,Valorant,VCT,c,3,9z Team,University War,University War,0.5521,0,,
-2026-12-03T08:55,2026-12-03 22:00,Valorant,VCT,c,3,Cloud9,Shopify Rebellion Black,Shopify Rebellion Black,0.5298,0,,
-2026-12-03T17:00,2026-12-03 17:20,CS2,ROG Journey,c,3,GamerLegion,SAW,GamerLegion,0.7661,0,,
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Turma do Pagode,Low Cortisol,Turma do Pagode,0.6509,1,1,2-1
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,Isurus,Galorys,Galorys,0.7271,1,2,1-2
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,paiN,RED Canids Academy,paiN,0.7571,1,1,2-1
+2026-12-03T08:55,2026-12-03 22:00,CS2,ESL Challenger League,c,3,ShindeN,BORRACHEIROS,ShindeN,0.7699,1,1,2-0
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,LAG Gaming,NuTorious,LAG Gaming,0.8076,1,1,2-1
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,FarmVille,Marsborne,Marsborne,0.816,1,2,0-2
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Villainous,Overtake Sector,0.6757,1,1,2-1
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Detonate,Iowa Stormboar,Detonate,0.5128,1,1,2-0
+2026-12-03T08:55,2026-12-04 02:00,CS2,ESL Challenger League,c,3,Voca,Wanted Goons,Voca,0.902,1,1,2-0
+2026-12-03T08:55,2026-12-03 14:30,Valorant,VCT,c,3,Eternal Fire,Galatasaray Esports,Eternal Fire,0.7136,1,2,0-2
+2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,NAVI Junior,F9 EICAR,NAVI Junior,0.7646,1,2,1-2
+2026-12-03T08:55,2026-12-03 16:00,Valorant,VCT,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.6354,1,2,0-2
+2026-12-03T08:55,2026-12-03 17:30,Valorant,VCT,c,3,Pcific Esports,Fire Flux Esports,Fire Flux Esports,0.5306,1,1,2-0
+2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,UCAM Esports Club,Barça eSports,UCAM Esports Club,0.5354,1,2,0-2
+2026-12-03T08:55,2026-12-03 18:30,Valorant,VCT,c,3,MIR,CGN Esports,CGN Esports,0.7242,1,2,0-2
+2026-12-03T08:55,2026-12-03 19:00,Valorant,VCT,c,3,9z Team,University War,University War,0.5521,1,1,2-0
+2026-12-03T08:55,2026-12-03 22:00,Valorant,VCT,c,3,Cloud9,Shopify Rebellion Black,Shopify Rebellion Black,0.5298,1,2,0-2
+2026-12-03T17:00,2026-12-03 17:20,CS2,ROG Journey,c,3,GamerLegion,SAW,GamerLegion,0.7661,1,2,0-2
 2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,Acend,mellren,Acend,0.6032,0,,
-2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Lavked,Lavked,0.5992,0,,
-2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,PRIVATE,Inner Circle Academy,PRIVATE,0.6559,0,,
-2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,SAW Youngsters,WRAITH PCIFIC,WRAITH PCIFIC,0.7424,0,,
-2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,magic,Johnny Speeds,magic,0.8256,0,,
+2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Lavked,Lavked,0.5992,1,1,2-0
+2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,PRIVATE,Inner Circle Academy,PRIVATE,0.6559,1,2,0-2
+2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,SAW Youngsters,WRAITH PCIFIC,WRAITH PCIFIC,0.7424,1,1,2-1
+2026-12-03T17:00,2026-12-03 18:00,CS2,ESL Challenger League,c,3,magic,Johnny Speeds,magic,0.8256,1,1,2-1
 2026-12-03T17:00,2026-12-04 09:00,CS2,United21,d,3,Fire Flux Esports,Passion Academy,Fire Flux Esports,0.8597,0,,
 2026-12-03T17:00,2026-12-04 09:00,CS2,CCT Europe,c,3,Phantom,Donstu Esports,Phantom,0.7334,0,,
 2026-12-03T17:00,2026-12-04 10:00,CS2,ESL Challenger League,d,3,KZG,Ground Zero,Ground Zero,0.7378,0,,
 2026-12-03T17:00,2026-12-04 11:30,CS2,European Pro League,d,3,ABT Esports,Spirit Academy Green,Spirit Academy Green,0.5361,0,,
 2026-12-03T17:00,2026-12-04 12:00,CS2,CCT Europe,c,3,maybe,Nice Try,Nice Try,0.5399,0,,
 2026-12-03T17:00,2026-12-04 08:00,Valorant,VCT,c,3,Nongshim RedForce,VARREL,Nongshim RedForce,0.7649,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,c,3,mellren,Nice Try,mellren,0.6077,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,c,3,Infinite,G2 Ares,Infinite,0.6053,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,c,3,PRIVATE,MOUZ NXT,PRIVATE,0.714,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,c,3,Johnny Speeds,SAW Youngsters,Johnny Speeds,0.6536,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,d,3,Morningstar,NEXVOID,NEXVOID,0.6776,0,,
+2026-12-04T08:55,2026-12-04 14:00,CS2,ESL Challenger League,d,3,Kaleido Gaming,The Huns Esports,The Huns Esports,0.5133,0,,
+2026-12-04T08:55,2026-12-04 15:00,CS2,Gamers Club Liga Série A,d,3,Grêmio Esports,BORRACHEIROS,Grêmio Esports,0.5968,0,,
+2026-12-04T08:55,2026-12-04 15:00,CS2,CCT Europe,c,3,Butterfly,Lunacy Team,Butterfly,0.5995,0,,
+2026-12-04T08:55,2026-12-04 15:00,CS2,CCT Europe,c,3,UNiTY esports,Spirit Academy,UNiTY esports,0.5817,0,,
+2026-12-04T08:55,2026-12-04 18:00,CS2,CCT Europe,c,3,WBT,Lunacy Team,WBT,0.5104,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,MEIA NOITE,Low Cortisol,MEIA NOITE,0.5034,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,Isurus,RED Canids Academy,RED Canids Academy,0.5521,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,BORRACHEIROS,ALKA GAMING,ALKA GAMING,0.5388,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,Turma do Pagode,BESTIA,BESTIA,0.675,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,Galorys,paiN,paiN,0.5613,0,,
+2026-12-04T08:55,2026-12-04 22:00,CS2,ESL Challenger League,c,3,DENDELE CS,Procyon Gaming,DENDELE CS,0.7552,0,,
+2026-12-04T08:55,2026-12-04 22:30,CS2,Gamers Club Liga Série A,d,3,RED Canids Academy,underw0rld,RED Canids Academy,0.7754,0,,
+2026-12-04T08:55,2026-12-05 02:00,CS2,ESL Challenger League,c,3,Villainous,FarmVille,FarmVille,0.5117,0,,
+2026-12-04T08:55,2026-12-05 02:00,CS2,ESL Challenger League,c,3,Wanted Goons,Iowa Stormboar,Iowa Stormboar,0.6302,0,,
+2026-12-04T08:55,2026-12-05 02:00,CS2,ESL Challenger League,c,3,regain,LAG Gaming,LAG Gaming,0.5883,0,,
+2026-12-04T08:55,2026-12-05 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Marsborne,Marsborne,0.7106,0,,
+2026-12-04T08:55,2026-12-05 02:00,CS2,ESL Challenger League,c,3,Voca,Detonate,Voca,0.8149,0,,
+2026-12-04T08:55,2026-12-04 15:00,Valorant,VCT,c,5,Eternal Fire,Pcific Esports,Eternal Fire,0.6572,0,,
+2026-12-04T08:55,2026-12-04 16:00,Valorant,VCT,c,5,F9 EICAR,Barça eSports,Barça eSports,0.6902,0,,
+2026-12-04T08:55,2026-12-04 20:00,Valorant,VCT,c,3,Elevate,2GAME Esports,2GAME Esports,0.6063,0,,
+2026-12-04T08:55,2026-12-04 22:00,Valorant,VCT,c,3,Contra,Chivas Esports,Contra,0.5871,0,,
+2026-12-04T08:55,2026-12-04 22:00,Valorant,VCT,c,3,YFP Gaming,Team Envy,Team Envy,0.5939,0,,
