@@ -1,4 +1,8 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-04,falcons,ninjas in pyjamas,0.695,0.684,L
+2026-12-04,vitality,natus vincere,0.624,0.638,W
+2026-12-04,spirit,fut esports,0.615,0.598,L
+2026-12-04,bb team,astralis,0.614,0.611,W
 2026-12-02,spirit,astralis,0.782,0.799,W
 2026-12-02,mouz,fut esports,0.687,0.645,L
 2026-12-02,natus vincere,legacy,0.622,0.708,W
