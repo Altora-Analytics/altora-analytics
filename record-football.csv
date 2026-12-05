@@ -1110,7 +1110,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 14:00:00+00:00,BTTS,BTTS,Modena,Padova,YES,1.91,,PROB,0,3,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 14:05:00+00:00,BTTS,BTTS,Sunderland,Tottenham,YES,1.8,,PROB,0,0,2,10.0,-10.0,-0.0575916230366491,False
 2026-11-29,2026-11-29 16:15:00+00:00,BTTS,BTTS,Sampdoria,Cremonese,YES,1.8,,PROB,1,1,2,10.0,8.0,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,BTTS,BTTS,Boca Juniors,Gimnasia L.P.,YES,2.1,,PROB,0,1,0,10.0,-10.0,0.05,False
+2026-11-29,2026-11-29 23:30:00+00:00,BTTS,BTTS,Boca Juniors,Gimnasia L.P.,YES,2.1,,PROB,0,0,0,10.0,-10.0,0.05,False
 2026-11-29,2026-11-29 18:30:00+00:00,BTTS,BTTS,Arezzo,Pisa,YES,1.8,,PROB,0,1,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 20:00:00+00:00,BTTS,BTTS,Rosario Central,Barracas Central,YES,2.25,,PROB,1,2,2,10.0,12.5,0.0227272727272727,False
 2026-11-29,2026-11-29 13:00:00+00:00,BTTS,BTTS,Valencia,Osasuna,YES,1.95,,PROB,1,1,1,10.0,9.5,0.0,False
@@ -1345,7 +1345,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 14:00:00+00:00,1X2,1X2,Sassuolo,Napoli,AWAY,1.62,,PROB,0,0,0,10.0,-10.0,-0.0742857142857141,False
 2026-11-29,2026-11-29 13:30:00+00:00,1X2,1X2,Sturm Graz,WSG Wattens,HOME,1.6,,PROB,0,1,2,10.0,-10.0,-0.0123456790123457,False
 2026-11-29,2026-11-29 14:00:00+00:00,1X2,1X2,Modena,Padova,HOME,1.44,,PROB,1,3,0,10.0,4.399999999999999,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,1X2,1X2,Boca Juniors,Gimnasia L.P.,HOME,1.45,,PROB,1,1,0,10.0,4.5,0.0,False
+2026-11-29,2026-11-29 23:30:00+00:00,1X2,1X2,Boca Juniors,Gimnasia L.P.,HOME,1.45,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 18:15:00+00:00,1X2,1X2,Union St. Gilloise,Gent,HOME,1.45,,PROB,1,3,1,10.0,4.5,0.0,False
 2026-11-29,2026-11-29 16:00:00+00:00,1X2,1X2,Fenerbahçe,Erzurumspor FK,HOME,1.22,,PROB,1,3,0,10.0,2.2,0.0,False
 2026-11-29,2026-11-29 20:00:00+00:00,1X2,1X2,Rosario Central,Barracas Central,HOME,1.48,,PROB,0,2,2,10.0,-10.0,0.0,False
@@ -1436,7 +1436,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 16:00:00+00:00,1X2,1X2,Red Bull Salzburg,Lask Linz,HOME,2.45,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 12:00:00+00:00,1X2,1X2,Swansea,Cardiff,HOME,2.1,,EV,1,3,0,10.0,11.0,0.05,False
 2026-11-29,2026-11-29 13:00:00+00:00,1X2,1X2,Granada CF,AD Ceuta FC,AWAY,5.5,,EV,0,3,1,10.0,-10.0,0.1578947368421053,False
-2026-11-29,2026-11-29 23:30:00+00:00,1X2,1X2,Boca Juniors,Gimnasia L.P.,AWAY,8.5,,EV,0,1,0,10.0,-10.0,0.0,False
+2026-11-29,2026-11-29 23:30:00+00:00,1X2,1X2,Boca Juniors,Gimnasia L.P.,AWAY,8.5,,EV,0,0,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 21:30:00+00:00,1X2,1X2,Corinthians,Gremio,HOME,1.65,,EV,1,3,1,10.0,6.5,0.0,False
 2026-11-29,2026-11-29 15:30:00+00:00,1X2,1X2,FC Thun,FC ST. Gallen,AWAY,2.0,,EV,0,2,0,10.0,-10.0,0.0526315789473683,False
 2026-11-29,2026-11-29 18:15:00+00:00,1X2,1X2,Union St. Gilloise,Gent,HOME,1.45,,EV,1,3,1,10.0,4.5,0.0,False
@@ -1620,7 +1620,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 13:30:00+00:00,OU15,OU 1.5,Ried,TSV Hartberg,UNDER 1.5,5.0,,EV,1,0,0,10.0,40.0,0.0,False
 2026-11-29,2026-11-29 14:05:00+00:00,OU15,OU 1.5,Brighton,Newcastle,UNDER 1.5,5.0,,EV,1,0,1,10.0,40.0,0.0,False
 2026-11-29,2026-11-29 14:05:00+00:00,OU15,OU 1.5,Sunderland,Tottenham,OVER 1.5,1.3,,EV,1,0,2,10.0,3.0,-0.0225563909774436,False
-2026-11-29,2026-11-29 23:30:00+00:00,OU15,OU 1.5,Boca Juniors,Gimnasia L.P.,OVER 1.5,1.28,,EV,0,1,0,10.0,-10.0,0.0491803278688525,False
+2026-11-29,2026-11-29 23:30:00+00:00,OU15,OU 1.5,Boca Juniors,Gimnasia L.P.,OVER 1.5,1.28,,EV,0,0,0,10.0,-10.0,0.0491803278688525,False
 2026-11-29,2026-11-29 14:00:00+00:00,OU15,OU 1.5,Modena,Padova,UNDER 1.5,4.33,,EV,0,3,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 16:30:00+00:00,OU15,OU 1.5,Arsenal,Manchester City,OVER 1.5,1.2,,EV,1,2,2,10.0,2.0,0.0,False
 2026-11-29,2026-11-29 15:45:00+00:00,OU15,OU 1.5,Roda,De Graafschap,OVER 1.5,1.18,,EV,1,1,2,10.0,1.799999999999999,0.0,False
@@ -1643,7 +1643,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 15:00:00+00:00,OU,OU2.5,Antwerp,Anderlecht,OVER 2.5,1.62,,PROB,0,0,1,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 12:30:00+00:00,OU,OU2.5,St. Truiden,Genk,OVER 2.5,1.53,,PROB,1,3,3,10.0,5.300000000000001,0.0,False
 2026-11-29,2026-11-29 14:00:00+00:00,OU,OU2.5,Djurgardens IF,BK Hacken,OVER 2.5,1.53,,PROB,0,1,0,10.0,-10.0,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,OU,OU2.5,Boca Juniors,Gimnasia L.P.,OVER 2.5,1.95,,PROB,0,1,0,10.0,-10.0,0.0833333333333332,False
+2026-11-29,2026-11-29 23:30:00+00:00,OU,OU2.5,Boca Juniors,Gimnasia L.P.,OVER 2.5,1.95,,PROB,0,0,0,10.0,-10.0,0.0833333333333332,False
 2026-11-29,2026-11-29 14:00:00+00:00,OU,OU2.5,Vasteras SK FK,Hammarby FF,OVER 2.5,1.44,,PROB,0,1,0,10.0,-10.0,-0.027027027027027,False
 2026-11-29,2026-11-29 18:15:00+00:00,OU,OU2.5,Union St. Gilloise,Gent,OVER 2.5,1.73,,PROB,1,3,1,10.0,7.300000000000001,-0.0388888888888889,False
 2026-11-29,2026-11-29 18:30:00+00:00,OU,OU2.5,Arezzo,Pisa,UNDER 2.5,1.85,,PROB,1,1,0,10.0,8.5,0.0,False
@@ -1803,7 +1803,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 14:05:00+00:00,OU35,OU 3.5,Sunderland,Tottenham,OVER 3.5,3.5,,EV,0,0,2,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 14:00:00+00:00,OU35,OU 3.5,Kalmar FF,AIK Stockholm,UNDER 3.5,1.53,,EV,0,5,0,10.0,-10.0,0.0,True
 2026-11-29,2026-11-29 20:00:00+00:00,OU35,OU 3.5,Rosario Central,Barracas Central,OVER 3.5,3.75,,EV,1,2,2,10.0,27.5,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,OU35,OU 3.5,Boca Juniors,Gimnasia L.P.,OVER 3.5,3.25,,EV,0,1,0,10.0,-10.0,0.1818181818181818,False
+2026-11-29,2026-11-29 23:30:00+00:00,OU35,OU 3.5,Boca Juniors,Gimnasia L.P.,OVER 3.5,3.25,,EV,0,0,0,10.0,-10.0,0.1818181818181818,False
 2026-11-29,2026-11-29 14:00:00+00:00,OU35,OU 3.5,Malmo FF,IF Brommapojkarna,UNDER 3.5,1.62,,EV,1,1,1,10.0,6.200000000000003,0.0,True
 2026-11-29,2026-11-29 12:30:00+00:00,OU35,OU 3.5,1. FC Magdeburg,Energie Cottbus,UNDER 3.5,1.8,,EV,1,2,1,10.0,8.0,0.0404624277456648,True
 2026-11-29,2026-11-29 18:15:00+00:00,OU35,OU 3.5,Union St. Gilloise,Gent,OVER 3.5,2.75,,EV,1,3,1,10.0,17.5,-0.0833333333333333,False
@@ -1815,9 +1815,9 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 13:00:00+00:00,CS,Correct Score,FC Luzern,FC Lugano,2-1,11.0,market,TOP3,0,2,2,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 13:00:00+00:00,CS,Correct Score,FC Luzern,FC Lugano,2-2,10.0,market,TOP2,1,2,2,10.0,90.0,0.0,False
 2026-11-29,2026-11-29 13:00:00+00:00,CS,Correct Score,FC Luzern,FC Lugano,1-1,8.0,market,TOP1,0,2,2,10.0,-10.0,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,1-0,6.0,market,TOP3,1,1,0,10.0,50.0,-0.0769230769230768,False
-2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,2-1,8.5,market,TOP2,0,1,0,10.0,-10.0,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,2-0,6.5,market,TOP1,0,1,0,10.0,-10.0,0.0,False
+2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,1-0,6.0,market,TOP3,0,0,0,10.0,-10.0,-0.0769230769230768,False
+2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,2-1,8.5,market,TOP2,0,0,0,10.0,-10.0,0.0,False
+2026-11-29,2026-11-29 23:30:00+00:00,CS,Correct Score,Boca Juniors,Gimnasia L.P.,2-0,6.5,market,TOP1,0,0,0,10.0,-10.0,0.0,False
 2026-11-29,2026-11-29 22:30:00+00:00,CS,Correct Score,Atletico-MG,Vasco DA Gama,1-0,10.0,market,TOP3,0,0,2,10.0,-10.0,0.0526315789473683,False
 2026-11-29,2026-11-29 22:30:00+00:00,CS,Correct Score,Atletico-MG,Vasco DA Gama,2-1,10.0,market,TOP2,0,0,2,10.0,-10.0,0.0526315789473683,False
 2026-11-29,2026-11-29 22:30:00+00:00,CS,Correct Score,Atletico-MG,Vasco DA Gama,1-1,6.5,market,TOP1,0,0,2,10.0,-10.0,0.0,False
@@ -1843,7 +1843,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-29,2026-11-29 16:15:00+00:00,CS,Correct Score,Toulouse,Rennes,1-0,10.0,market,TOP3,0,3,2,10.0,-10.0,-0.1666666666666666,False
 2026-11-29,2026-11-29 18:15:00+00:00,DC,Double Chance,Union St. Gilloise,Gent,1X,1.1,,EV,1,3,1,10.0,1.0,-0.009009009009009,False
 2026-11-29,2026-11-29 14:00:00+00:00,DC,Double Chance,Modena,Padova,1X,1.1,,EV,1,3,0,10.0,1.0,0.0,False
-2026-11-29,2026-11-29 23:30:00+00:00,DC,Double Chance,Boca Juniors,Gimnasia L.P.,1X,1.08,,EV,1,1,0,10.0,0.8000000000000007,0.0,False
+2026-11-29,2026-11-29 23:30:00+00:00,DC,Double Chance,Boca Juniors,Gimnasia L.P.,1X,1.08,,EV,1,0,0,10.0,0.8000000000000007,0.0,False
 2026-11-29,2026-11-29 18:15:00+00:00,DC,Double Chance,Viking,Valerenga,1X,1.1,,EV,1,7,2,10.0,1.0,0.0,False
 2026-11-29,2026-11-29 13:00:00+00:00,DC,Double Chance,Eyüpspor,Başakşehir,X2,1.1,,EV,1,1,5,10.0,1.0,0.0,False
 2026-11-29,2026-11-29 17:00:00+00:00,DC,Double Chance,AS Roma,Monza,1X,1.03,,EV,1,4,0,10.0,0.3000000000000007,-0.019047619047619,False
@@ -2067,7 +2067,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Leicester,Mansfield Town,YES,1.62,,EV,0,1,0,10.0,-10.0,0.0588235294117647,False
 2026-11-28,2026-11-28 19:45:00+00:00,BTTS,BTTS,Inter,Genoa,YES,1.95,,PROB,0,4,0,10.0,-10.0,0.0209424083769633,False
 2026-11-28,2026-11-28 16:15:00+00:00,BTTS,BTTS,Angers,Lens,YES,1.7,,PROB,1,2,5,10.0,7.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Independiente,YES,1.95,,PROB,1,1,1,10.0,9.5,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Independiente,YES,1.95,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 13:00:00+00:00,BTTS,BTTS,Las Palmas,FC Andorra,YES,1.62,,PROB,1,4,1,10.0,6.200000000000003,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Rotherham,Oldham,YES,1.67,,PROB,0,5,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Derby,Watford,YES,1.73,,PROB,0,0,0,10.0,-10.0,-0.0388888888888889,False
@@ -2559,7 +2559,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:00:00+00:00,1X2,1X2,Fleetwood Town,Accrington ST,AWAY,3.5,,EV,0,1,1,10.0,-10.0,0.0606060606060605,False
 2026-11-28,2026-11-28 17:00:00+00:00,1X2,1X2,Rosenborg,Molde,HOME,1.9,,EV,1,2,1,10.0,9.0,0.0382513661202184,False
 2026-11-28,2026-11-28 16:15:00+00:00,1X2,1X2,Angers,Lens,HOME,4.75,,EV,0,2,5,10.0,-10.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Independiente,AWAY,4.2,,EV,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Independiente,AWAY,4.2,,EV,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 12:30:00+00:00,1X2,1X2,Preston,Norwich,AWAY,1.7,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 16:15:00+00:00,1X2,1X2,Vicenza Virtus,Cesena,AWAY,2.62,,EV,0,1,1,10.0,-10.0,0.0076923076923076,False
 2026-11-28,2026-11-28 18:00:00+00:00,1X2,1X2,Academico Viseu,Alverca,AWAY,2.8,,EV,1,1,2,10.0,18.0,0.0,False
@@ -2634,7 +2634,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:00:00+00:00,1X2,1X2,Dundee Utd,ST Johnstone,AWAY,4.33,,EV,1,2,7,10.0,33.3,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,1X2,1X2,Millwall,Burnley,HOME,2.15,,EV,0,0,1,10.0,-10.0,0.048780487804878,False
 2026-11-28,2026-11-28 12:30:00+00:00,1X2,1X2,Blackburn,Charlton,AWAY,3.6,,EV,0,1,0,10.0,-10.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Independiente,HOME,2.05,,PROB,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Independiente,HOME,2.05,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 17:15:00+00:00,1X2,1X2,Cercle Brugge,KV Mechelen,HOME,1.91,,PROB,1,3,1,10.0,9.099999999999998,-0.045,False
 2026-11-28,2026-11-28 15:00:00+00:00,1X2,1X2,QPR,Sheffield Utd,HOME,2.0,,PROB,0,1,1,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 14:30:00+00:00,BTTS,BTTS,FSV Mainz 05,Union Berlin,YES,1.67,,EV,1,2,1,10.0,6.699999999999999,-0.0176470588235294,False
@@ -2663,7 +2663,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Truro City,Dover,NO,2.2,,EV,0,3,3,10.0,-10.0,0.0476190476190476,False
 2026-11-28,2026-11-28 20:00:00+00:00,1X2,1X2,Cambuur,Sparta Rotterdam,HOME,2.15,,PROB,0,2,2,10.0,-10.0,0.162162162162162,False
 2026-11-28,2026-11-28 13:00:00+00:00,BTTS,BTTS,Samsunspor,Gençlerbirliği S.K.,YES,1.73,,EV,1,3,1,10.0,7.300000000000001,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Independiente,YES,1.95,,EV,1,1,1,10.0,9.5,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Independiente,YES,1.95,,EV,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Scarborough Athletic,Hereford,NO,2.5,,EV,0,1,4,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Farnham Town,Ebbsfleet United,NO,2.62,,EV,1,0,2,10.0,16.200000000000003,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,BTTS,BTTS,Salisbury,Dagenham & Redbridge,NO,2.2,,EV,1,0,0,10.0,12.0,0.0,False
@@ -2860,7 +2860,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 17:00:00+00:00,OU15,OU 1.5,Grasshoppers,FC Basel 1893,UNDER 1.5,6.0,,EV,0,2,1,10.0,-10.0,0.1999999999999999,False
 2026-11-28,2026-11-28 14:00:00+00:00,OU,OU2.5,Empoli,Hellas Verona,OVER 2.5,1.8,,PROB,1,2,2,10.0,8.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU15,OU 1.5,Merthyr Town,Worksop Town,UNDER 1.5,5.5,,EV,0,1,6,10.0,-10.0,-0.0833333333333333,False
-2026-11-28,2026-11-28 23:00:00+00:00,OU,OU2.5,Velez Sarsfield,Independiente,OVER 2.5,2.3,,PROB,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,OU,OU2.5,Velez Sarsfield,Independiente,OVER 2.5,2.3,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU,OU2.5,Stevenage,Blackpool,OVER 2.5,1.8,,PROB,0,0,0,10.0,-10.0,-0.027027027027027,False
 2026-11-28,2026-11-28 13:00:00+00:00,OU,OU2.5,Las Palmas,FC Andorra,UNDER 2.5,2.08,,PROB,0,4,1,10.0,-10.0,-0.0095238095238094,False
 2026-11-28,2026-11-28 17:45:00+00:00,OU,OU2.5,PSV Eindhoven,GO Ahead Eagles,OVER 2.5,1.25,,EV,1,4,0,10.0,2.5,0.0245901639344261,False
@@ -2917,7 +2917,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 14:00:00+00:00,OU15,OU 1.5,Empoli,Hellas Verona,UNDER 1.5,4.0,,EV,0,2,2,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU15,OU 1.5,Darlington 1883,Brackley Town,UNDER 1.5,4.5,,EV,0,1,2,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 19:30:00+00:00,OU15,OU 1.5,Houston Dynamo,San Jose Earthquakes,UNDER 1.5,4.33,,EV,0,3,2,10.0,-10.0,0.1546666666666667,False
-2026-11-28,2026-11-28 23:00:00+00:00,OU15,OU 1.5,Velez Sarsfield,Independiente,OVER 1.5,1.4,,EV,1,1,1,10.0,4.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,OU15,OU 1.5,Velez Sarsfield,Independiente,OVER 1.5,1.4,,EV,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU15,OU 1.5,AFC Telford United,South Shields,UNDER 1.5,4.5,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU15,OU 1.5,Carlisle,Sutton Utd,UNDER 1.5,5.0,,EV,0,3,0,10.0,-10.0,0.1547344110854502,False
 2026-11-28,2026-11-28 19:30:00+00:00,OU15,OU 1.5,Servette FC,Lausanne,OVER 1.5,1.22,,EV,0,0,0,10.0,-10.0,-0.024,False
@@ -3215,7 +3215,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:00:00+00:00,OU35,OU 3.5,Dorking Wanderers,Farnborough,UNDER 3.5,2.0,,EV,1,2,1,10.0,10.0,-0.0476190476190476,True
 2026-11-28,2026-11-28 15:00:00+00:00,OU35,OU 3.5,Merthyr Town,Worksop Town,UNDER 3.5,1.73,,EV,0,1,6,10.0,-10.0,-0.0388888888888889,True
 2026-11-28,2026-11-28 15:00:00+00:00,OU35,OU 3.5,Forest Green,Tamworth,UNDER 3.5,1.73,,EV,0,3,1,10.0,-10.0,0.0,True
-2026-11-28,2026-11-28 23:00:00+00:00,OU35,OU 3.5,Velez Sarsfield,Independiente,OVER 3.5,4.33,,EV,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,OU35,OU 3.5,Velez Sarsfield,Independiente,OVER 3.5,4.33,,EV,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 17:30:00+00:00,OU35,OU 3.5,Elche,Atletico Madrid,UNDER 3.5,1.53,,EV,0,2,3,10.0,-10.0,0.02,False
 2026-11-28,2026-11-28 15:00:00+00:00,OU35,OU 3.5,Leicester,Mansfield Town,UNDER 3.5,1.67,,EV,1,1,0,10.0,6.699999999999999,-0.0722222222222223,True
 2026-11-28,2026-11-28 15:00:00+00:00,OU35,OU 3.5,Truro City,Dover,UNDER 3.5,1.67,,EV,0,3,3,10.0,-10.0,0.0,False
@@ -3278,8 +3278,8 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 19:45:00+00:00,CS,Correct Score,Le Mans,Lille,1-2,9.0,market,TOP3,0,2,1,10.0,-10.0,0.0588235294117647,False
 2026-11-28,2026-11-28 21:30:00+00:00,CS,Correct Score,Philadelphia Union,New England Revolution,1-1,9.0,market,TOP2,0,1,0,10.0,-10.0,0.0588235294117647,False
 2026-11-28,2026-11-28 21:30:00+00:00,CS,Correct Score,Philadelphia Union,New England Revolution,2-0,9.5,market,TOP3,0,1,0,10.0,-10.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,1-1,6.0,market,TOP1,1,1,1,10.0,50.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,1-0,6.5,market,TOP2,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,1-1,6.0,market,TOP1,0,0,0,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,1-0,6.5,market,TOP2,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 17:00:00+00:00,CS,Correct Score,Grasshoppers,FC Basel 1893,1-2,9.5,market,TOP2,0,2,1,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 17:00:00+00:00,CS,Correct Score,Grasshoppers,FC Basel 1893,2-1,12.0,market,TOP3,1,2,1,10.0,110.0,0.0,False
 2026-11-28,2026-11-28 17:30:00+00:00,CS,Correct Score,Elche,Atletico Madrid,1-1,9.0,market,TOP3,0,2,3,10.0,-10.0,0.0,False
@@ -3305,7 +3305,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 15:30:00+00:00,CS,Correct Score,Excelsior,Telstar,0-1,13.0,market,TOP3,0,1,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:30:00+00:00,CS,Correct Score,Excelsior,Telstar,1-0,9.0,market,TOP2,1,1,0,10.0,80.0,0.0,False
 2026-11-28,2026-11-28 14:30:00+00:00,CS,Correct Score,FSV Mainz 05,Union Berlin,2-1,8.5,market,TOP1,1,2,1,10.0,75.0,0.0,False
-2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,2-1,9.5,market,TOP3,0,1,1,10.0,-10.0,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Independiente,2-1,9.5,market,TOP3,0,0,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 23:30:00+00:00,CS,Correct Score,FC Cincinnati,Nashville SC,1-1,7.5,market,TOP1,0,1,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 23:30:00+00:00,CS,Correct Score,FC Cincinnati,Nashville SC,1-2,9.0,market,TOP2,0,1,0,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 23:30:00+00:00,CS,Correct Score,FC Cincinnati,Nashville SC,0-1,13.0,market,TOP3,0,1,0,10.0,-10.0,0.0833333333333332,True
@@ -3618,7 +3618,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-28,2026-11-28 12:30:00+00:00,DC,Double Chance,Bristol Rovers,Tranmere,1X,1.22,,EV,0,1,3,10.0,-10.0,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,DC,Double Chance,Manchester United,Brentford,12,1.25,,EV,1,0,4,10.0,2.5,0.0,False
 2026-11-28,2026-11-28 17:30:00+00:00,DC,Double Chance,Ipswich,Aston Villa,12,1.25,,EV,0,2,2,10.0,-10.0,-0.0234375,False
-2026-11-28,2026-11-28 23:00:00+00:00,DC,Double Chance,Velez Sarsfield,Independiente,1X,1.22,,EV,1,1,1,10.0,2.2,0.0,False
+2026-11-28,2026-11-28 23:00:00+00:00,DC,Double Chance,Velez Sarsfield,Independiente,1X,1.22,,EV,1,0,0,10.0,2.2,0.0,False
 2026-11-28,2026-11-28 15:00:00+00:00,DC,Double Chance,Aberdeen,Dundee,12,1.25,,EV,1,2,0,10.0,2.5,0.0,False
 2026-11-28,2026-11-28 12:00:00+00:00,DC,Double Chance,Holstein Kiel,1. FC Kaiserslautern,12,1.28,,EV,1,3,0,10.0,2.8000000000000007,0.0,False
 2026-11-27,2026-11-27 17:30:00+00:00,BTTS,BTTS,Al-Ittihad FC,NEOM,YES,1.62,,PROB,0,1,0,10.0,-10.0,-0.0635838150289016,False
@@ -5035,7 +5035,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 23:00:00+00:00,BTTS,BTTS,Botafogo,Sao Paulo,NO,2.0,,PROB,0,1,1,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,BTTS,BTTS,Hammarby FF,IFK Goteborg,YES,1.95,,PROB,1,3,1,10.0,9.5,0.0,False
 2026-11-23,2026-11-23 22:30:00+00:00,BTTS,BTTS,Internacional,Vitoria,YES,1.8,,PROB,1,2,5,10.0,8.0,-0.0769230769230768,False
-2026-11-23,2026-11-23 20:00:00+00:00,BTTS,BTTS,Gimnasia L.P.,Newells Old Boys,YES,1.95,,PROB,1,4,2,10.0,9.5,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,BTTS,BTTS,Gimnasia L.P.,Newells Old Boys,YES,1.95,,PROB,1,2,2,10.0,9.5,0.0,False
 2026-11-23,2026-11-23 20:00:00+00:00,BTTS,BTTS,Brentford,Everton,YES,1.67,,PROB,0,4,0,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 20:00:00+00:00,BTTS,BTTS,Levante,Elche,YES,1.57,,PROB,1,1,1,10.0,5.700000000000001,0.0,False
 2026-11-23,2026-11-23 19:30:00+00:00,CS,Correct Score,AD Ceuta FC,Almeria,1-1,7.0,market,TOP1,0,2,3,10.0,-10.0,-0.0666666666666666,False
@@ -5080,7 +5080,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 18:00:00+00:00,1X2,1X2,Hammarby FF,IFK Goteborg,HOME,1.22,,PROB,1,3,1,10.0,2.2,0.0701754385964912,False
 2026-11-23,2026-11-23 19:45:00+00:00,1X2,1X2,Chelmsford City,Maidstone Utd,HOME,2.25,,EV,1,1,0,10.0,12.5,-0.0217391304347824,False
 2026-11-23,2026-11-23 17:00:00+00:00,1X2,1X2,Başakşehir,Çorum FK,AWAY,3.6,,EV,0,4,2,10.0,-10.0,0.0588235294117647,False
-2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Gimnasia L.P.,Newells Old Boys,HOME,2.15,,EV,1,4,2,10.0,11.5,0.0238095238095237,False
+2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Gimnasia L.P.,Newells Old Boys,HOME,2.15,,EV,0,2,2,10.0,-10.0,0.0238095238095237,False
 2026-11-23,2026-11-23 19:00:00+00:00,1X2,1X2,Jong Ajax,Jong AZ,HOME,2.25,,EV,1,3,0,10.0,12.5,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,1X2,1X2,Brondby,FC Midtjylland,AWAY,2.45,,EV,1,0,2,10.0,14.5,-0.0199999999999999,False
 2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Brentford,Everton,AWAY,3.1,,EV,0,4,0,10.0,-10.0,0.0333333333333334,False
@@ -5117,7 +5117,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Brentford,Everton,HOME,2.3,,PROB,1,4,0,10.0,13.0,0.0,False
 2026-11-23,2026-11-23 19:00:00+00:00,1X2,1X2,Jong Ajax,Jong AZ,HOME,2.25,,PROB,1,3,0,10.0,12.5,0.0,False
 2026-11-23,2026-11-23 23:00:00+00:00,1X2,1X2,Botafogo,Sao Paulo,HOME,2.2,,PROB,0,1,1,10.0,-10.0,-0.0222222222222221,False
-2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Gimnasia L.P.,Newells Old Boys,HOME,2.15,,PROB,1,4,2,10.0,11.5,0.0238095238095237,False
+2026-11-23,2026-11-23 20:00:00+00:00,1X2,1X2,Gimnasia L.P.,Newells Old Boys,HOME,2.15,,PROB,0,2,2,10.0,-10.0,0.0238095238095237,False
 2026-11-23,2026-11-23 19:30:00+00:00,CS,Correct Score,AD Ceuta FC,Almeria,0-1,9.0,market,TOP2,0,2,3,10.0,-10.0,0.0588235294117647,False
 2026-11-23,2026-11-23 18:00:00+00:00,CS,Correct Score,Hammarby FF,IFK Goteborg,2-1,9.0,market,TOP3,0,3,1,10.0,-10.0,-0.0999999999999999,False
 2026-11-23,2026-11-23 19:45:00+00:00,CS,Correct Score,Monza,Fiorentina,1-1,7.5,market,TOP1,0,3,0,10.0,-10.0,0.0,False
@@ -5133,7 +5133,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 22:30:00+00:00,OU,OU2.5,Internacional,Vitoria,OVER 2.5,1.8,,PROB,1,2,5,10.0,8.0,-0.0999999999999999,False
 2026-11-23,2026-11-23 20:00:00+00:00,OU,OU2.5,Levante,Elche,OVER 2.5,1.67,,PROB,0,1,1,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,OU,OU2.5,Brondby,FC Midtjylland,OVER 2.5,1.53,,EV,0,0,2,10.0,-10.0,0.02,False
-2026-11-23,2026-11-23 20:00:00+00:00,OU,OU2.5,Gimnasia L.P.,Newells Old Boys,UNDER 2.5,1.6,,PROB,0,4,2,10.0,-10.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,OU,OU2.5,Gimnasia L.P.,Newells Old Boys,UNDER 2.5,1.6,,PROB,0,2,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 23:00:00+00:00,OU,OU2.5,Botafogo,Sao Paulo,UNDER 2.5,1.85,,PROB,1,1,1,10.0,8.5,0.0,False
 2026-11-23,2026-11-23 20:00:00+00:00,OU,OU2.5,Brentford,Everton,OVER 2.5,1.8,,PROB,1,4,0,10.0,8.0,-0.0575916230366491,False
 2026-11-23,2026-11-23 17:00:00+00:00,OU,OU2.5,Başakşehir,Çorum FK,OVER 2.5,1.57,,PROB,1,4,2,10.0,5.700000000000001,0.0,False
@@ -5148,7 +5148,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 20:00:00+00:00,OU15,OU 1.5,Brentford,Everton,OVER 1.5,1.25,,EV,1,4,0,10.0,2.5,-0.0234375,False
 2026-11-23,2026-11-23 19:45:00+00:00,CS,Correct Score,Monza,Fiorentina,1-2,8.5,market,TOP2,0,3,0,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,OU35,OU 3.5,Brondby,FC Midtjylland,UNDER 3.5,1.57,,EV,1,0,2,10.0,5.700000000000001,-0.0308641975308642,False
-2026-11-23,2026-11-23 20:00:00+00:00,OU35,OU 3.5,Gimnasia L.P.,Newells Old Boys,UNDER 3.5,1.2,,EV,0,4,2,10.0,-10.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,OU35,OU 3.5,Gimnasia L.P.,Newells Old Boys,UNDER 3.5,1.2,,EV,0,2,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:30:00+00:00,OU35,OU 3.5,AD Ceuta FC,Almeria,UNDER 3.5,1.44,,EV,0,2,3,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,OU35,OU 3.5,Orgryte IS,Kalmar FF,UNDER 3.5,1.4,,EV,0,3,2,10.0,-10.0,-0.0277777777777777,False
 2026-11-23,2026-11-23 17:00:00+00:00,OU35,OU 3.5,Başakşehir,Çorum FK,UNDER 3.5,1.53,,EV,0,4,2,10.0,-10.0,0.0,False
@@ -5164,7 +5164,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 18:00:00+00:00,OU15,OU 1.5,Orgryte IS,Kalmar FF,UNDER 1.5,4.0,,EV,0,3,2,10.0,-10.0,-0.0762124711316397,False
 2026-11-23,2026-11-23 18:00:00+00:00,OU15,OU 1.5,Brondby,FC Midtjylland,OVER 1.5,1.17,,EV,1,0,2,10.0,1.6999999999999993,0.0263157894736842,False
 2026-11-23,2026-11-23 19:45:00+00:00,OU15,OU 1.5,Chelmsford City,Maidstone Utd,UNDER 1.5,4.5,,EV,1,1,0,10.0,35.0,0.0,False
-2026-11-23,2026-11-23 20:00:00+00:00,OU15,OU 1.5,Gimnasia L.P.,Newells Old Boys,OVER 1.5,1.4,,EV,1,4,2,10.0,4.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,OU15,OU 1.5,Gimnasia L.P.,Newells Old Boys,OVER 1.5,1.4,,EV,1,2,2,10.0,4.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,OU,OU2.5,Hammarby FF,IFK Goteborg,OVER 2.5,1.44,,EV,1,3,1,10.0,4.399999999999999,0.0827067669172931,False
 2026-11-23,2026-11-23 17:00:00+00:00,OU15,OU 1.5,Başakşehir,Çorum FK,UNDER 1.5,5.0,,EV,0,4,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:45:00+00:00,OU,OU2.5,Monza,Fiorentina,OVER 2.5,1.57,,EV,1,3,0,10.0,5.700000000000001,0.0,False
@@ -5176,8 +5176,8 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 22:30:00+00:00,CS,Correct Score,Internacional,Vitoria,2-1,8.5,market,TOP3,0,2,5,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 22:30:00+00:00,CS,Correct Score,Internacional,Vitoria,1-0,7.5,market,TOP2,0,2,5,10.0,-10.0,0.1538461538461537,False
 2026-11-23,2026-11-23 22:30:00+00:00,CS,Correct Score,Internacional,Vitoria,2-0,8.0,market,TOP1,0,2,5,10.0,-10.0,0.1428571428571428,False
-2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,1-0,6.5,market,TOP2,0,4,2,10.0,-10.0,0.0,False
-2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,1-1,6.0,market,TOP1,0,4,2,10.0,-10.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,1-0,6.5,market,TOP2,0,2,2,10.0,-10.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,1-1,6.0,market,TOP1,0,2,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Levante,Elche,2-1,9.0,market,TOP2,0,1,1,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:00:00+00:00,CS,Correct Score,Vitesse,De Graafschap,1-1,7.5,market,TOP1,0,0,1,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Levante,Elche,1-1,7.0,market,TOP1,1,1,1,10.0,60.0,0.0,False
@@ -5190,9 +5190,9 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-23,2026-11-23 19:00:00+00:00,OU,OU2.5,Vitesse,De Graafschap,UNDER 2.5,2.6,,EV,1,0,1,10.0,16.0,0.1063829787234043,False
 2026-11-23,2026-11-23 19:45:00+00:00,CS,Correct Score,Monza,Fiorentina,2-1,13.0,market,TOP3,0,3,0,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 18:00:00+00:00,CS,Correct Score,Brondby,FC Midtjylland,1-2,10.0,market,TOP3,0,0,2,10.0,-10.0,0.0,False
-2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,0-0,7.5,market,TOP3,0,4,2,10.0,-10.0,0.0,False
+2026-11-23,2026-11-23 20:00:00+00:00,CS,Correct Score,Gimnasia L.P.,Newells Old Boys,0-0,7.5,market,TOP3,0,2,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:00:00+00:00,OU,OU2.5,Jong Ajax,Jong AZ,UNDER 2.5,3.5,,EV,0,3,0,10.0,-10.0,-0.0277777777777777,False
-2026-11-23,2026-11-23 20:00:00+00:00,DC,Double Chance,Gimnasia L.P.,Newells Old Boys,1X,1.28,,EV,1,4,2,10.0,2.8000000000000007,0.024,False
+2026-11-23,2026-11-23 20:00:00+00:00,DC,Double Chance,Gimnasia L.P.,Newells Old Boys,1X,1.28,,EV,1,2,2,10.0,2.8000000000000007,0.024,False
 2026-11-23,2026-11-23 19:00:00+00:00,OU,OU2.5,Jong PSV U21,Jong Utrecht,UNDER 2.5,3.1,,EV,0,3,2,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:00:00+00:00,CS,Correct Score,Vitesse,De Graafschap,2-1,9.0,market,TOP2,0,0,1,10.0,-10.0,0.0,False
 2026-11-23,2026-11-23 19:45:00+00:00,OU,OU2.5,Nantes,Grenoble,UNDER 2.5,1.95,,PROB,1,1,0,10.0,9.5,0.0833333333333332,False
@@ -7954,7 +7954,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 18:00:00+00:00,CS,Correct Score,Molde,Bodo/Glimt,1-2,10.0,market,TOP1,0,2,4,10.0,-10.0,-0.0909090909090909,False
 2026-11-20,2026-11-20 19:00:00+00:00,BTTS,BTTS,Metz,Boulogne,YES,1.73,,PROB,1,2,1,10.0,7.300000000000001,-0.0388888888888889,False
 2026-11-20,2026-11-20 19:45:00+00:00,BTTS,BTTS,Southend,Boreham Wood,YES,1.36,,PROB,1,2,3,10.0,3.6000000000000014,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Belgrano Cordoba,YES,1.95,,PROB,1,2,2,10.0,9.5,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Belgrano Cordoba,YES,1.95,,PROB,1,1,1,10.0,9.5,0.0,False
 2026-11-20,2026-11-20 19:30:00+00:00,BTTS,BTTS,Inverness CT,Ayr Utd,YES,1.83,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 18:00:00+00:00,BTTS,BTTS,Molde,Bodo/Glimt,YES,1.28,,PROB,1,2,4,10.0,2.8000000000000007,0.024,False
 2026-11-20,2026-11-20 19:00:00+00:00,BTTS,BTTS,Almere City FC,NAC Breda,YES,1.36,,PROB,1,1,4,10.0,3.6000000000000014,-0.0555555555555554,False
@@ -8042,7 +8042,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,1X2,1X2,Nancy,Dijon,HOME,1.73,,PROB,1,1,0,10.0,7.300000000000001,-0.0114285714285714,False
 2026-11-20,2026-11-20 19:45:00+00:00,1X2,1X2,Estac Troyes,Le Havre,HOME,2.2,,PROB,1,3,1,10.0,12.0,0.0232558139534884,False
 2026-11-20,2026-11-20 19:00:00+00:00,1X2,1X2,Annecy,Clermont Foot,HOME,2.0,,PROB,1,4,2,10.0,10.0,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Belgrano Cordoba,HOME,2.15,,PROB,0,2,2,10.0,-10.0,-0.0851063829787235,False
+2026-11-20,2026-11-20 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Belgrano Cordoba,HOME,2.15,,PROB,0,1,1,10.0,-10.0,-0.0851063829787235,False
 2026-11-20,2026-11-20 17:30:00+00:00,1X2,1X2,Al-Ahli Jeddah,Al-Nassr,HOME,3.0,,EV,1,3,1,10.0,20.0,0.0,False
 2026-11-20,2026-11-20 19:45:00+00:00,1X2,1X2,Southend,Boreham Wood,AWAY,2.15,,EV,1,2,3,10.0,11.5,0.0238095238095237,False
 2026-11-20,2026-11-20 19:30:00+00:00,1X2,1X2,Inverness CT,Ayr Utd,AWAY,4.75,,EV,0,0,0,10.0,-10.0,0.0,False
@@ -8064,7 +8064,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,1X2,1X2,De Graafschap,MVV,HOME,1.85,,EV,1,3,0,10.0,8.5,-0.0749999999999999,False
 2026-11-20,2026-11-20 18:00:00+00:00,1X2,1X2,Aarhus,Lyngby,HOME,1.7,,EV,1,2,1,10.0,7.0,-0.0285714285714285,False
 2026-11-20,2026-11-20 17:30:00+00:00,1X2,1X2,SV Darmstadt 98,1. FC Heidenheim,AWAY,1.95,,EV,0,3,1,10.0,-10.0,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Belgrano Cordoba,HOME,2.15,,EV,0,2,2,10.0,-10.0,-0.0851063829787235,False
+2026-11-20,2026-11-20 23:00:00+00:00,1X2,1X2,Velez Sarsfield,Belgrano Cordoba,HOME,2.15,,EV,0,1,1,10.0,-10.0,-0.0851063829787235,False
 2026-11-20,2026-11-20 17:30:00+00:00,1X2,1X2,Arminia Bielefeld,1. FC Magdeburg,HOME,2.15,,PROB,0,1,2,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 18:00:00+00:00,1X2,1X2,Molde,Bodo/Glimt,AWAY,1.8,,PROB,1,2,4,10.0,8.0,0.0404624277456648,False
 2026-11-20,2026-11-20 19:45:00+00:00,1X2,1X2,Southend,Boreham Wood,AWAY,2.15,,PROB,1,2,3,10.0,11.5,0.0238095238095237,False
@@ -8087,7 +8087,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,BTTS,BTTS,Almere City FC,NAC Breda,YES,1.36,,EV,1,1,4,10.0,3.6000000000000014,-0.0555555555555554,False
 2026-11-20,2026-11-20 19:00:00+00:00,BTTS,BTTS,Nancy,Dijon,NO,2.1,,EV,1,1,0,10.0,11.0,0.0,False
 2026-11-20,2026-11-20 19:30:00+00:00,BTTS,BTTS,Hellas Verona,Cesena,YES,1.7,,EV,0,0,2,10.0,-10.0,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Belgrano Cordoba,YES,1.95,,EV,1,2,2,10.0,9.5,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,BTTS,BTTS,Velez Sarsfield,Belgrano Cordoba,YES,1.95,,EV,1,1,1,10.0,9.5,0.0,False
 2026-11-20,2026-11-20 19:45:00+00:00,BTTS,BTTS,Southend,Boreham Wood,NO,3.0,,EV,0,2,3,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,1X2,1X2,RED Star FC 93,PAU,HOME,2.05,,PROB,1,2,1,10.0,10.5,0.0249999999999999,False
 2026-11-20,2026-11-20 19:00:00+00:00,1X2,1X2,Jong Utrecht,Emmen,HOME,2.5,,EV,1,1,0,10.0,15.0,0.0204081632653061,False
@@ -8126,7 +8126,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:30:00+00:00,OU15,OU 1.5,Hellas Verona,Cesena,UNDER 1.5,4.33,,EV,0,0,2,10.0,-10.0,0.0825,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU15,OU 1.5,Annecy,Clermont Foot,UNDER 1.5,3.5,,EV,0,4,2,10.0,-10.0,0.0294117647058824,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU15,OU 1.5,Metz,Boulogne,UNDER 1.5,3.75,,EV,0,2,1,10.0,-10.0,0.1029411764705883,False
-2026-11-20,2026-11-20 23:00:00+00:00,OU15,OU 1.5,Velez Sarsfield,Belgrano Cordoba,OVER 1.5,1.4,,EV,1,2,2,10.0,4.0,0.0294117647058822,False
+2026-11-20,2026-11-20 23:00:00+00:00,OU15,OU 1.5,Velez Sarsfield,Belgrano Cordoba,OVER 1.5,1.4,,EV,1,1,1,10.0,4.0,0.0294117647058822,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU15,OU 1.5,De Graafschap,MVV,UNDER 1.5,6.0,,EV,0,3,0,10.0,-10.0,0.0909090909090908,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU15,OU 1.5,Den Bosch,VVV Venlo,UNDER 1.5,8.0,,EV,1,1,0,10.0,70.0,0.1428571428571428,False
 2026-11-20,2026-11-20 19:45:00+00:00,OU15,OU 1.5,Cercle Brugge,KVC Westerlo,UNDER 1.5,6.0,,EV,1,1,0,10.0,50.0,0.0909090909090908,False
@@ -8152,7 +8152,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,OU,OU2.5,Annecy,Clermont Foot,UNDER 2.5,1.85,,PROB,0,4,2,10.0,-10.0,0.0277777777777779,False
 2026-11-20,2026-11-20 19:30:00+00:00,OU,OU2.5,FC Andorra,Leganes,OVER 2.5,1.8,,PROB,1,1,3,10.0,8.0,0.0285714285714286,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU,OU2.5,RED Star FC 93,PAU,UNDER 2.5,1.95,,PROB,0,2,1,10.0,-10.0,0.1271676300578035,False
-2026-11-20,2026-11-20 23:00:00+00:00,OU,OU2.5,Velez Sarsfield,Belgrano Cordoba,UNDER 2.5,1.62,,PROB,0,2,2,10.0,-10.0,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,OU,OU2.5,Velez Sarsfield,Belgrano Cordoba,UNDER 2.5,1.62,,PROB,1,1,1,10.0,6.200000000000003,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU,OU2.5,Nancy,Dijon,OVER 2.5,1.7,,PROB,0,1,0,10.0,-10.0,-0.0173410404624277,False
 2026-11-20,2026-11-20 19:30:00+00:00,OU15,OU 1.5,FC Andorra,Leganes,UNDER 1.5,3.75,,EV,0,1,3,10.0,-10.0,-0.0625,False
 2026-11-20,2026-11-20 19:45:00+00:00,OU15,OU 1.5,Estac Troyes,Le Havre,OVER 1.5,1.28,,EV,1,3,1,10.0,2.8000000000000007,0.0,False
@@ -8170,7 +8170,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,OU35,OU 3.5,Nancy,Dijon,UNDER 3.5,1.44,,EV,1,1,0,10.0,4.399999999999999,0.0285714285714286,False
 2026-11-20,2026-11-20 17:30:00+00:00,OU35,OU 3.5,Arminia Bielefeld,1. FC Magdeburg,UNDER 3.5,1.44,,EV,1,1,2,10.0,4.399999999999999,0.0,False
 2026-11-20,2026-11-20 18:00:00+00:00,OU35,OU 3.5,Aarhus,Lyngby,OVER 3.5,2.38,,EV,0,2,1,10.0,-10.0,0.0577777777777777,False
-2026-11-20,2026-11-20 23:00:00+00:00,OU35,OU 3.5,Velez Sarsfield,Belgrano Cordoba,OVER 3.5,4.0,,EV,1,2,2,10.0,30.0,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,OU35,OU 3.5,Velez Sarsfield,Belgrano Cordoba,OVER 3.5,4.0,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 17:30:00+00:00,OU35,OU 3.5,SV Darmstadt 98,1. FC Heidenheim,UNDER 3.5,1.57,,EV,0,3,1,10.0,-10.0,-0.0308641975308642,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU35,OU 3.5,Almere City FC,NAC Breda,UNDER 3.5,1.73,,EV,0,1,4,10.0,-10.0,0.1019108280254776,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU35,OU 3.5,Almere City FC,NAC Breda,OVER 3.5,2.25,,EV,1,1,4,10.0,12.5,0.0,False
@@ -8202,7 +8202,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,OU15,OU 1.5,Vitesse,Jong AZ,UNDER 1.5,6.5,,EV,0,0,3,10.0,-10.0,0.1818181818181818,False
 2026-11-20,2026-11-20 19:00:00+00:00,OU,OU2.5,FC Volendam,Jong Ajax,OVER 2.5,1.25,,PROB,1,1,2,10.0,2.5,0.0,False
 2026-11-20,2026-11-20 17:30:00+00:00,DC,Double Chance,SV Darmstadt 98,1. FC Heidenheim,12,1.25,,EV,1,3,1,10.0,2.5,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,2-1,9.5,market,TOP3,0,2,2,10.0,-10.0,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,2-1,9.5,market,TOP3,0,1,1,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 17:30:00+00:00,CS,Correct Score,SV Darmstadt 98,1. FC Heidenheim,1-1,7.5,market,TOP1,0,3,1,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 17:30:00+00:00,CS,Correct Score,SV Darmstadt 98,1. FC Heidenheim,1-2,9.0,market,TOP2,0,3,1,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,CS,Correct Score,Vitesse,Jong AZ,1-1,7.0,market,TOP1,0,0,3,10.0,-10.0,-0.0666666666666666,False
@@ -8221,8 +8221,8 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 18:00:00+00:00,DC,Double Chance,Aarhus,Lyngby,1X,1.2,,EV,1,2,1,10.0,2.0,-0.04,False
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,FC Volendam,Jong Ajax,12,1.18,,EV,1,1,2,10.0,1.799999999999999,-0.0166666666666667,False
 2026-11-20,2026-11-20 19:30:00+00:00,DC,Double Chance,Inverness CT,Ayr Utd,1X,1.12,,EV,1,0,0,10.0,1.200000000000001,0.0,False
-2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,1-0,6.5,market,TOP2,0,2,2,10.0,-10.0,-0.0714285714285714,False
-2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,1-1,6.0,market,TOP1,0,2,2,10.0,-10.0,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,1-0,6.5,market,TOP2,0,1,1,10.0,-10.0,-0.0714285714285714,False
+2026-11-20,2026-11-20 23:00:00+00:00,CS,Correct Score,Velez Sarsfield,Belgrano Cordoba,1-1,6.0,market,TOP1,1,1,1,10.0,50.0,0.0,False
 2026-11-20,2026-11-20 20:00:00+00:00,CS,Correct Score,Barnsley,Sheffield Wednesday,2-1,12.0,market,TOP3,0,1,2,10.0,-10.0,0.0,False
 2026-11-20,2026-11-20 19:45:00+00:00,CS,Correct Score,Cercle Brugge,KVC Westerlo,1-1,8.0,market,TOP1,0,1,0,10.0,-10.0,0.0666666666666666,False
 2026-11-20,2026-11-20 19:30:00+00:00,CS,Correct Score,FC Andorra,Leganes,1-0,8.0,market,TOP2,0,1,3,10.0,-10.0,0.0,False
@@ -8281,7 +8281,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,Almere City FC,NAC Breda,12,1.25,,EV,1,1,4,10.0,2.5,-0.0234375,False
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,Annecy,Clermont Foot,1X,1.3,,EV,1,4,2,10.0,3.0,0.0,False
 2026-11-20,2026-11-20 19:45:00+00:00,DC,Double Chance,Estac Troyes,Le Havre,1X,1.33,,EV,1,3,1,10.0,3.3000000000000007,-0.0220588235294117,False
-2026-11-20,2026-11-20 23:00:00+00:00,DC,Double Chance,Velez Sarsfield,Belgrano Cordoba,1X,1.3,,EV,1,2,2,10.0,3.0,0.0,False
+2026-11-20,2026-11-20 23:00:00+00:00,DC,Double Chance,Velez Sarsfield,Belgrano Cordoba,1X,1.3,,EV,1,1,1,10.0,3.0,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,Guingamp,Rodez,12,1.3,,EV,1,1,3,10.0,3.0,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,RED Star FC 93,PAU,12,1.33,,EV,1,2,1,10.0,3.3000000000000007,0.0,False
 2026-11-20,2026-11-20 19:00:00+00:00,DC,Double Chance,Metz,Boulogne,12,1.33,,EV,1,2,1,10.0,3.3000000000000007,0.0,False
@@ -34423,7 +34423,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 11:30:00+00:00,BTTS,BTTS,1. FC Heidenheim,Holstein Kiel,YES,1.44,,PROB,0,1,0,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 12:00:00+00:00,BTTS,BTTS,TPV,KuPS Akatemia,YES,1.33,,PROB,1,4,2,10.0,3.3000000000000007,0.0230769230769229,False
 2026-09-13,2026-09-13 14:45:00+00:00,BTTS,BTTS,FC Volendam,Den Bosch,YES,1.33,,PROB,0,2,0,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,BTTS,BTTS,Fylkir,HK Kopavogur,YES,1.33,,PROB,1,2,2,10.0,3.3000000000000007,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,BTTS,BTTS,Fylkir,HK Kopavogur,YES,1.33,,PROB,1,1,2,10.0,3.3000000000000007,0.0,False
 2026-09-13,2026-09-13 11:30:00+00:00,BTTS,BTTS,Karlsruher SC,Energie Cottbus,YES,1.4,,PROB,0,0,3,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 12:00:00+00:00,CS,Correct Score,Silkeborg,Viborg,1-2,9.0,market,TOP1,0,1,1,10.0,-10.0,0.0588235294117647,False
 2026-09-13,2026-09-13 15:00:00+00:00,BTTS,BTTS,KFUM Oslo,Aalesund,YES,1.5,,PROB,1,2,1,10.0,5.0,0.0416666666666667,False
@@ -34559,12 +34559,12 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 12:00:00+00:00,1X2,1X2,IF Elfsborg,Kalmar FF,HOME,1.9,,EV,1,1,0,10.0,9.0,0.0270270270270269,False
 2026-09-13,2026-09-13 12:30:00+00:00,1X2,1X2,Austria Vienna,Austria Lustenau,AWAY,3.9,,EV,0,2,1,10.0,-10.0,-0.025,False
 2026-09-13,2026-09-13 17:00:00+00:00,1X2,1X2,Amed,Başakşehir,HOME,2.5,,EV,1,5,0,10.0,15.0,0.0416666666666667,False
-2026-09-13,2026-09-13 19:15:00+00:00,1X2,1X2,Fylkir,HK Kopavogur,AWAY,3.7,,EV,0,2,2,10.0,-10.0,0.0277777777777779,False
+2026-09-13,2026-09-13 19:15:00+00:00,1X2,1X2,Fylkir,HK Kopavogur,AWAY,3.7,,EV,1,1,2,10.0,27.0,0.0277777777777779,False
 2026-09-13,2026-09-13 16:15:00+00:00,1X2,1X2,Throttur Reykjavik,Njardvik,HOME,1.65,,EV,1,2,1,10.0,6.5,0.0,False
 2026-09-13,2026-09-13 18:45:00+00:00,1X2,1X2,Stade Brestois 29,Paris Saint Germain,AWAY,1.25,,PROB,1,0,1,10.0,2.5,0.0245901639344261,False
 2026-09-13,2026-09-13 19:30:00+00:00,1X2,1X2,Famalicao,Sporting CP,AWAY,1.53,,PROB,0,1,1,10.0,-10.0,0.0337837837837837,False
 2026-09-13,2026-09-13 15:00:00+00:00,1X2,1X2,Ham-Kam,Molde,AWAY,1.73,,PROB,1,1,5,10.0,7.300000000000001,0.0484848484848485,False
-2026-09-13,2026-09-13 19:15:00+00:00,1X2,1X2,Fylkir,HK Kopavogur,HOME,1.7,,PROB,0,2,2,10.0,-10.0,-0.0173410404624277,False
+2026-09-13,2026-09-13 19:15:00+00:00,1X2,1X2,Fylkir,HK Kopavogur,HOME,1.7,,PROB,0,1,2,10.0,-10.0,-0.0173410404624277,False
 2026-09-13,2026-09-13 12:00:00+00:00,1X2,1X2,Sporting Gijon,Eldense,HOME,1.7,,PROB,0,0,1,10.0,-10.0,0.0493827160493827,False
 2026-09-13,2026-09-13 11:00:00+00:00,1X2,1X2,Sheffield Utd,Wolves,AWAY,1.95,,PROB,1,0,1,10.0,9.5,0.0263157894736842,False
 2026-09-13,2026-09-13 12:30:00+00:00,1X2,1X2,Austria Vienna,Austria Lustenau,HOME,1.85,,PROB,1,2,1,10.0,8.5,0.0277777777777779,False
@@ -34699,7 +34699,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 12:00:00+00:00,BTTS,BTTS,Silkeborg,Viborg,NO,2.5,,EV,0,1,1,10.0,-10.0,0.0504201680672269,False
 2026-09-13,,ACCA,SAFE,,,,1.8088,,,0,,,10.0,-10.0,,True
 2026-09-13,2026-09-13 16:30:00+00:00,BTTS,BTTS,Mallorca,Sabadell,YES,1.91,,EV,0,2,0,10.0,-10.0,-0.045,False
-2026-09-13,2026-09-13 19:15:00+00:00,BTTS,BTTS,Fylkir,HK Kopavogur,NO,3.25,,EV,0,2,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,BTTS,BTTS,Fylkir,HK Kopavogur,NO,3.25,,EV,0,1,2,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 14:15:00+00:00,BTTS,BTTS,Levante,Barcelona,YES,1.8,,EV,1,2,4,10.0,8.0,0.0588235294117647,False
 2026-09-13,2026-09-13 18:45:00+00:00,BTTS,BTTS,Stade Brestois 29,Paris Saint Germain,YES,1.75,,EV,0,0,1,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 14:45:00+00:00,BTTS,BTTS,FC Volendam,Den Bosch,NO,3.25,,EV,1,2,0,10.0,22.5,0.0,False
@@ -34726,7 +34726,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 12:00:00+00:00,OU15,OU 1.5,Lyngby,Sonderjyske,UNDER 1.5,4.5,,EV,0,1,1,10.0,-10.0,-0.0999999999999999,False
 2026-09-13,2026-09-13 16:30:00+00:00,OU15,OU 1.5,Getafe,Deportivo La Coruna,OVER 1.5,1.67,,EV,1,1,1,10.0,6.699999999999999,0.0308641975308641,False
 2026-09-13,2026-09-13 14:15:00+00:00,OU15,OU 1.5,Levante,Barcelona,UNDER 1.5,9.0,,EV,0,2,4,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,OU15,OU 1.5,Fylkir,HK Kopavogur,UNDER 1.5,7.5,,EV,0,2,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,OU15,OU 1.5,Fylkir,HK Kopavogur,UNDER 1.5,7.5,,EV,0,1,2,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 18:00:00+00:00,OU15,OU 1.5,PSV Eindhoven,Sparta Rotterdam,UNDER 1.5,11.0,,EV,0,4,1,10.0,-10.0,,False
 2026-09-13,2026-09-13 12:30:00+00:00,OU15,OU 1.5,Heerenveen,Telstar,UNDER 1.5,7.0,,EV,1,0,0,10.0,60.0,0.0,False
 2026-09-13,2026-09-13 12:00:00+00:00,OU15,OU 1.5,TPV,KuPS Akatemia,UNDER 1.5,8.0,,EV,0,4,2,10.0,-10.0,0.0,False
@@ -34884,7 +34884,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 12:00:00+00:00,OU35,OU 3.5,TPV,KuPS Akatemia,UNDER 3.5,2.0,,EV,0,4,2,10.0,-10.0,0.0471204188481675,False
 2026-09-13,2026-09-13 18:45:00+00:00,OU35,OU 3.5,Stade Brestois 29,Paris Saint Germain,UNDER 3.5,1.8,,EV,1,0,1,10.0,8.0,-0.0575916230366491,True
 2026-09-13,2026-09-13 14:00:00+00:00,OU35,OU 3.5,Gençlerbirliği S.K.,Kasımpaşa,OVER 3.5,3.75,,EV,0,1,2,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,OU35,OU 3.5,Fylkir,HK Kopavogur,UNDER 3.5,2.0,,EV,0,2,2,10.0,-10.0,-0.0476190476190476,False
+2026-09-13,2026-09-13 19:15:00+00:00,OU35,OU 3.5,Fylkir,HK Kopavogur,UNDER 3.5,2.0,,EV,1,1,2,10.0,10.0,-0.0476190476190476,False
 2026-09-13,2026-09-13 12:30:00+00:00,OU35,OU 3.5,Heerenveen,Telstar,UNDER 3.5,1.83,,EV,1,0,0,10.0,8.3,0.0,True
 2026-09-13,2026-09-13 14:00:00+00:00,OU15,OU 1.5,Genk,Gent,OVER 1.5,1.28,,EV,1,1,1,10.0,2.8000000000000007,0.0,False
 2026-09-13,2026-09-13 18:00:00+00:00,OU35,OU 3.5,PSV Eindhoven,Sparta Rotterdam,UNDER 3.5,2.5,,EV,0,4,1,10.0,-10.0,,False
@@ -34915,9 +34915,9 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 19:30:00+00:00,CS,Correct Score,Famalicao,Sporting CP,0-2,7.5,market,TOP3,0,1,1,10.0,-10.0,0.0714285714285714,False
 2026-09-13,2026-09-13 19:30:00+00:00,CS,Correct Score,Famalicao,Sporting CP,1-1,7.5,market,TOP2,1,1,1,10.0,65.0,-0.0625,False
 2026-09-13,2026-09-13 19:30:00+00:00,CS,Correct Score,Famalicao,Sporting CP,0-1,7.0,market,TOP1,0,1,1,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,3-1,12.0,market,TOP3,0,2,2,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,1-1,10.0,market,TOP2,0,2,2,10.0,-10.0,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,2-1,10.0,market,TOP1,0,2,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,3-1,12.0,market,TOP3,0,1,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,1-1,10.0,market,TOP2,0,1,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,CS,Correct Score,Fylkir,HK Kopavogur,2-1,10.0,market,TOP1,0,1,2,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 17:00:00+00:00,CS,Correct Score,Amed,Başakşehir,2-1,10.0,market,TOP2,0,5,0,10.0,-10.0,0.0526315789473683,False
 2026-09-13,2026-09-13 17:00:00+00:00,CS,Correct Score,Amed,Başakşehir,1-0,10.0,market,TOP3,0,5,0,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 17:00:00+00:00,CS,Correct Score,Galatasaray,Kocaelispor,3-0,9.0,market,TOP3,0,1,0,10.0,-10.0,0.125,False
@@ -34986,7 +34986,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 17:00:00+00:00,CS,Correct Score,Benfica,GIL Vicente,3-0,6.5,market,TOP2,0,3,1,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 18:45:00+00:00,DC,Double Chance,Sassuolo,Juventus,X2,1.17,,EV,0,3,2,10.0,-10.0,,False
 2026-09-13,2026-09-13 17:15:00+00:00,CS,Correct Score,Fredrikstad,Sarpsborg 08 FF,2-1,9.5,market,TOP3,0,1,1,10.0,-10.0,-0.05,False
-2026-09-13,2026-09-13 19:15:00+00:00,DC,Double Chance,Fylkir,HK Kopavogur,12,1.17,,EV,0,2,2,10.0,-10.0,0.0,False
+2026-09-13,2026-09-13 19:15:00+00:00,DC,Double Chance,Fylkir,HK Kopavogur,12,1.17,,EV,1,1,2,10.0,1.6999999999999993,0.0,False
 2026-09-13,2026-09-13 12:30:00+00:00,OU,OU2.5,Heerenveen,Telstar,UNDER 2.5,3.1,,EV,1,0,0,10.0,21.0,0.0,False
 2026-09-13,2026-09-13 12:00:00+00:00,OU,OU2.5,Celta Vigo,Malaga,UNDER 2.5,1.73,,EV,1,1,1,10.0,7.300000000000001,0.0,False
 2026-09-13,2026-09-13 11:30:00+00:00,OU,OU2.5,VfL Osnabrück,Hertha BSC,OVER 2.5,1.53,,EV,1,1,3,10.0,5.300000000000001,0.0,False
@@ -35012,7 +35012,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 15:30:00+00:00,OU,OU2.5,Manchester United,Manchester City,OVER 2.5,1.53,,EV,0,0,1,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 12:30:00+00:00,OU,OU2.5,Viking,Kristiansund BK,OVER 2.5,1.36,,EV,1,8,1,10.0,3.6000000000000014,0.0,False
 2026-09-13,2026-09-13 14:45:00+00:00,OU,OU2.5,PEC Zwolle,Feyenoord,OVER 2.5,1.36,,PROB,1,0,7,10.0,3.6000000000000014,0.0,False
-2026-09-13,2026-09-13 19:15:00+00:00,OU,OU2.5,Fylkir,HK Kopavogur,OVER 2.5,1.3,,PROB,1,2,2,10.0,3.0,0.015625,False
+2026-09-13,2026-09-13 19:15:00+00:00,OU,OU2.5,Fylkir,HK Kopavogur,OVER 2.5,1.3,,PROB,1,1,2,10.0,3.0,0.015625,False
 2026-09-13,2026-09-13 16:30:00+00:00,DC,Double Chance,Mallorca,Sabadell,1X,1.17,,EV,1,2,0,10.0,1.6999999999999993,-0.025,False
 2026-09-13,2026-09-13 15:30:00+00:00,OU,OU2.5,SV Elversberg,Bayern München,OVER 2.5,1.14,,PROB,1,1,2,10.0,1.3999999999999986,0.0178571428571425,False
 2026-09-13,2026-09-13 11:30:00+00:00,OU,OU2.5,Karlsruher SC,Energie Cottbus,OVER 2.5,1.36,,PROB,1,0,3,10.0,3.6000000000000014,0.0,False
@@ -35025,7 +35025,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-09-13,2026-09-13 14:45:00+00:00,OU,OU2.5,PEC Zwolle,Feyenoord,OVER 2.5,1.36,,EV,1,0,7,10.0,3.6000000000000014,0.0,False
 2026-09-13,2026-09-13 11:30:00+00:00,OU,OU2.5,Club Brugge KV,Antwerp,UNDER 2.5,2.88,,EV,0,3,1,10.0,-10.0,-0.0709677419354839,False
 2026-09-13,2026-09-13 12:00:00+00:00,OU,OU2.5,Sporting Gijon,Eldense,UNDER 2.5,1.7,,EV,1,0,1,10.0,7.0,-0.0555555555555555,False
-2026-09-13,2026-09-13 19:15:00+00:00,OU,OU2.5,Fylkir,HK Kopavogur,UNDER 2.5,3.4,,EV,0,2,2,10.0,-10.0,-0.0285714285714285,False
+2026-09-13,2026-09-13 19:15:00+00:00,OU,OU2.5,Fylkir,HK Kopavogur,UNDER 2.5,3.4,,EV,0,1,2,10.0,-10.0,-0.0285714285714285,False
 2026-09-13,2026-09-13 15:00:00+00:00,OU,OU2.5,Ham-Kam,Molde,UNDER 2.5,2.7,,EV,0,1,5,10.0,-10.0,0.0,False
 2026-09-13,2026-09-13 16:30:00+00:00,OU,OU2.5,Zulte Waregem,Charleroi,OVER 2.5,1.73,,EV,0,0,1,10.0,-10.0,-0.0648648648648648,False
 2026-09-13,2026-09-13 11:30:00+00:00,OU,OU2.5,1. FC Heidenheim,Holstein Kiel,OVER 2.5,1.5,,EV,0,1,0,10.0,-10.0,0.0135135135135135,False
@@ -45624,47 +45624,47 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-26,2026-08-26 19:00:00+00:00,CS,Correct Score,Real Madrid,Real Sociedad,2-1,9.0,market,TOP3,0,4,1,10.0,-10.0,-0.0526315789473684,True
 2026-08-26,2026-08-26 19:00:00+00:00,OU,OU2.5,Real Madrid,Real Sociedad,UNDER 2.5,2.75,,EV,0,4,1,10.0,-10.0,-0.0833333333333333,False
 2026-08-26,2026-08-26 19:00:00+00:00,CS,Correct Score,Real Madrid,Real Sociedad,1-0,10.0,market,TOP2,0,4,1,10.0,-10.0,-0.0909090909090909,True
-2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,1-1,7.5,market,TOP1,0,5,1,10.0,-10.0,-0.0625,True
+2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,1-1,7.5,market,TOP1,0,4,1,10.0,-10.0,-0.0625,True
 2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Bodo/Glimt,NEC Nijmegen,YES,1.44,,PROB,0,3,0,10.0,-10.0,0.0,False
-2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Lask Linz,Celtic,YES,1.53,,PROB,1,5,1,10.0,5.300000000000001,0.02,False
+2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Lask Linz,Celtic,YES,1.53,,PROB,1,4,1,10.0,5.300000000000001,0.02,False
 2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Valencia,Real Betis,YES,1.75,,PROB,0,0,1,10.0,-10.0,-0.0277777777777777,False
 2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Valencia,Real Betis,NO,2.0,,EV,1,0,1,10.0,10.0,0.0256410256410257,False
 2026-08-25,2026-08-25 19:15:00+00:00,1X2,1X2,Afturelding,Grotta,AWAY,6.5,,EV,0,2,0,10.0,-10.0,-0.1333333333333333,False
-2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,2-1,9.0,market,TOP2,0,5,1,10.0,-10.0,0.0,True
-2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,1-0,10.0,market,TOP3,0,5,1,10.0,-10.0,-0.0909090909090909,True
+2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,2-1,9.0,market,TOP2,0,4,1,10.0,-10.0,0.0,True
+2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Lask Linz,Celtic,1-0,10.0,market,TOP3,0,4,1,10.0,-10.0,-0.0909090909090909,True
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Bodo/Glimt,NEC Nijmegen,2-0,11.0,market,TOP2,0,3,0,10.0,-10.0,0.0,True
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Bodo/Glimt,NEC Nijmegen,3-1,11.0,market,TOP3,0,3,0,10.0,-10.0,0.0,True
 2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Valencia,Real Betis,YES,1.75,,EV,0,0,1,10.0,-10.0,-0.0277777777777777,False
 2026-08-25,2026-08-25 19:15:00+00:00,BTTS,BTTS,Afturelding,Grotta,YES,1.44,,PROB,0,2,0,10.0,-10.0,-0.04,False
 2026-08-25,2026-08-25 19:00:00+00:00,1X2,1X2,Bodo/Glimt,NEC Nijmegen,HOME,1.48,,PROB,1,3,0,10.0,4.800000000000001,0.0277777777777779,False
 2026-08-25,2026-08-25 19:15:00+00:00,BTTS,BTTS,Afturelding,Grotta,YES,1.44,,EV,0,2,0,10.0,-10.0,-0.04,False
-2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Lask Linz,Celtic,NO,2.38,,EV,0,5,1,10.0,-10.0,-0.048,False
+2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Lask Linz,Celtic,NO,2.38,,EV,0,4,1,10.0,-10.0,-0.048,False
 2026-08-25,2026-08-25 19:00:00+00:00,BTTS,BTTS,Bodo/Glimt,NEC Nijmegen,NO,2.62,,EV,1,3,0,10.0,16.200000000000003,0.0,False
 2026-08-25,,ACCA,SAFE,,,,1.7339399999999998,,,0,,,10.0,-10.0,,True
 2026-08-25,,ACCA,RESULT+OU25,,,,27.6948,,,0,,,5.0,-5.0,,True
 2026-08-25,,ACCA,RESULT+BTTS,,,,3.989606399999999,,,0,,,5.0,-5.0,,True
 2026-08-25,2026-08-25 19:00:00+00:00,1X2,1X2,Valencia,Real Betis,AWAY,2.55,,PROB,1,0,1,10.0,15.5,0.0,False
-2026-08-25,2026-08-25 19:00:00+00:00,1X2,1X2,Lask Linz,Celtic,HOME,1.85,,PROB,1,5,1,10.0,8.5,-0.026315789473684,False
+2026-08-25,2026-08-25 19:00:00+00:00,1X2,1X2,Lask Linz,Celtic,HOME,1.85,,PROB,1,4,1,10.0,8.5,-0.026315789473684,False
 2026-08-25,2026-08-25 19:15:00+00:00,1X2,1X2,Afturelding,Grotta,HOME,1.3,,PROB,1,2,0,10.0,3.0,0.0655737704918033,False
 2026-08-25,2026-08-25 19:00:00+00:00,1X2,1X2,Bodo/Glimt,NEC Nijmegen,HOME,1.48,,EV,1,3,0,10.0,4.800000000000001,0.0277777777777779,False
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Valencia,Real Betis,0-1,9.0,market,TOP2,1,0,1,10.0,80.0,0.125,True
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Valencia,Real Betis,1-1,6.0,market,TOP1,0,0,1,10.0,-10.0,0.0,True
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Bodo/Glimt,NEC Nijmegen,2-1,9.0,market,TOP1,0,3,0,10.0,-10.0,-0.0526315789473684,True
 2026-08-25,2026-08-25 19:00:00+00:00,CS,Correct Score,Valencia,Real Betis,1-0,9.5,market,TOP3,0,0,1,10.0,-10.0,0.1176470588235294,True
-2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Lask Linz,Celtic,OVER 2.5,1.57,,PROB,1,5,1,10.0,5.700000000000001,0.0466666666666666,False
+2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Lask Linz,Celtic,OVER 2.5,1.57,,PROB,1,4,1,10.0,5.700000000000001,0.0466666666666666,False
 2026-08-25,2026-08-25 19:15:00+00:00,CS,Correct Score,Afturelding,Grotta,2-1,10.0,market,TOP1,0,2,0,10.0,-10.0,-0.0909090909090909,True
 2026-08-25,2026-08-25 19:00:00+00:00,OU35,OU 3.5,Valencia,Real Betis,OVER 3.5,3.75,,EV,0,0,1,10.0,-10.0,-0.0625,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU35,OU 3.5,Bodo/Glimt,NEC Nijmegen,UNDER 3.5,2.0,,EV,1,3,0,10.0,10.0,0.0471204188481675,False
-2026-08-25,2026-08-25 19:00:00+00:00,OU35,OU 3.5,Lask Linz,Celtic,OVER 3.5,2.25,,EV,1,5,1,10.0,12.5,0.0227272727272727,False
+2026-08-25,2026-08-25 19:00:00+00:00,OU35,OU 3.5,Lask Linz,Celtic,OVER 3.5,2.25,,EV,1,4,1,10.0,12.5,0.0227272727272727,False
 2026-08-25,2026-08-25 19:15:00+00:00,OU35,OU 3.5,Afturelding,Grotta,UNDER 3.5,2.2,,EV,1,2,0,10.0,12.0,-0.1199999999999998,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU15,OU 1.5,Bodo/Glimt,NEC Nijmegen,OVER 1.5,1.08,,EV,1,3,0,10.0,0.8000000000000007,0.0,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU15,OU 1.5,Valencia,Real Betis,OVER 1.5,1.3,,EV,0,0,1,10.0,-10.0,-0.0441176470588235,False
-2026-08-25,2026-08-25 19:00:00+00:00,OU15,OU 1.5,Lask Linz,Celtic,OVER 1.5,1.17,,EV,1,5,1,10.0,1.6999999999999993,0.0263157894736842,False
+2026-08-25,2026-08-25 19:00:00+00:00,OU15,OU 1.5,Lask Linz,Celtic,OVER 1.5,1.17,,EV,1,4,1,10.0,1.6999999999999993,0.0263157894736842,False
 2026-08-25,2026-08-25 19:15:00+00:00,OU15,OU 1.5,Afturelding,Grotta,UNDER 1.5,8.0,,EV,0,2,0,10.0,-10.0,-0.0588235294117647,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Valencia,Real Betis,UNDER 2.5,1.8,,PROB,1,0,1,10.0,8.0,0.0404624277456648,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU35,OU 3.5,Valencia,Real Betis,UNDER 3.5,1.33,,EV,1,0,1,10.0,3.3000000000000007,0.064,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Bodo/Glimt,NEC Nijmegen,OVER 2.5,1.3,,PROB,1,3,0,10.0,3.0,-0.0225563909774436,False
-2026-08-25,2026-08-25 19:00:00+00:00,DC,Double Chance,Lask Linz,Celtic,12,1.22,,EV,1,5,1,10.0,2.2,0.0166666666666666,False
+2026-08-25,2026-08-25 19:00:00+00:00,DC,Double Chance,Lask Linz,Celtic,12,1.22,,EV,1,4,1,10.0,2.2,0.0166666666666666,False
 2026-08-25,2026-08-25 19:15:00+00:00,OU,OU2.5,Afturelding,Grotta,OVER 2.5,1.25,,PROB,0,2,0,10.0,-10.0,0.0416666666666667,False
 2026-08-25,2026-08-25 19:15:00+00:00,CS,Correct Score,Afturelding,Grotta,3-1,10.0,market,TOP2,0,2,0,10.0,-10.0,0.0,True
 2026-08-25,2026-08-25 19:15:00+00:00,CS,Correct Score,Afturelding,Grotta,2-0,11.0,market,TOP3,1,2,0,10.0,100.0,-0.0833333333333333,True
@@ -45672,7 +45672,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-25,2026-08-25 19:15:00+00:00,DC,Double Chance,Afturelding,Grotta,1X,1.07,,EV,1,2,0,10.0,0.7000000000000011,0.0288461538461539,False
 2026-08-25,2026-08-25 19:00:00+00:00,DC,Double Chance,Valencia,Real Betis,12,1.33,,EV,1,0,1,10.0,3.3000000000000007,0.0,False
 2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Bodo/Glimt,NEC Nijmegen,UNDER 2.5,3.4,,EV,0,3,0,10.0,-10.0,0.0461538461538462,False
-2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Lask Linz,Celtic,OVER 2.5,1.57,,EV,1,5,1,10.0,5.700000000000001,0.0466666666666666,False
+2026-08-25,2026-08-25 19:00:00+00:00,OU,OU2.5,Lask Linz,Celtic,OVER 2.5,1.57,,EV,1,4,1,10.0,5.700000000000001,0.0466666666666666,False
 2026-08-25,2026-08-25 19:15:00+00:00,OU,OU2.5,Afturelding,Grotta,OVER 2.5,1.25,,EV,0,2,0,10.0,-10.0,0.0416666666666667,False
 2026-08-24,2026-08-24 16:30:00+00:00,CS,Correct Score,Bologna,Lazio,0-0,8.0,market,TOP3,0,0,1,10.0,-10.0,0.0666666666666666,True
 2026-08-24,2026-08-24 18:45:00+00:00,BTTS,BTTS,AS Roma,Fiorentina,YES,1.91,,PROB,0,4,0,10.0,-10.0,0.0611111111111111,False
@@ -51231,9 +51231,9 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,Rops,KuPS Akatemia,YES,1.4,,PROB,1,2,1,10.0,4.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,TPV,SalPa,YES,1.33,,PROB,1,1,1,10.0,3.3000000000000007,-0.0220588235294117,False
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,JJK,Tampere United,YES,1.4,,PROB,0,0,0,10.0,-10.0,0.0294117647058822,False
-2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,YES,1.5,,PROB,1,3,2,10.0,5.0,-0.0445859872611464,False
+2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,YES,1.5,,PROB,1,2,2,10.0,5.0,-0.0445859872611464,False
 2026-08-11,2026-08-11 18:30:00+00:00,BTTS,BTTS,Sturm Graz,Fenerbahçe,YES,1.67,,PROB,0,0,1,10.0,-10.0,0.0,False
-2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,YES,1.57,,EV,1,3,2,10.0,5.700000000000001,0.0,False
+2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,YES,1.57,,EV,1,2,2,10.0,5.700000000000001,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,PKKU,Inter Turku II,1-1,11.0,market,TOP3,0,1,0,10.0,-10.0,0.0,True
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,JJK,Tampere United,1-2,9.5,market,TOP2,0,0,0,10.0,-10.0,-0.1363636363636363,True
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,JJK,Tampere United,2-1,12.0,market,TOP3,0,0,0,10.0,-10.0,0.0909090909090908,True
@@ -51245,21 +51245,21 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,JJK,Tampere United,NO,2.75,,EV,1,0,0,10.0,17.5,-0.0833333333333333,False
 2026-08-11,2026-08-11 18:30:00+00:00,BTTS,BTTS,Sturm Graz,Fenerbahçe,YES,1.67,,EV,0,0,1,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,Rops,KuPS Akatemia,HOME,1.33,,PROB,1,2,1,10.0,3.3000000000000007,0.0,False
-2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,NO,2.5,,EV,0,3,2,10.0,-10.0,0.1111111111111111,False
+2026-08-11,2026-08-11 16:00:00+00:00,BTTS,BTTS,Bodo/Glimt,Union St. Gilloise,NO,2.5,,EV,0,2,2,10.0,-10.0,0.1111111111111111,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,PKKU,Inter Turku II,HOME,1.48,,PROB,1,1,0,10.0,4.800000000000001,0.0422535211267605,False
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,TPV,SalPa,1-2,9.5,market,TOP2,0,1,1,10.0,-10.0,0.0,True
 2026-08-11,2026-08-11 18:30:00+00:00,1X2,1X2,Sturm Graz,Fenerbahçe,HOME,3.75,,EV,0,0,1,10.0,-10.0,-0.1071428571428572,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,JJK,Tampere United,HOME,2.9,,EV,0,0,0,10.0,-10.0,0.0740740740740739,False
-2026-08-11,2026-08-11 16:00:00+00:00,1X2,1X2,Bodo/Glimt,Union St. Gilloise,HOME,1.65,,EV,1,3,2,10.0,6.5,0.0185185185185183,False
+2026-08-11,2026-08-11 16:00:00+00:00,1X2,1X2,Bodo/Glimt,Union St. Gilloise,HOME,1.65,,EV,0,2,2,10.0,-10.0,0.0185185185185183,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,PKKU,Inter Turku II,AWAY,4.75,,EV,0,1,0,10.0,-10.0,-0.0952380952380952,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,Rops,KuPS Akatemia,HOME,1.33,,EV,1,2,1,10.0,3.3000000000000007,0.0,False
-2026-08-11,2026-08-11 16:00:00+00:00,1X2,1X2,Bodo/Glimt,Union St. Gilloise,HOME,1.65,,PROB,1,3,2,10.0,6.5,0.0185185185185183,False
+2026-08-11,2026-08-11 16:00:00+00:00,1X2,1X2,Bodo/Glimt,Union St. Gilloise,HOME,1.65,,PROB,0,2,2,10.0,-10.0,0.0185185185185183,False
 2026-08-11,2026-08-11 18:30:00+00:00,1X2,1X2,Sturm Graz,Fenerbahçe,AWAY,1.85,,PROB,1,0,1,10.0,8.5,0.0571428571428571,False
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,PKKU,Inter Turku II,NO,3.0,,EV,1,1,0,10.0,20.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,TPV,SalPa,AWAY,2.0,,PROB,0,1,1,10.0,-10.0,0.1111111111111111,False
 2026-08-11,2026-08-11 15:30:00+00:00,1X2,1X2,JJK,Tampere United,AWAY,2.0,,PROB,0,0,0,10.0,-10.0,-0.0476190476190476,False
 2026-08-11,,ACCA,MEDIUM,,,,4.2336,,,1,,,5.0,16.168,,True
-2026-08-11,,ACCA,RESULT+BTTS,,,,4.608449999999999,,,1,,,5.0,18.042249999999992,,True
+2026-08-11,,ACCA,RESULT+BTTS,,,,4.608449999999999,,,0,,,5.0,-5.0,,True
 2026-08-11,,ACCA,RESULT+OU25,,,,5.30432,,,0,,,5.0,-5.0,,True
 2026-08-11,,ACCA,SAFE,,,,1.3675200000000003,,,0,,,10.0,-10.0,,True
 2026-08-11,2026-08-11 15:30:00+00:00,BTTS,BTTS,TPV,SalPa,NO,3.25,,EV,0,1,1,10.0,-10.0,0.0833333333333332,False
@@ -51268,7 +51268,7 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,TPV,SalPa,2-1,12.0,market,TOP3,0,1,1,10.0,-10.0,0.0,True
 2026-08-11,2026-08-11 15:30:00+00:00,OU15,OU 1.5,TPV,SalPa,UNDER 1.5,7.0,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,PKKU,Inter Turku II,OVER 2.5,1.28,,PROB,0,1,0,10.0,-10.0,0.0491803278688525,False
-2026-08-11,2026-08-11 16:00:00+00:00,OU,OU2.5,Bodo/Glimt,Union St. Gilloise,OVER 2.5,1.44,,PROB,1,3,2,10.0,4.399999999999999,-0.04,False
+2026-08-11,2026-08-11 16:00:00+00:00,OU,OU2.5,Bodo/Glimt,Union St. Gilloise,OVER 2.5,1.44,,PROB,1,2,2,10.0,4.399999999999999,-0.04,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,TPV,SalPa,OVER 2.5,1.36,,PROB,0,1,1,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,JJK,Tampere United,OVER 2.5,1.4,,PROB,0,0,0,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 18:30:00+00:00,OU,OU2.5,Sturm Graz,Fenerbahçe,OVER 2.5,1.7,,PROB,0,0,1,10.0,-10.0,0.0493827160493827,False
@@ -51277,29 +51277,29 @@ date,kickoff_utc,market_group,market,home_team,away_team,selection,odds,odds_sou
 2026-08-11,2026-08-11 15:30:00+00:00,OU15,OU 1.5,JJK,Tampere United,UNDER 1.5,6.5,,EV,1,0,0,10.0,55.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,Rops,KuPS Akatemia,UNDER 2.5,4.0,,EV,0,2,1,10.0,-10.0,-0.0476190476190476,False
 2026-08-11,2026-08-11 18:30:00+00:00,OU15,OU 1.5,Sturm Graz,Fenerbahçe,OVER 1.5,1.2,,EV,0,0,1,10.0,-10.0,0.0,False
-2026-08-11,2026-08-11 16:00:00+00:00,OU15,OU 1.5,Bodo/Glimt,Union St. Gilloise,OVER 1.5,1.12,,EV,1,3,2,10.0,1.200000000000001,-0.0175438596491226,False
+2026-08-11,2026-08-11 16:00:00+00:00,OU15,OU 1.5,Bodo/Glimt,Union St. Gilloise,OVER 1.5,1.12,,EV,1,2,2,10.0,1.200000000000001,-0.0175438596491226,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU35,OU 3.5,Rops,KuPS Akatemia,UNDER 3.5,2.25,,EV,1,2,1,10.0,12.5,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU35,OU 3.5,PKKU,Inter Turku II,UNDER 3.5,2.1,,EV,1,1,0,10.0,11.0,-0.0666666666666666,True
 2026-08-11,2026-08-11 15:30:00+00:00,OU35,OU 3.5,TPV,SalPa,UNDER 3.5,1.83,,EV,1,1,1,10.0,8.3,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU35,OU 3.5,JJK,Tampere United,UNDER 3.5,1.8,,EV,1,0,0,10.0,8.0,0.0,False
 2026-08-11,2026-08-11 18:30:00+00:00,OU35,OU 3.5,Sturm Graz,Fenerbahçe,UNDER 3.5,1.44,,EV,1,0,1,10.0,4.399999999999999,-0.04,False
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,Rops,KuPS Akatemia,OVER 2.5,1.25,,PROB,1,2,1,10.0,2.5,0.0245901639344261,False
-2026-08-11,2026-08-11 16:00:00+00:00,OU35,OU 3.5,Bodo/Glimt,Union St. Gilloise,OVER 3.5,2.1,,EV,1,3,2,10.0,11.0,-0.0454545454545455,False
-2026-08-11,2026-08-11 16:00:00+00:00,OU,OU2.5,Bodo/Glimt,Union St. Gilloise,OVER 2.5,1.44,,EV,1,3,2,10.0,4.399999999999999,-0.04,False
+2026-08-11,2026-08-11 16:00:00+00:00,OU35,OU 3.5,Bodo/Glimt,Union St. Gilloise,OVER 3.5,2.1,,EV,1,2,2,10.0,11.0,-0.0454545454545455,False
+2026-08-11,2026-08-11 16:00:00+00:00,OU,OU2.5,Bodo/Glimt,Union St. Gilloise,OVER 2.5,1.44,,EV,1,2,2,10.0,4.399999999999999,-0.04,False
 2026-08-11,2026-08-11 15:30:00+00:00,DC,Double Chance,Rops,KuPS Akatemia,1X,1.12,,EV,1,2,1,10.0,1.200000000000001,0.0,True
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,JJK,Tampere United,UNDER 2.5,2.88,,EV,1,0,0,10.0,18.8,0.0,False
-2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,1-1,9.0,market,TOP3,0,3,2,10.0,-10.0,0.0588235294117647,True
+2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,1-1,9.0,market,TOP3,0,2,2,10.0,-10.0,0.0588235294117647,True
 2026-08-11,2026-08-11 18:30:00+00:00,CS,Correct Score,Sturm Graz,Fenerbahçe,1-1,7.5,market,TOP1,0,0,1,10.0,-10.0,0.0,True
 2026-08-11,2026-08-11 18:30:00+00:00,CS,Correct Score,Sturm Graz,Fenerbahçe,1-2,9.0,market,TOP2,0,0,1,10.0,-10.0,0.0,True
 2026-08-11,2026-08-11 18:30:00+00:00,CS,Correct Score,Sturm Graz,Fenerbahçe,0-1,9.0,market,TOP3,1,0,1,10.0,80.0,0.0,True
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,JJK,Tampere United,2-1,11.0,market,TOP2,0,0,0,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 15:30:00+00:00,CS,Correct Score,JJK,Tampere United,1-2,10.0,market,TOP3,0,0,0,10.0,-10.0,-0.0909090909090909,False
-2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,2-0,11.0,market,TOP2,0,3,2,10.0,-10.0,0.2222222222222223,True
-2026-08-11,2026-08-11 16:00:00+00:00,DC,Double Chance,Bodo/Glimt,Union St. Gilloise,1X,1.17,,EV,1,3,2,10.0,1.6999999999999993,0.0,True
+2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,2-0,11.0,market,TOP2,0,2,2,10.0,-10.0,0.2222222222222223,True
+2026-08-11,2026-08-11 16:00:00+00:00,DC,Double Chance,Bodo/Glimt,Union St. Gilloise,1X,1.17,,EV,1,2,2,10.0,1.6999999999999993,0.0,True
 2026-08-11,2026-08-11 15:30:00+00:00,DC,Double Chance,JJK,Tampere United,12,1.22,,EV,0,0,0,10.0,-10.0,-0.024,False
 2026-08-11,2026-08-11 15:30:00+00:00,DC,Double Chance,TPV,SalPa,12,1.25,,EV,0,1,1,10.0,-10.0,0.0,False
 2026-08-11,2026-08-11 18:30:00+00:00,DC,Double Chance,Sturm Graz,Fenerbahçe,12,1.25,,EV,1,0,1,10.0,2.5,0.0245901639344261,False
-2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,2-1,9.0,market,TOP1,0,3,2,10.0,-10.0,0.0588235294117647,True
+2026-08-11,2026-08-11 16:00:00+00:00,CS,Correct Score,Bodo/Glimt,Union St. Gilloise,2-1,9.0,market,TOP1,0,2,2,10.0,-10.0,0.0588235294117647,True
 2026-08-11,2026-08-11 15:30:00+00:00,DC,Double Chance,PKKU,Inter Turku II,12,1.2,,EV,1,1,0,10.0,2.0,0.0169491525423728,True
 2026-08-11,2026-08-11 15:30:00+00:00,OU,OU2.5,PKKU,Inter Turku II,UNDER 2.5,3.6,,EV,1,1,0,10.0,26.0,-0.1428571428571429,False
 2026-08-10,2026-08-10 17:00:00+00:00,BTTS,BTTS,Sirius,IF Brommapojkarna,YES,1.67,,PROB,1,2,2,10.0,6.699999999999999,0.0,False
