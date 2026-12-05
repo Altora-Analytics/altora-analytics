@@ -1,8 +1,21 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-05,Kilian Feldbausch,Luka Talan Lopatic,0.839,0.822,L
+2026-12-05,Ryan Peniston,Oleksii Krutykh,0.521,0.535,W
 2026-12-05,Svyatoslav Gulin,Leo Borg,0.724,0.719,W
+2026-12-05,Lui Maxted,Robin Catry,0.694,0.670,W
+2026-12-05,Filip Misolic,Peter Makk,0.665,0.665,W
+2026-12-05,Gavin Young,Ivan Ivanov,0.602,0.605,W
+2026-12-05,Philip Henning,Alejo Sanchez Quilez,0.708,0.695,W
+2026-12-05,Mees Rottgering,Ioannis Xilas,0.576,0.584,W
+2026-12-05,Thomas Faurel,Geoffrey Blancaneaux,0.616,0.627,W
 2026-12-05,Sergey Fomin,Leo Raquillet,0.579,0.574,W
+2026-12-05,Shuai Zhang,Aliona Falei,0.583,0.586,L
+2026-12-05,Federico Agustin Gomez,Gonzalo Villanueva,0.667,0.661,W
+2026-12-05,Ipek Oz,Laura Pigossi,0.566,0.561,W
+2026-12-05,Martha Matoula,Antonia Stoyanov,0.562,0.576,W
 2026-12-05,Raluca Serban,Elina Nepliy,0.809,0.794,L
 2026-12-05,Federica Urgesi,Aneta Laboutkova,0.611,0.631,W
+2026-12-05,Carson Tanguilig,Arina Bulatova,0.819,0.804,W
 2026-12-04,Alejo Sanchez Quilez,Imanol Lopez Morillo,0.841,0.827,W
 2026-12-04,Benjamin Pietri,Luca Castagnola,0.721,0.717,W
 2026-12-04,Lorenzo Angelini,Jiri Cizek,0.744,0.720,W
