@@ -1,4 +1,8 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-04,Judd Trump,Ronnie O'Sullivan,0.632,0.619,W
+2026-12-04,Chang Bingyu,Mark Williams,0.577,0.589,W
+2026-12-04,Mark Allen,Zhang Anda,0.528,0.515,L
+2026-12-04,Wu Yize,Shaun Murphy,0.512,0.492,W
 2026-12-03,Judd Trump,Joe OConnor,0.807,0.813,W
 2026-12-03,Wu Yize,Ding Junhui,0.622,0.643,W
 2026-12-03,John Higgins,Mark Allen,0.555,0.568,L
