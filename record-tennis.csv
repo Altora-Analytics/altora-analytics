@@ -10,6 +10,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-04,Johannus Monday,Thomas Faurel,0.522,0.531,L
 2026-12-04,Jack Loge,Luka Talan Lopatic,0.588,0.594,L
 2026-12-04,Milos Karol,Robin Catry,0.632,0.624,L
+2026-12-04,Stefan Kozlov,Stefan Horia Haita,0.781,0.773,W
 2026-12-04,Kilian Feldbausch,Kai Wehnelt,0.814,0.808,W
 2026-12-04,Daniel Rincon,Geoffrey Blancaneaux,0.667,0.667,L
 2026-12-04,Anton Arzhankin,Leo Borg,0.595,0.607,L
@@ -22,15 +23,21 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-04,Julia Riera,Ipek Oz,0.694,0.681,L
 2026-12-04,Gonzalo Villanueva,Paulo Andre Saraiva Dos,0.713,0.678,W
 2026-12-04,Peter Makk,Adrian Oetzbach,0.790,0.753,W
+2026-12-04,Teodora Kostovic,Weronika Falkowska,0.728,0.704,W
 2026-12-04,Federico Agustin Gomez,Lucio Ratti,0.703,0.708,W
+2026-12-04,Sonay Kartal,Clara Burel,0.579,0.584,L
 2026-12-04,Iryna Shymanovich,Aneta Laboutkova,0.688,0.653,L
 2026-12-04,Martha Matoula,Victoria Allen,0.858,0.838,W
 2026-12-04,Raluca Serban,Anastasija Cvetkovic,0.511,0.499,W
 2026-12-04,Charo Esquiva Banuls,Federica Urgesi,0.512,0.500,L
+2026-12-04,Arantxa Rus,Jule Niemeier,0.665,0.659,W
 2026-12-04,Darja Semenistaja,Diletta Cherubini,0.783,0.762,W
 2026-12-04,Aliona Falei,Elena Pridankina,0.555,0.561,W
 2026-12-04,Hanna Chang,Khrystyna Vozniak,0.974,0.914,W
+2026-12-04,Nicolas Kicker,Matias Soto,0.583,0.586,W
 2026-12-04,Oleksii Krutykh,Alexander Vasilev,0.800,0.780,VOID
+2026-12-04,Nicolas Jarry,Felipe Meligeni Alves,0.561,0.558,VOID
+2026-12-04,Igor Marcondes,Carlos Maria Zarate,0.746,0.731,VOID
 2026-12-03,Peter Makk,Alexander Binda,0.627,0.640,W
 2026-12-03,Kenta   Miyoshi,Gavin Young,0.528,0.537,L
 2026-12-03,Kai Wehnelt,Daniel De Jonge,0.521,0.528,W
