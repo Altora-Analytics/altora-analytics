@@ -1,4 +1,5 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-06,Yan Cheng Chen,Julien De Cuyper,0.672,0.676,W
 2026-12-05,Kilian Feldbausch,Luka Talan Lopatic,0.839,0.822,L
 2026-12-05,Ryan Peniston,Oleksii Krutykh,0.521,0.535,W
 2026-12-05,Svyatoslav Gulin,Leo Borg,0.724,0.719,W
@@ -15,7 +16,10 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-05,Martha Matoula,Antonia Stoyanov,0.562,0.576,W
 2026-12-05,Raluca Serban,Elina Nepliy,0.809,0.794,L
 2026-12-05,Federica Urgesi,Aneta Laboutkova,0.611,0.631,W
+2026-12-05,Clara Burel,Teodora Kostovic,0.621,0.630,W
 2026-12-05,Carson Tanguilig,Arina Bulatova,0.819,0.804,W
+2026-12-05,Nicolas Kicker,Carlos Maria Zarate,0.631,0.645,W
+2026-12-05,Felipe Meligeni Alves,Stefan Kozlov,0.706,0.697,L
 2026-12-04,Alejo Sanchez Quilez,Imanol Lopez Morillo,0.841,0.827,W
 2026-12-04,Benjamin Pietri,Luca Castagnola,0.721,0.717,W
 2026-12-04,Lorenzo Angelini,Jiri Cizek,0.744,0.720,W
