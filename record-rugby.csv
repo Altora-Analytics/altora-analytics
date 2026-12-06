@@ -1,4 +1,12 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-05,Bulls,Lions,0.586,0.605,L
+2026-12-05,Toulouse,Racing 92,0.859,0.850,W
+2026-12-05,Vannes,Bayonne,0.611,0.596,W
+2026-12-05,Montpellier,La Rochelle,0.772,0.759,W
+2026-12-05,Castres,Lyon,0.669,0.647,L
+2026-12-05,Saracens,Northampton,0.618,0.596,W
+2026-12-05,Munster,Zebre,0.711,0.729,W
+2026-12-05,Pau,Stade Francais,0.854,0.842,W
 2026-12-04,Leinster,Ospreys,0.658,0.682,W
 2026-12-04,Edinburgh,Dragons,0.835,0.825,W
 2026-11-29,Clermont,RC Toulonnais,0.574,0.692,W
