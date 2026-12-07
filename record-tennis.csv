@@ -1,4 +1,5 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-07,Vitaliy Sachko,Oleg Prihodko,0.696,0.674,VOID
 2026-12-06,Yan Cheng Chen,Julien De Cuyper,0.672,0.676,W
 2026-12-06,Filip Misolic,Svyatoslav Gulin,0.636,0.629,L
 2026-12-06,Lui Maxted,Gavin Young,0.527,0.543,W
@@ -19,6 +20,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-06,Lorenzo Rottoli,Andrea Colombo,0.698,0.701,W
 2026-12-06,Clara Burel,Aliona Falei,0.505,0.533,W
 2026-12-06,Darja Semenistaja,Ipek Oz,0.505,0.510,L
+2026-12-06,Stefan Kozlov,Valerio Aboian,0.653,0.656,L
 2026-12-05,Kilian Feldbausch,Luka Talan Lopatic,0.839,0.822,L
 2026-12-05,Ryan Peniston,Oleksii Krutykh,0.521,0.535,W
 2026-12-05,Svyatoslav Gulin,Leo Borg,0.724,0.719,W
