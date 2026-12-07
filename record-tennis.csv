@@ -1,10 +1,34 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-07,Karan   Singh,Moerani Bouzige,0.552,0.553,L
 2026-12-07,Ognjen Milic,Robert Strombachs,0.569,0.565,W
+2026-12-07,Alastair Gray,Milos Karol,0.527,0.531,L
+2026-12-07,Tiago Pereira,Benjamin Willwerth,0.731,0.704,W
+2026-12-07,Pavel Lagutin,Romain Faucon,0.843,0.829,W
+2026-12-07,Jacopo Berrettini,Zangar Nurlanuly,0.773,0.769,W
+2026-12-07,Petr Bar Biryukov,Semen Pankin,0.506,0.522,L
+2026-12-07,Daniel Rincon,Matisse Bobichon,0.777,0.737,W
 2026-12-07,Josip Simundza,Yan Cheng Chen,0.826,0.782,W
 2026-12-07,Filip Peliwo,Baoluo Zheng,0.856,0.829,W
 2026-12-07,Max Purcell,Jesse Delaney,0.962,0.929,W
+2026-12-07,Michal Krajci,Janos Fekete,0.850,0.833,W
+2026-12-07,Julian Cundom,Enrique Bogo,0.825,0.814,W
 2026-12-07,Arthur Cazaux,Tanguy Genier,0.861,0.831,W
+2026-12-07,Oleksandr Ovcharenko,Amir Omarkhanov,0.829,0.784,W
+2026-12-07,Oskari Paldanius,Aidan Mchugh,0.521,0.512,W
+2026-12-07,Oliver Okonkwo,Joshua Charlton,0.540,0.563,W
+2026-12-07,Maximus Jones,Thijs Boogaard,0.558,0.562,W
+2026-12-07,Daniel Siniakov,Filip Jeff Planinsek,0.590,0.599,W
+2026-12-07,Lorenzo Carboni,Toufik Sahtali,0.794,0.766,W
+2026-12-07,Dominik Recek,Nikolai Barsukov,0.569,0.578,L
+2026-12-07,Nino Ehrenschneider,Iiro Vasa,0.595,0.585,W
+2026-12-07,Alec Deckers,Nikola Slavic,0.692,0.676,W
+2026-12-07,Giorgio Tabacco,Grigory Shebekin,0.868,0.842,W
+2026-12-07,Victor Hugo Remondy Pag,Marcelo Zormann,0.673,0.652,W
+2026-12-07,Luca Potenza,Billy Blaydes,0.771,0.748,W
+2026-12-07,Michael Vrbensky,John Sperle,0.806,0.789,L
+2026-12-07,Federico Iannaccone,Alberto Barroso Campos,0.661,0.655,L
+2026-12-07,Jelle Sels,Lorenzo Rottoli,0.523,0.533,W
+2026-12-07,Tomas Martinez,Valentino Grippo,0.825,0.765,W
 2026-12-07,Vitaliy Sachko,Oleg Prihodko,0.696,0.674,VOID
 2026-12-06,Yan Cheng Chen,Julien De Cuyper,0.672,0.676,W
 2026-12-06,Filip Misolic,Svyatoslav Gulin,0.636,0.629,L
