@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Altora Analytics reviews & trust — how to verify our records yourself, and where verified buyer reviews live.">
+<meta name="description" content="Altora Analytics reviews & trust — how to verify our records yourself, and how to leave a review.">
 <title>Reviews &amp; Trust — Altora Analytics</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Altora Analytics">
 <meta property="og:title" content="Reviews &amp; Trust — Altora Analytics">
-<meta property="og:description" content="Altora Analytics reviews & trust — how to verify our records yourself, and where verified buyer reviews live.">
+<meta property="og:description" content="Altora Analytics reviews & trust — how to verify our records yourself, and how to leave a review.">
 <meta property="og:url" content="https://altoraanalytics.com/reviews.html">
 <meta property="og:image" content="https://altoraanalytics.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -32,6 +32,13 @@
   .empty{border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;
          color:var(--muted);font-size:14px;margin:14px 0}
   .note{color:var(--muted);font-size:12.5px;margin-top:10px}
+  form label{display:block;font-size:13.5px;color:var(--white);margin:12px 0 0}
+  form input,form select,form textarea{display:block;width:100%;margin-top:6px;padding:10px 12px;border-radius:10px;
+       border:1px solid var(--line);background:#0a1120;color:var(--white);font:inherit;font-size:14px}
+  form label.chk{display:flex;gap:8px;align-items:center;color:var(--steel)}
+  form label.chk input{width:auto;margin:0}
+  form button{margin-top:14px;padding:11px 18px;border-radius:10px;border:0;background:var(--gold);color:#0c1422;
+       font-weight:800;font-size:14px;cursor:pointer}
   footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;text-align:center;
          font-size:12px;color:var(--muted);line-height:1.7}
   footer a{color:var(--gold)}
@@ -60,17 +67,39 @@
   </section>
 
   <section class="panel">
-    <h2 style="margin-top:0">Verified buyer reviews</h2>
-    <p>Our handbooks are sold through Whop, where <b>only verified purchasers</b> can leave
-    reviews — no fakes, no friends, no bought stars. Read them (and leave one, if you've bought)
-    on the product pages:</p>
-    <p>→ <a href="https://whop.com/altora-analytics">whop.com/altora-analytics</a></p>
-    <div class="empty">Reviews appear as real buyers leave them. We don't fabricate testimonials,
-    seed five-star ratings, or quote unverifiable praise — an empty shelf today beats a fake one
-    forever.</div>
-    <p class="note">If you've bought a guide and something's wrong, email
-    <a href="mailto:altoraanalytics@gmail.com">altoraanalytics@gmail.com</a> before anything else —
-    genuine problems get fixed.</p>
+    <h2 style="margin-top:0">Reviews</h2>
+    <div class="empty">No reviews yet. Altora is new, and we'd rather show an empty shelf than a fake one.
+    If you follow the cards, read the records or have bought a guide, you could be the first.</div>
+  </section>
+
+  <section class="panel" id="leave">
+    <h2 style="margin-top:0">Leave a review</h2>
+    <p>Good or bad, we'd like to hear it. Fill this in and press <b>Send</b>: it opens your email app with
+    your review ready to go to us. Nothing is sent until you press send there.</p>
+    <form id="rv" onsubmit="return sendReview()">
+      <label>Your name, as you'd like it shown<input id="rv_name" maxlength="60" placeholder="e.g. Sam C."></label>
+      <label>How do you use Altora?
+        <select id="rv_use">
+          <option>I follow the daily cards (Telegram / X)</option>
+          <option>I read the record pages</option>
+          <option>I bought a guide</option>
+          <option>Other</option>
+        </select></label>
+      <label>Rating
+        <select id="rv_stars">
+          <option>5 - excellent</option><option>4 - good</option><option>3 - okay</option>
+          <option>2 - poor</option><option>1 - bad</option>
+        </select></label>
+      <label>Your review<textarea id="rv_text" rows="5" maxlength="1500" required
+        placeholder="What did you find useful, or what could be better?"></textarea></label>
+      <label class="chk"><input type="checkbox" id="rv_ok" checked> You may publish this review with the name above.</label>
+      <button type="submit">Send review</button>
+    </form>
+    <p class="note">How we publish: every genuine review, positive or negative, word for word (trimmed only
+    for length), with your permission. We never pay for reviews, offer anything in return, or write our own.
+    Prefer plain email? Write to <a href="mailto:altoraanalytics@gmail.com?subject=Altora%20review">altoraanalytics@gmail.com</a>.</p>
+    <p class="note">Bought a guide? You can also leave a verified-buyer review on
+    <a href="https://whop.com/altora-analytics">Whop</a>, where only real purchasers can post.</p>
   </section>
 
   <footer>
@@ -79,6 +108,17 @@
     Analysis, not tips · 18+ · BeGambleAware.org · © 2026 Altora Analytics
   </footer>
 </div>
+<script>
+function sendReview(){
+  var g=function(i){return document.getElementById(i);};
+  var body="Name: "+(g("rv_name").value||"(not given)")+"\nUses Altora: "+g("rv_use").value+
+           "\nRating: "+g("rv_stars").value+"\nPermission to publish: "+(g("rv_ok").checked?"yes":"no")+
+           "\n\nReview:\n"+g("rv_text").value;
+  window.location.href="mailto:altoraanalytics@gmail.com?subject="+encodeURIComponent("Altora review")+
+                       "&body="+encodeURIComponent(body);
+  return false;
+}
+</script>
 <script src="nav.js" defer></script>
 <script data-goatcounter="https://altoraanalytics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
