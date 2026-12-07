@@ -1592,8 +1592,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-27,Starligue,Chambery Savoie,Limoges,match,Limoges,0.5529,blend,0
 2026-11-27,Starligue,Selestat,St. Raphael,match,St. Raphael,0.5656,blend,0
 2026-11-27,Proligue,Creteil,Cournon d&apos;Auvergne,match,Creteil,0.5836,blend,0
+2026-11-27,Handbollsligan,Skanela,Hallby,match,Skanela,0.6048,blend,0
 2026-11-27,2. Bundesliga,Ferndorf,Dormagen,match,Ferndorf,0.4925,blend,0
-2026-11-27,1. Division,Lemvig,Vendsyssel,match,Lemvig,0.671,blend,1
 2026-11-27,2. Bundesliga,Hagen,Elbflorenz,hcap,Hagen — draw no bet,0.5023,blend,0
 2026-11-27,2. Bundesliga,Ferndorf,Dormagen,hcap,Ferndorf -0.5,0.5219,blend,0
 2026-11-27,Liga ASOBAL,Atl. Valladolid,La Rioja,hcap,Atl. Valladolid +1.5,0.5395,blend,1
@@ -1604,7 +1604,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-27,Proligue,Besancon,Ivry,hcap,Ivry — draw no bet,0.6643,blend,1
 2026-11-27,Handbollsligan,Skovde,Hammarby,hcap,Skovde +1,0.5009,blend,1
 2026-11-27,Handbollsligan,Skovde,Hammarby,match,Hammarby,0.4844,blend,0
-2026-11-27,Handbollsligan,Skanela,Hallby,match,Skanela,0.6048,blend,0
+2026-11-27,1. Division,Lemvig,Vendsyssel,match,Lemvig,0.671,blend,1
 2026-11-27,Liga ASOBAL,Atl. Valladolid,La Rioja,match,Atl. Valladolid,0.4717,blend,1
 2026-11-27,1. Division,Lemvig,Vendsyssel,total,Under 61,0.513,blend,0
 2026-11-27,Proligue,Pau Billere,Dijon,total,Over 59,0.5134,blend,0
@@ -1709,15 +1709,15 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-12-01,Liga Nationala,Vaslui,Potaissa Turda,hcap,Potaissa Turda — draw no bet,0.544,blend,1
 2026-12-01,Extraliga,Lovosice,Plzen,hcap,Plzen -0.5,0.5391,blend,0
 2026-12-01,EHF European League,La Rioja,Eurofarm Pelister,hcap,Eurofarm Pelister — draw no bet,0.5199,blend,1
-2026-12-01,EHF European League,Nexe,Hammarby,match,Nexe,0.6834,blend,1
 2026-12-01,EHF European League,Bergischer,Presov,total,Under 62.5,0.5581,blend,1
+2026-12-01,Handbollsligan,Kristianstad,Skovde,match,Kristianstad,0.6562,blend,1
 2026-12-01,EHF European League,Sesvete,Savehof,match,Sesvete,0.5784,blend,1
 2026-12-01,EHF European League,Karvina,Torrelavega,match,Torrelavega,0.552,blend,1
 2026-12-01,Extraliga,Lovosice,Plzen,match,Plzen,0.4951,blend,0
 2026-12-01,Liga Nationala,Vaslui,Potaissa Turda,match,Potaissa Turda,0.4803,blend,1
 2026-12-01,EHF European League,Valur,Slovan,match,Valur,0.4689,blend,1
 2026-12-01,EHF European League,Chambery Savoie,Izvidac,total,Under 66.5,0.5492,blend,1
-2026-12-01,Handbollsligan,Kristianstad,Skovde,match,Kristianstad,0.6562,blend,1
+2026-12-01,EHF European League,Nexe,Hammarby,match,Nexe,0.6834,blend,1
 2026-12-01,EHF European League,La Rioja,Eurofarm Pelister,total,Over 59.5,0.5335,blend,0
 2026-12-01,EHF European League,Wybrzeze Gdansk,Gummersbach,total,Under 65,0.5343,blend,0
 2026-12-01,EHF European League,Nexe,Hammarby,total,Under 62.5,0.5029,blend,0
@@ -1821,19 +1821,20 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-12-05,Herre Handbold Ligaen,Ringsted,Skive,match,Ringsted,0.5448,blend,1
 2026-12-05,Starligue,St. Raphael,Nimes,total,Over 63.5,0.5572,blend,1
 2026-12-05,2. Bundesliga,N-Lubbecke,Dessauer,match,N-Lubbecke,0.5572,blend,0
-2026-12-06,1. Division,Aarhus Handbold,HOJ,total,Over 57.5,0.5489,blend,1
 2026-12-06,2. Bundesliga,Essen,Grosswallstadt,match,Essen,0.5267,blend,1
 2026-12-06,Liga ASOBAL,Villa de Aranda,Morrazo Cangas,match,Villa de Aranda,0.5551,blend,1
 2026-12-06,Liga ASOBAL,Horneo Alicante,Cuenca,match,Horneo Alicante,0.5666,blend,1
 2026-12-06,Bundesliga,Rhein-Neckar,Stuttgart,match,Rhein-Neckar,0.5697,blend,1
-2026-12-06,Liga ASOBAL,Villa de Aranda,Morrazo Cangas,hcap,Villa de Aranda — draw no bet,0.6061,blend,1
-2026-12-06,Division 1,Hapoel Kiriyat,Maccabi Tel Aviv,match,Maccabi Tel Aviv,0.6622,blend,0
-2026-12-06,2. Bundesliga,Essen,Grosswallstadt,hcap,Essen -0.5,0.5715,blend,1
-2026-12-06,Liga ASOBAL,Horneo Alicante,Cuenca,hcap,Horneo Alicante — draw no bet,0.608,blend,1
-2026-12-06,2. Bundesliga,Essen,Grosswallstadt,total,Under 61.5,0.5371,blend,0
 2026-12-06,Bundesliga,Hamburg,Eisenach,match,Hamburg,0.6557,blend,0
-2026-12-06,Bundesliga,Lemgo,Bergischer,total,Over 58,0.5312,blend,1
-2026-12-06,Starligue,Provence Aix,Montpellier,total,Over 61.75,0.5035,blend,1
+2026-12-06,Liga ASOBAL,Horneo Alicante,Cuenca,hcap,Horneo Alicante — draw no bet,0.608,blend,1
+2026-12-06,2. Bundesliga,Essen,Grosswallstadt,hcap,Essen -0.5,0.5715,blend,1
+2026-12-06,Liga ASOBAL,Villa de Aranda,Morrazo Cangas,hcap,Villa de Aranda — draw no bet,0.6061,blend,1
+2026-12-06,Bundesliga,Rhein-Neckar,Stuttgart,hcap,Rhein-Neckar — draw no bet,0.6477,blend,1
+2026-12-06,1. Division,Aarhus Handbold,HOJ,total,Over 57.5,0.5489,blend,1
+2026-12-06,Division 1,Hapoel Kiriyat,Maccabi Tel Aviv,match,Maccabi Tel Aviv,0.6622,blend,0
+2026-12-06,2. Bundesliga,Essen,Grosswallstadt,total,Under 61.5,0.5371,blend,0
+2026-12-06,Starligue,PSG,Selestat,total,Over 62,0.5046,blend,0
+2026-12-06,Andebol 1,Benfica,Sporting,total,Under 64.5,0.5286,blend,1
 2026-12-06,2. Bundesliga,Elbflorenz,Nordhorn-Lingen,total,Under 64.5,0.5281,blend,1
 2026-12-06,Bundesliga,Hamburg,Eisenach,total,Under 60,0.5271,blend,1
 2026-12-06,Superleague,Chekhovskiye Medvedi,Kaustik,total,Under 66,0.5258,blend,0
@@ -1842,8 +1843,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-12-06,Superleague,Saratov,Perm,total,Under 61.25,0.5128,blend,0
 2026-12-06,Herre Handbold Ligaen,GOG,Skanderborg AGF,total,Under 64.5,0.5099,blend,1
 2026-12-06,Liga ASOBAL,Torrelavega,Puerto Sagunto,total,Over 58,0.5095,blend,0
-2026-12-06,Starligue,PSG,Selestat,total,Over 62,0.5046,blend,0
+2026-12-06,Starligue,Provence Aix,Montpellier,total,Over 61.75,0.5035,blend,1
 2026-12-06,Bundesliga,Hannover-Burgdorf,HSG Wetzlar,total,Over 59,0.5031,blend,1
 2026-12-06,Liga ASOBAL,Villa de Aranda,Morrazo Cangas,total,Under 61.5,0.5021,blend,1
-2026-12-06,Andebol 1,Benfica,Sporting,total,Under 64.5,0.5286,blend,1
-2026-12-06,Bundesliga,Rhein-Neckar,Stuttgart,hcap,Rhein-Neckar — draw no bet,0.6477,blend,1
+2026-12-06,Bundesliga,Lemgo,Bergischer,total,Over 58,0.5312,blend,1
+2026-12-07,Superleague,Dynamo Sungul,St. Petersburg,total,Under 56.75,0.5429,blend,1
