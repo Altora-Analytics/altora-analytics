@@ -18,14 +18,14 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-08-27,World Cup,Mali,Ivory Coast,match,Ivory Coast,0.5712,model,1
 2026-08-27,World Cup,Hungary,Estonia,total,Under 159.75,0.5137,model,1
 2026-08-27,World Cup,Israel,Poland,match,Poland,0.5208,model,1
+2026-08-27,World Cup,Hungary,Estonia,match,Hungary,0.5636,model,1
 2026-08-27,World Cup,Qatar,China,total,Over 162.25,0.5202,model,0
 2026-08-27,World Cup,Lebanon,South Korea,total,Under 162.5,0.529,model,0
-2026-08-27,World Cup,Mali,Ivory Coast,total,Over 158,0.5531,model,1
 2026-08-27,World Cup,Egypt,Senegal,total,Over 153.5,0.5578,model,0
 2026-08-27,World Cup,Tunisia,Cape Verde,total,Over 149.5,0.562,model,0
 2026-08-27,World Cup,Saudi Arabia,Japan,total,Under 163.5,0.5888,model,0
 2026-08-27,EuroBasket,Cyprus,Austria,total,Over 152.5,0.5968,model,0
-2026-08-27,World Cup,Hungary,Estonia,match,Hungary,0.5636,model,1
+2026-08-27,World Cup,Mali,Ivory Coast,total,Over 158,0.5531,model,1
 2026-08-27,World Cup,Germany,Netherlands,total,Under 175.5,0.6287,model,0
 2026-08-27,World Cup,Croatia,Latvia,total,Under 175.75,0.6393,model,0
 2026-08-27,World Cup,Finland,Sweden,total,Under 170.5,0.6582,model,1
@@ -39,37 +39,37 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-08-28,World Cup,Ukraine,Greece,hcap,Greece +0.5,0.5151,model,0
 2026-08-28,World Cup,Spain,Portugal,hcap,Spain +6.5,0.8063,model,1
 2026-08-28,World Cup,Bosnia & Herzegovina,Italy,hcap,Italy +1.5,0.6548,model,0
-2026-08-28,World Cup,Turkey,Lithuania,hcap,Turkey +3.5,0.7569,model,1
-2026-08-28,World Cup,Jordan,Philippines,match,Jordan,0.5389,model,0
 2026-08-28,NBA W,Atlanta Dream W,Portland Fire W,hcap,Atlanta Dream W +6.5,0.8869,model,0
+2026-08-28,World Cup,Jordan,Philippines,match,Jordan,0.5389,model,0
 2026-08-28,World Cup,Jordan,Philippines,hcap,Jordan +4.5,0.6399,model,1
 2026-08-28,World Cup,Jordan,Philippines,total,Under 159,0.7026,model,0
-2026-08-28,Asia Cup,Indonesia,Singapore,total,Over 141.5,0.6828,model,0
+2026-08-28,World Cup,Turkey,Lithuania,hcap,Turkey +3.5,0.7569,model,1
 2026-08-28,World Cup,Syria,Australia,total,Under 163.5,0.6589,model,0
-2026-08-28,World Cup,Georgia,Montenegro,total,Over 159,0.5011,model,1
+2026-08-28,Asia Cup,Indonesia,Singapore,total,Over 141.5,0.6828,model,0
 2026-08-28,World Cup,Turkey,Lithuania,total,Over 169.75,0.5179,model,0
+2026-08-28,NBA W,Atlanta Dream W,Portland Fire W,total,Over 180.5,0.5242,model,1
 2026-08-28,Asia Cup,United Arab Emirates,Bahrain,total,Under 160.5,0.5279,model,0
 2026-08-28,World Cup,Ukraine,Greece,total,Under 159.5,0.5341,model,1
-2026-08-28,NBA W,Atlanta Dream W,Portland Fire W,total,Over 180.5,0.5242,model,1
+2026-08-28,World Cup,Georgia,Montenegro,total,Over 159,0.5011,model,1
 2026-08-28,NBA W,Indiana Fever W,Connecticut Sun W,total,Under 181.5,0.6045,model,0
 2026-08-28,World Cup,Spain,Portugal,total,Under 159.5,0.6058,model,0
 2026-08-28,World Cup,Serbia,Iceland,total,Under 176.5,0.6086,model,1
 2026-08-28,World Cup,Bosnia & Herzegovina,Italy,total,Under 164.5,0.6131,model,1
 2026-08-28,VBA,Hanoi Buffaloes,Saigon Heat,total,Over 174.5,0.5371,model,0
-2026-08-29,LNBP,Fuerza Regia,Abejas,match,Fuerza Regia,0.7155,model,1
+2026-08-29,World Cup,Ivory Coast,Egypt,match,Ivory Coast,0.694,model,1
 2026-08-29,LNBP,Fuerza Regia,Abejas,hcap,Fuerza Regia -1.5,0.7206,model,1
 2026-08-29,World Cup,Ivory Coast,Egypt,hcap,Ivory Coast -1,0.6304,model,1
-2026-08-29,NBA W,New York Liberty W,Chicago Sky W,hcap,New York Liberty W -2.5,0.6152,model,1
 2026-08-29,World Cup,Senegal,Angola,hcap,Senegal -2.5,0.528,model,0
-2026-08-29,World Cup,Ivory Coast,Egypt,match,Ivory Coast,0.694,model,1
-2026-08-29,LNBP,Fuerza Regia,Abejas,total,Under 177.5,0.5416,model,0
-2026-08-29,World Cup,Senegal,Angola,match,Senegal,0.6715,model,1
+2026-08-29,LNBP,Fuerza Regia,Abejas,match,Fuerza Regia,0.7155,model,1
+2026-08-29,NBA W,New York Liberty W,Chicago Sky W,match,New York Liberty W,0.6752,model,1
+2026-08-29,NBA W,New York Liberty W,Chicago Sky W,hcap,New York Liberty W -2.5,0.6152,model,1
 2026-08-29,World Cup,Ivory Coast,Egypt,total,Over 156.5,0.5725,model,0
 2026-08-29,World Cup,Senegal,Angola,total,Under 156,0.5587,model,0
 2026-08-29,NBA W,New York Liberty W,Chicago Sky W,total,Over 179,0.558,model,0
+2026-08-29,LNBP,Fuerza Regia,Abejas,total,Under 177.5,0.5416,model,0
 2026-08-29,VBA,Ho Chi Minh City Wings,Can Tho Catfish,total,Under 169.5,0.5392,model,0
 2026-08-29,World Cup,D.R. Congo,Mali,total,Over 153.25,0.5031,model,1
-2026-08-29,NBA W,New York Liberty W,Chicago Sky W,match,New York Liberty W,0.6752,model,1
+2026-08-29,World Cup,Senegal,Angola,match,Senegal,0.6715,model,1
 2026-08-30,NBA W,Portland Fire W,Golden State Valkyries W,match,Golden State Valkyries W,0.7224,model,1
 2026-08-30,LNBP,Diablos Rojos,Santos,match,Diablos Rojos,0.7327,model,0
 2026-08-30,World Cup,Poland,Germany,match,Germany,0.7407,model,1
@@ -89,12 +89,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-08-30,LNBP,Fuerza Regia,Abejas,match,Fuerza Regia,0.7174,model,0
 2026-08-30,NBA W,Portland Fire W,Golden State Valkyries W,hcap,Golden State Valkyries W -2.5,0.5939,model,1
 2026-08-30,World Cup,Guinea,Cameroon,match,Cameroon,0.6281,model,0
-2026-08-30,World Cup,Nigeria,Cape Verde,total,Over 153.5,0.5706,model,1
-2026-08-30,World Cup,Latvia,Israel,match,Latvia,0.5746,model,1
 2026-08-30,EuroBasket,Czech Republic,Norway,total,Over 162,0.5386,model,1
+2026-08-30,World Cup,Latvia,Israel,match,Latvia,0.5746,model,1
 2026-08-30,NBA W,Atlanta Dream W,Minnesota Lynx W,total,Under 179.5,0.5456,model,1
 2026-08-30,LNBP,Fuerza Regia,Abejas,total,Under 177.5,0.5524,model,1
 2026-08-30,NBA W,Seattle Storm W,Los Angeles Sparks W,match,Seattle Storm W,0.5926,model,0
+2026-08-30,World Cup,Nigeria,Cape Verde,total,Over 153.5,0.5706,model,1
 2026-08-30,Asia Cup,Singapore,Malaysia,total,Over 143.25,0.5741,model,1
 2026-08-30,World Cup,Guinea,Cameroon,total,Under 149.5,0.5878,model,0
 2026-08-30,World Cup,Latvia,Israel,total,Under 172.25,0.6005,model,1
@@ -122,11 +122,11 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-08-31,World Cup,Uruguay,Puerto Rico,match,Uruguay,0.6243,model,1
 2026-08-31,World Cup,Portugal,Georgia,hcap,Georgia +4,0.5589,model,1
 2026-08-31,World Cup,China,Lebanon,match,China,0.5273,model,1
-2026-08-31,World Cup,Portugal,Georgia,total,Over 159.75,0.5591,model,1
+2026-08-31,LNB,Deportivo Amambay,Felix Perez Cardozo,total,Over 160,0.528,model,0
 2026-08-31,Asia Cup,Indonesia,Malaysia,total,Over 138.25,0.7201,model,1
 2026-08-31,World Cup,Greece,Spain,match,Spain,0.5095,model,0
 2026-08-31,World Cup,Iceland,Turkey,total,Under 172,0.5145,model,0
-2026-08-31,LNB,Deportivo Amambay,Felix Perez Cardozo,total,Over 160,0.528,model,0
+2026-08-31,World Cup,Uruguay,Puerto Rico,total,Under 167.75,0.5118,model,1
 2026-08-31,World Cup,Montenegro,Ukraine,total,Over 156.75,0.5378,model,1
 2026-08-31,World Cup,Lithuania,Bosnia & Herzegovina,total,Under 166,0.5488,model,1
 2026-08-31,World Cup,South Korea,Saudi Arabia,total,Under 161.5,0.5522,model,1
@@ -136,7 +136,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-08-31,World Cup,Canada,Argentina,total,Under 168.25,0.5938,model,0
 2026-08-31,World Cup,USA,Colombia,total,Under 181.75,0.6188,model,0
 2026-08-31,World Cup,Greece,Spain,total,Under 162.25,0.6618,model,0
-2026-08-31,World Cup,Uruguay,Puerto Rico,total,Under 167.75,0.5118,model,1
+2026-08-31,World Cup,Portugal,Georgia,total,Over 159.75,0.5591,model,1
 2026-09-04,World Cup Women,Czech Republic W,Italy W,match,Italy W,0.7457,model,1
 2026-09-04,World Cup Women,Belgium W,Turkey W,hcap,Belgium W +3.5,0.8865,model,1
 2026-09-04,World Cup Women,Czech Republic W,Italy W,hcap,Italy W +2.5,0.7567,model,1
@@ -204,54 +204,54 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-12,World Cup Women,France W,Germany W,hcap,France W +6.5,0.9195,model,1
 2026-09-12,TBL,iLab Basketbol,Final Spor,hcap,iLab Basketbol -2.5,0.5705,model,1
 2026-09-12,Suomen Cup,UU-Korihait Uusikaupunki,Honka,match,UU-Korihait Uusikaupunki,0.7348,model,1
-2026-09-12,Supercup,Zwolle,Donar Groningen,match,Zwolle,0.5045,model,1
 2026-09-12,Asian Games,Bahrain,China,match,China,0.5858,model,1
+2026-09-12,World Cup Women,France W,Germany W,total,Over 147.5,0.539,model,1
+2026-09-12,German Cup,Giessen,Chemnitz,total,Under 168,0.587,model,1
 2026-09-12,TBL,iLab Basketbol,Final Spor,total,Under 161,0.5613,model,0
 2026-09-12,TBL,Ankara Kolejliler,Darussafaka,total,Over 159.5,0.5552,model,0
-2026-09-12,World Cup Women,France W,Germany W,total,Over 147.5,0.539,model,1
-2026-09-12,TBL,Harem Spor,MKE Ankaragucu,total,Under 159.5,0.5341,model,0
-2026-09-12,German Cup,Giessen,Chemnitz,total,Under 168,0.587,model,1
 2026-09-12,German Cup,Gottingen,Syntainics MBC,total,Over 166,0.5144,model,1
+2026-09-12,TBL,Harem Spor,MKE Ankaragucu,total,Under 159.5,0.5341,model,0
+2026-09-12,Supercup,Zwolle,Donar Groningen,match,Zwolle,0.5045,model,1
 2026-09-13,German Cup,Kirchheim,Ludwigsburg,hcap,Ludwigsburg +2.5,0.5996,model,1
-2026-09-13,TBL,Buyukcekmece,OGM Ormanspor,hcap,OGM Ormanspor +1.5,0.6671,model,0
 2026-09-13,German Cup,Heidelberg,Oldenburg,match,Oldenburg,0.5775,model,1
 2026-09-13,TBL,Buyukcekmece,OGM Ormanspor,match,OGM Ormanspor,0.5444,model,0
+2026-09-13,TBL,Buyukcekmece,OGM Ormanspor,total,Over 162.5,0.6776,model,0
+2026-09-13,TBL,Buyukcekmece,OGM Ormanspor,hcap,OGM Ormanspor +1.5,0.6671,model,0
 2026-09-13,Asian Games,Saudi Arabia,Indonesia,total,Over 151,0.5739,model,1
-2026-09-13,German Cup,Frankfurt,Jena,total,Under 164.5,0.5746,model,1
 2026-09-13,German Cup,Kirchheim,Ludwigsburg,total,Under 166,0.565,model,0
 2026-09-13,Asian Games,Japan,South Korea,total,Over 158.5,0.5593,model,1
 2026-09-13,German Cup,Heidelberg,Oldenburg,total,Over 165.5,0.5177,model,0
-2026-09-13,TBL,Buyukcekmece,OGM Ormanspor,total,Over 162.5,0.6776,model,0
-2026-09-14,Champions League,Breogan,Rilski Sportist,total,Over 173.5,0.6061,model,1
+2026-09-13,German Cup,Frankfurt,Jena,total,Under 164.5,0.5746,model,1
 2026-09-14,Champions League,Opava,Dziki Warszawa,total,Under 169.5,0.5204,model,0
 2026-09-14,League Cup,Maccabi Rishon,Ironi Eilat,total,Over 166.5,0.591,model,1
-2026-09-15,French Cup,Caen,Evreux,total,Over 163.5,0.5204,model,0
-2026-09-15,French Cup,Chalons-Reims,Denain-Voltaire,total,Under 162.75,0.5232,model,0
-2026-09-15,Champions League,Promitheas,Vienna Basket,total,Over 169,0.6137,model,1
-2026-09-15,French Cup,Chalons-Reims,Denain-Voltaire,match,Chalons-Reims,0.5576,model,0
-2026-09-15,French Cup,Caen,Evreux,match,Caen,0.5752,model,1
+2026-09-14,Champions League,Breogan,Rilski Sportist,total,Over 173.5,0.6061,model,1
 2026-09-15,French Cup,Caen,Evreux,hcap,Caen -1.5,0.5114,model,1
-2026-09-16,Champions League,Bakken Bears,Zwolle,match,Bakken Bears,0.8177,model,1
-2026-09-16,Champions League,Levice,Salon Vilpas,hcap,Levice -1.5,0.6046,model,0
-2026-09-16,Asian Games,Chinese Taipei,Japan,hcap,Japan +1,0.6826,model,1
+2026-09-15,French Cup,Caen,Evreux,match,Caen,0.5752,model,1
+2026-09-15,Champions League,Promitheas,Vienna Basket,total,Over 169,0.6137,model,1
+2026-09-15,French Cup,Chalons-Reims,Denain-Voltaire,total,Under 162.75,0.5232,model,0
+2026-09-15,French Cup,Caen,Evreux,total,Over 163.5,0.5204,model,0
+2026-09-15,French Cup,Chalons-Reims,Denain-Voltaire,match,Chalons-Reims,0.5576,model,0
 2026-09-16,Suomen Cup,Honka,Kouvot Kouvola,match,Honka,0.6147,model,0
 2026-09-16,Champions League,Bakken Bears,Zwolle,hcap,Bakken Bears +5.5,0.8911,model,1
+2026-09-16,Champions League,Levice,Salon Vilpas,hcap,Levice -1.5,0.6046,model,0
+2026-09-16,Champions League,Bakken Bears,Zwolle,match,Bakken Bears,0.8177,model,1
 2026-09-16,Asian Games,Chinese Taipei,Japan,match,Japan,0.6132,model,1
-2026-09-16,Suomen Cup,Pyrinto Tampere,Bisons Loimaa,match,Pyrinto Tampere,0.567,model,0
+2026-09-16,Asian Games,Chinese Taipei,Japan,hcap,Japan +1,0.6826,model,1
 2026-09-16,Champions League,Fribourg Olympic,Batumi,total,Over 163.5,0.6022,model,1
 2026-09-16,Champions League,Bakken Bears,Zwolle,total,Over 161.5,0.5747,model,1
 2026-09-16,Asian Games,China,Saudi Arabia,total,Under 170.75,0.5536,model,1
-2026-09-16,Champions League,CSM Oradea,AEK Larnaca,total,Under 162,0.5049,model,0
 2026-09-16,Champions League,Levice,Salon Vilpas,total,Under 164.5,0.5341,model,0
+2026-09-16,Champions League,CSM Oradea,AEK Larnaca,total,Under 162,0.5049,model,0
 2026-09-16,Asian Games,Chinese Taipei,Japan,total,Under 162.75,0.5321,model,0
+2026-09-16,Suomen Cup,Pyrinto Tampere,Bisons Loimaa,match,Pyrinto Tampere,0.567,model,0
 2026-09-17,NBA W,Atlanta Dream W,Connecticut Sun W,hcap,Atlanta Dream W +4.5,0.905,model,1
 2026-09-17,League Cup,Bnei Herzliya,Maccabi Rishon,hcap,Bnei Herzliya +3.5,0.744,model,1
-2026-09-17,Champions League,VEF Riga,Dziki Warszawa,hcap,VEF Riga +4,0.6736,model,0
 2026-09-17,Basketligaen,Svendborg,Horsens,hcap,Svendborg -2.5,0.5163,model,0
 2026-09-17,Supercup,Cedevita Olimpija,KK Krka Novo mesto,match,Cedevita Olimpija,0.6796,model,0
 2026-09-17,League Cup,Bnei Herzliya,Maccabi Rishon,match,Bnei Herzliya,0.6347,model,1
 2026-09-17,VTB Super Cup,Unics Kazan,Zenit Petersburg,match,Unics Kazan,0.5983,model,1
 2026-09-17,Champions League,VEF Riga,Dziki Warszawa,match,VEF Riga,0.5813,model,0
+2026-09-17,Champions League,VEF Riga,Dziki Warszawa,hcap,VEF Riga +4,0.6736,model,0
 2026-09-17,Basketligaen,Svendborg,Horsens,total,Over 161.5,0.5769,model,1
 2026-09-17,NBA W,Atlanta Dream W,Connecticut Sun W,total,Over 169.5,0.5729,model,0
 2026-09-17,Basketligaen,Holbaek-Stenhus,Randers,total,Under 177.5,0.5504,model,0
@@ -261,17 +261,17 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-17,NBL,Plzen,Decin,total,Over 163.5,0.5102,model,1
 2026-09-17,Champions League,VEF Riga,Dziki Warszawa,total,Under 172.5,0.5035,model,0
 2026-09-17,Basketligaen,Svendborg,Horsens,match,Svendborg,0.5734,model,0
-2026-09-18,SLB,Bristol Flyers,London Lions,match,London Lions,0.788,model,1
+2026-09-18,NBA W,Minnesota Lynx W,New York Liberty W,match,Minnesota Lynx W,0.6335,model,0
 2026-09-18,1. Liga,Valecnici Decin,Polabi,match,Valecnici Decin,0.6566,model,1
 2026-09-18,1. Liga,CZ.ACADEMY,USK Prague B,match,CZ.ACADEMY,0.6628,model,1
 2026-09-18,1. Liga,MS Academy,Basketbal Olomouc,match,MS Academy,0.6856,model,0
 2026-09-18,VTB Super Cup,CSKA Moscow,Lokomotiv Kuban,match,CSKA Moscow,0.7646,model,0
-2026-09-18,NBA W,Minnesota Lynx W,New York Liberty W,match,Minnesota Lynx W,0.6335,model,0
+2026-09-18,SLB,Bristol Flyers,London Lions,match,London Lions,0.788,model,1
 2026-09-18,1 Liga,WKK Wroclaw,Inowroclaw,hcap,WKK Wroclaw -2.5,0.5146,model,0
-2026-09-18,BLNO,Kongsberg Miners,Gimle,hcap,Gimle +2.5,0.5995,model,1
+2026-09-18,1. Liga,Liberecko,Radotin,hcap,Liberecko +1.5,0.6505,model,1
 2026-09-18,French Cup,Fos-sur-Mer,Aix Maurienne,hcap,Aix Maurienne -2.5,0.578,model,0
 2026-09-18,Champions League,Salon Vilpas,Bakken Bears,hcap,Salon Vilpas +2.5,0.5913,model,1
-2026-09-18,1. Liga,Liberecko,Radotin,hcap,Liberecko +1.5,0.6505,model,1
+2026-09-18,BLNO,Kongsberg Miners,Gimle,hcap,Gimle +2.5,0.5995,model,1
 2026-09-18,1. Liga,CZ.ACADEMY,USK Prague B,hcap,CZ.ACADEMY +2.5,0.7218,model,1
 2026-09-18,NBA W,Minnesota Lynx W,New York Liberty W,hcap,Minnesota Lynx W +4.5,0.7573,model,0
 2026-09-18,BBL,Alba Berlin,Chemnitz,hcap,Alba Berlin +6.5,0.8266,model,1
@@ -320,6 +320,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-19,LNB Super Cup,Paris,Nanterre,match,Paris,0.6869,model,1
 2026-09-19,Superettan,Alvik,Ockelbo,total,Over 155.75,0.5727,model,1
 2026-09-19,Superettan,Trelleborg,Wetterbygden Stars,match,Trelleborg,0.665,model,0
+2026-09-19,NBA W,Atlanta Dream W,Chicago Sky W,match,Atlanta Dream W,0.6731,model,1
 2026-09-19,BBL,Rostock,Phoenix Hagen,total,Over 169.5,0.5644,model,1
 2026-09-19,BBL,Basketball Braunschweig,Trier,total,Over 179,0.5744,model,1
 2026-09-19,BBL,Bonn,Hamburg,total,Over 166.5,0.58,model,1
@@ -329,8 +330,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-19,Superliga,Rahoveci,Trepca,total,Over 163.5,0.61,model,1
 2026-09-19,Champions League,Promitheas,Vechta,total,Over 179,0.6104,model,0
 2026-09-19,1 Liga,GKS Tychy,Spojnia Stargard,total,Over 158.5,0.6171,model,1
-2026-09-19,NBL,Opava,NH Ostrava,total,Over 174,0.6223,model,0
 2026-09-19,TBL,Gaziantep,Final Spor,total,Over 154,0.6125,model,1
+2026-09-19,Superliga,Sigal Prishtina,Peja,total,Over 163.5,0.6361,model,0
 2026-09-19,1 Liga,Poznan,Poli. Opolska,total,Over 162,0.6373,model,1
 2026-09-19,TBL,OGM Ormanspor,Goztepe,total,Over 158.5,0.6539,model,0
 2026-09-19,1 Liga,Bytom,Krosno,total,Over 164.5,0.7022,model,1
@@ -340,27 +341,26 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-19,Superliga,Bora,Vellaznimi,match,Bora,0.6171,model,1
 2026-09-19,Superettan,Malbas,Eskilstuna,match,Malbas,0.6294,model,0
 2026-09-19,NBA W,Dallas Wings W,Phoenix Mercury W,match,Dallas Wings W,0.6427,model,1
-2026-09-19,Superliga,Sigal Prishtina,Peja,total,Over 163.5,0.6361,model,0
-2026-09-19,NBA W,Atlanta Dream W,Chicago Sky W,match,Atlanta Dream W,0.6731,model,1
+2026-09-19,NBL,Opava,NH Ostrava,total,Over 174,0.6223,model,0
 2026-09-21,LNB,Deportivo Amambay,Colonias Gold,match,Colonias Gold,0.6803,model,0
-2026-09-21,Superettan,Djurgarden,AIK Basket,hcap,Djurgarden -2.5,0.6213,model,0
 2026-09-21,NBL,Tasmania JackJumpers,South East Melbourne,hcap,South East Melbourne -1,0.5991,model,0
 2026-09-21,1 Liga,Polonia Warszawa,Lancut,hcap,Lancut +2.5,0.5595,model,1
 2026-09-21,LNB,Deportivo Amambay,Colonias Gold,hcap,Colonias Gold -3,0.5507,model,0
 2026-09-21,Superettan,Djurgarden,AIK Basket,match,Djurgarden,0.6731,model,0
+2026-09-21,Superettan,Djurgarden,AIK Basket,hcap,Djurgarden -2.5,0.6213,model,0
 2026-09-21,1 Liga,Polonia Warszawa,Lancut,match,Polonia Warszawa,0.5096,model,1
 2026-09-21,Superettan,Djurgarden,AIK Basket,total,Over 160.5,0.6945,model,0
 2026-09-21,NBL,Tasmania JackJumpers,South East Melbourne,total,Over 184.5,0.5544,model,1
 2026-09-21,LNB,Deportivo Amambay,Colonias Gold,total,Under 159,0.5444,model,1
 2026-09-21,1 Liga,Polonia Warszawa,Lancut,total,Under 166.5,0.5322,model,0
 2026-09-21,NBL,Tasmania JackJumpers,South East Melbourne,match,South East Melbourne,0.5801,model,0
-2026-09-22,Liga Nova KBM,KK Krka Novo mesto,Tajfun Sentjur,hcap,KK Krka Novo mesto +6.5,0.9764,model,1
 2026-09-22,NBL,Brisbane Bullets,New Zealand Breakers,hcap,New Zealand Breakers -3,0.7432,model,0
 2026-09-22,League Cup,Maccabi Rishon,Hapoel Beer Sheva,hcap,Maccabi Rishon -1.5,0.6509,model,0
 2026-09-22,Super Cup,Fenerbahce,Besiktas,hcap,Fenerbahce -1.5,0.5731,model,1
 2026-09-22,Intercontinental Cup,Beijing Royal Fighters,Boca Juniors,match,Boca Juniors,0.747,model,1
 2026-09-22,VBA,Saigon Heat,Hanoi Buffaloes,match,Hanoi Buffaloes,0.6801,model,0
 2026-09-22,Super Cup,Fenerbahce,Besiktas,match,Fenerbahce,0.6733,model,1
+2026-09-22,Liga Nova KBM,KK Krka Novo mesto,Tajfun Sentjur,hcap,KK Krka Novo mesto +6.5,0.9764,model,1
 2026-09-22,Suomen Cup,Kouvot Kouvola,UU-Korihait Uusikaupunki,match,UU-Korihait Uusikaupunki,0.6552,model,0
 2026-09-22,League Cup,Maccabi Rishon,Hapoel Beer Sheva,total,Under 172.5,0.6156,model,1
 2026-09-22,Super Cup,Fenerbahce,Besiktas,total,Under 166.5,0.609,model,1
@@ -369,64 +369,64 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-22,VBA,Saigon Heat,Hanoi Buffaloes,total,Over 170.5,0.5456,model,1
 2026-09-22,Liga Nova KBM,KK Krka Novo mesto,Tajfun Sentjur,total,Over 156.5,0.535,model,0
 2026-09-22,League Cup,Maccabi Rishon,Hapoel Beer Sheva,match,Maccabi Rishon,0.6673,model,0
-2026-09-23,NBL,Decin,USK Prague,match,Decin,0.8095,model,1
 2026-09-23,LKL,Neptunas,Juventus,match,Neptunas,0.6785,model,1
 2026-09-23,SLB,London Lions,Cheshire Phoenix,match,London Lions,0.6963,model,1
 2026-09-23,Euroleague Women,Kibirkstis Vilnius W,AZS Poznan W,match,Kibirkstis Vilnius W,0.7273,model,1
 2026-09-23,Basketligaen,Randers,Svendborg,match,Randers,0.7372,model,0
 2026-09-23,Suomen Cup,Bisons Loimaa,Salon Vilpas,match,Salon Vilpas,0.7745,model,1
+2026-09-23,NBL,Decin,USK Prague,match,Decin,0.8095,model,1
 2026-09-23,LKL,Siauliai,Lietkabelis,hcap,Lietkabelis -1,0.5006,model,0
-2026-09-23,NBL,Srsni Pisek,Hradec Kralove,match,Srsni Pisek,0.6645,model,1
-2026-09-23,NBL,NH Ostrava,Brno,hcap,Brno -3.5,0.5472,model,0
+2026-09-23,NBL,Cairns Taipans,Tasmania JackJumpers,hcap,Tasmania JackJumpers -3.5,0.5443,model,0
+2026-09-23,FIBA Europe Cup,Samobor,BC Prievidza,hcap,Samobor +1.5,0.642,model,0
 2026-09-23,LKL,Neptunas,Juventus,hcap,Neptunas -2.5,0.5919,model,1
 2026-09-23,Basketligaen,Randers,Svendborg,hcap,Randers -2.5,0.5951,model,0
-2026-09-23,FIBA Europe Cup,Samobor,BC Prievidza,hcap,Samobor +1.5,0.642,model,0
 2026-09-23,SLB,London Lions,Cheshire Phoenix,hcap,London Lions +1.5,0.6647,model,1
 2026-09-23,NBL,Srsni Pisek,Hradec Kralove,hcap,Srsni Pisek +3.5,0.7218,model,1
 2026-09-23,NBL,Decin,USK Prague,hcap,Decin -1.5,0.7243,model,1
 2026-09-23,Euroleague Women,Kibirkstis Vilnius W,AZS Poznan W,hcap,Kibirkstis Vilnius W +3,0.9612,model,1
-2026-09-23,NBL,Cairns Taipans,Tasmania JackJumpers,hcap,Tasmania JackJumpers -3.5,0.5443,model,0
+2026-09-23,NBL,Srsni Pisek,Hradec Kralove,match,Srsni Pisek,0.6645,model,1
+2026-09-23,NBL,NH Ostrava,Brno,hcap,Brno -3.5,0.5472,model,0
 2026-09-23,NBL,NH Ostrava,Brno,match,Brno,0.6014,model,0
-2026-09-23,LKL,Siauliai,Lietkabelis,match,Lietkabelis,0.5381,model,0
+2026-09-23,Euroleague Women,Zabiny Brno W,Crvena zvezda W,total,Over 149.75,0.6024,model,0
 2026-09-23,NBL,Cairns Taipans,Tasmania JackJumpers,match,Tasmania JackJumpers,0.5579,model,0
 2026-09-23,FIBA Europe Cup,Samobor,BC Prievidza,match,Samobor,0.5658,model,0
-2026-09-23,B League,Nagasaki,Shimane,total,Under 165.5,0.5071,model,1
 2026-09-23,FIBA Europe Cup,Samobor,BC Prievidza,total,Over 166.5,0.5118,model,1
 2026-09-23,B League,Alvark,Ryukyu,total,Over 163.5,0.5275,model,0
 2026-09-23,NBL,Usti n. Labem,Plzen,total,Over 171.5,0.5399,model,1
-2026-09-23,EuroCup Women,Proteas Voulas W,Elitzur Ramla W,total,Under 151.5,0.5439,model,1
 2026-09-23,Basketligaen,Randers,Svendborg,total,Over 172.5,0.544,model,1
 2026-09-23,NBL,Decin,USK Prague,total,Over 164.5,0.5517,model,0
-2026-09-23,Euroleague Women,Zabiny Brno W,Crvena zvezda W,total,Over 149.75,0.6024,model,0
+2026-09-23,Euroleague Women,Kibirkstis Vilnius W,AZS Poznan W,total,Over 148.25,0.5573,model,1
 2026-09-23,NBL,NH Ostrava,Brno,total,Over 169.5,0.5579,model,0
-2026-09-23,NBL,Olomoucko,Pardubice,total,Over 163.5,0.5631,model,0
+2026-09-23,EuroCup Women,Proteas Voulas W,Elitzur Ramla W,total,Under 151.5,0.5439,model,1
 2026-09-23,NBL,Srsni Pisek,Hradec Kralove,total,Under 167,0.5888,model,0
 2026-09-23,SLB,London Lions,Cheshire Phoenix,total,Over 168.5,0.5932,model,1
-2026-09-23,LKL,Neptunas,Juventus,total,Over 174,0.6293,model,1
+2026-09-23,B League,Nagasaki,Shimane,total,Under 165.5,0.5071,model,1
 2026-09-23,FIBA Europe Cup,Peja,Dinamo Bucharest,total,Under 170.25,0.6027,model,1
 2026-09-23,LKL,Siauliai,Lietkabelis,total,Under 171.5,0.619,model,1
-2026-09-23,Euroleague Women,Kibirkstis Vilnius W,AZS Poznan W,total,Over 148.25,0.5573,model,1
+2026-09-23,LKL,Neptunas,Juventus,total,Over 174,0.6293,model,1
+2026-09-23,LKL,Siauliai,Lietkabelis,match,Lietkabelis,0.5381,model,0
+2026-09-23,NBL,Olomoucko,Pardubice,total,Over 163.5,0.5631,model,0
 2026-09-24,KBL Cup,Goyang Sono,Seoul Knights,hcap,Goyang Sono -1.5,0.5488,model,1
 2026-09-24,VBA,Saigon Heat,Hanoi Buffaloes,hcap,Saigon Heat +2.5,0.5406,model,0
-2026-09-24,Euroleague,Dubai,Real Madrid,hcap,Dubai -1.5,0.5096,model,0
-2026-09-24,Euroleague,Baskonia,Olympiacos,match,Olympiacos,0.6443,model,1
-2026-09-24,VBA,Saigon Heat,Hanoi Buffaloes,match,Hanoi Buffaloes,0.6591,model,1
+2026-09-24,Euroleague,Barcelona,Anadolu Efes,hcap,Anadolu Efes +1.5,0.5319,model,0
 2026-09-24,NBA W,Connecticut Sun W,Toronto Tempo W,match,Connecticut Sun W,0.6488,model,1
-2026-09-24,EuroCup Women,Estepona W,San Giovanni W,hcap,Estepona W -3.5,0.5528,model,0
 2026-09-24,Euroleague,Crvena Zvezda Meridianbet,Zalgiris Kaunas,hcap,Zalgiris Kaunas +1.5,0.5006,model,1
+2026-09-24,VBA,Saigon Heat,Hanoi Buffaloes,match,Hanoi Buffaloes,0.6591,model,1
+2026-09-24,EuroCup Women,Estepona W,San Giovanni W,hcap,Estepona W -3.5,0.5528,model,0
+2026-09-24,Euroleague,Dubai,Real Madrid,hcap,Dubai -1.5,0.5096,model,0
 2026-09-24,Latvia-Estonian League,Tartu Ulikool,BC Kalev/Cramo,hcap,BC Kalev/Cramo +2.5,0.5868,model,0
-2026-09-24,NBL,Perth,Adelaide,hcap,Perth +2.5,0.6695,model,1
+2026-09-24,B League,Gunma,Altiri Chiba,hcap,Gunma +3.5,0.9134,model,1
 2026-09-24,BBL,Ludwigsburg,Rostock,hcap,Ludwigsburg +2.5,0.6185,model,1
 2026-09-24,NBA W,Connecticut Sun W,Toronto Tempo W,hcap,Connecticut Sun W -1.5,0.6673,model,1
-2026-09-24,EuroCup Women,Estepona W,San Giovanni W,match,Estepona W,0.6174,model,0
+2026-09-24,NBL,Perth,Adelaide,hcap,Perth +2.5,0.6695,model,1
 2026-09-24,Euroleague,Lyon-Villeurbanne,Maccabi Tel Aviv,hcap,Maccabi Tel Aviv +1.5,0.6721,model,0
 2026-09-24,Euroleague,Baskonia,Olympiacos,hcap,Olympiacos +1.5,0.7839,model,1
 2026-09-24,Basketligaen,Bakken Bears,Horsens,hcap,Bakken Bears +6.5,0.8652,model,1
 2026-09-24,BBL,Alba Berlin,Frankfurt,hcap,Alba Berlin +3.5,0.8733,model,1
-2026-09-24,B League,Gunma,Altiri Chiba,hcap,Gunma +3.5,0.9134,model,1
+2026-09-24,EuroCup Women,Estepona W,San Giovanni W,match,Estepona W,0.6174,model,0
 2026-09-24,Basketligaen,Vejen,Bears Academy,hcap,Bears Academy +2.5,0.5902,model,1
 2026-09-24,ENBL,Anwil Wloclawek,Donar Groningen,match,Anwil Wloclawek,0.6031,model,1
-2026-09-24,Euroleague,Barcelona,Anadolu Efes,hcap,Anadolu Efes +1.5,0.5319,model,0
+2026-09-24,Euroleague,Baskonia,Olympiacos,match,Olympiacos,0.6443,model,1
 2026-09-24,Euroleague,Crvena Zvezda Meridianbet,Zalgiris Kaunas,match,Crvena Zvezda Meridianbet,0.575,model,0
 2026-09-24,Euroleague,Dubai,Real Madrid,match,Dubai,0.5871,model,1
 2026-09-24,LNB,Colonias Gold,San Alfonzo,total,Under 171.5,0.5654,model,1
@@ -440,24 +440,24 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-24,Euroleague,Barcelona,Anadolu Efes,total,Over 169.5,0.6261,model,1
 2026-09-24,ENBL,Anwil Wloclawek,Donar Groningen,total,Under 167.75,0.5908,model,0
 2026-09-24,EuroCup Women,Estepona W,San Giovanni W,total,Over 134.5,0.6438,model,1
-2026-09-24,Euroleague,Barcelona,Anadolu Efes,match,Barcelona,0.5722,model,1
-2026-09-24,Euroleague,Baskonia,Olympiacos,total,Over 169,0.6384,model,1
-2026-09-24,LNB,Ancud,Puerto Montt,match,Ancud,0.5602,model,0
-2026-09-24,Latvia-Estonian League,Tartu Ulikool,BC Kalev/Cramo,match,Tartu Ulikool,0.5586,model,1
-2026-09-24,Euroleague,Lyon-Villeurbanne,Maccabi Tel Aviv,match,Maccabi Tel Aviv,0.545,model,0
-2026-09-24,BBL,Ludwigsburg,Rostock,match,Ludwigsburg,0.572,model,1
-2026-09-24,KBL Cup,Goyang Sono,Seoul Knights,total,Under 165.75,0.6603,model,0
 2026-09-24,BBL,Ludwigsburg,Rostock,total,Under 170,0.6571,model,1
+2026-09-24,KBL Cup,Goyang Sono,Seoul Knights,total,Under 165.75,0.6603,model,0
 2026-09-24,NBL,Perth,Adelaide,total,Over 182.5,0.6612,model,1
-2026-09-25,League Cup,Hapoel Jerusalem,Bnei Herzliya,match,Hapoel Jerusalem,0.6985,model,1
-2026-09-25,Latvia-Estonian League,Valmiera Glass Via,Ventspils,hcap,Valmiera Glass Via -2.5,0.5916,model,1
-2026-09-25,Basketligan,BC Lulea,Koping Stars,match,BC Lulea,0.7078,model,1
-2026-09-25,B League,Ibaraki Robots,NeoPhoenix,match,NeoPhoenix,0.7121,model,1
-2026-09-25,1. Liga,Pardubice 2,Opava 2,match,Pardubice 2,0.7257,model,1
-2026-09-25,BBL,Syntainics MBC,Jena,match,Syntainics MBC,0.7801,model,1
-2026-09-25,1. Liga,CZ.ACADEMY,Sokol Prazsky,match,CZ.ACADEMY,0.8009,model,0
-2026-09-25,BBL,Hamburg,Chemnitz,hcap,Hamburg +2,0.556,model,1
+2026-09-24,Euroleague,Lyon-Villeurbanne,Maccabi Tel Aviv,match,Maccabi Tel Aviv,0.545,model,0
+2026-09-24,Latvia-Estonian League,Tartu Ulikool,BC Kalev/Cramo,match,Tartu Ulikool,0.5586,model,1
+2026-09-24,LNB,Ancud,Puerto Montt,match,Ancud,0.5602,model,0
+2026-09-24,BBL,Ludwigsburg,Rostock,match,Ludwigsburg,0.572,model,1
+2026-09-24,Euroleague,Baskonia,Olympiacos,total,Over 169,0.6384,model,1
+2026-09-24,Euroleague,Barcelona,Anadolu Efes,match,Barcelona,0.5722,model,1
+2026-09-25,B League,Saga,Hiroshima D.,hcap,Saga -1.5,0.5744,model,0
 2026-09-25,LNB,Dijon,Strasbourg,hcap,Dijon -1.5,0.5612,model,1
+2026-09-25,BBL,Hamburg,Chemnitz,hcap,Hamburg +2,0.556,model,1
+2026-09-25,1. Liga,CZ.ACADEMY,Sokol Prazsky,match,CZ.ACADEMY,0.8009,model,0
+2026-09-25,League Cup,Hapoel Jerusalem,Bnei Herzliya,match,Hapoel Jerusalem,0.6985,model,1
+2026-09-25,B League,Ibaraki Robots,NeoPhoenix,match,NeoPhoenix,0.7121,model,1
+2026-09-25,Basketligan,BC Lulea,Koping Stars,match,BC Lulea,0.7078,model,1
+2026-09-25,Latvia-Estonian League,Valmiera Glass Via,Ventspils,hcap,Valmiera Glass Via -2.5,0.5916,model,1
+2026-09-25,BBL,Syntainics MBC,Jena,match,Syntainics MBC,0.7801,model,1
 2026-09-25,Pro B,Denain-Voltaire,Ada Blois,hcap,Denain-Voltaire +1.5,0.5974,model,1
 2026-09-25,Basketligan,Boras,Nassjo,hcap,Boras +6.5,0.9338,model,1
 2026-09-25,BBL,Phoenix Hagen,Ulm,hcap,Phoenix Hagen -1.5,0.609,model,0
@@ -472,7 +472,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-25,Latvia-Estonian League,Valmiera Glass Via,Ventspils,match,Valmiera Glass Via,0.6701,model,1
 2026-09-25,SLB,Newcastle Eagles,Bristol Flyers,hcap,Newcastle Eagles +2.5,0.6016,model,1
 2026-09-25,VTB United League,Zenit Petersburg,Uralmash Ekaterinburg,match,Zenit Petersburg,0.6611,model,1
-2026-09-25,B League,Saga,Hiroshima D.,hcap,Saga -1.5,0.5744,model,0
+2026-09-25,1. Liga,Pardubice 2,Opava 2,match,Pardubice 2,0.7257,model,1
 2026-09-25,Pro B,Rouen,Vichy,match,Rouen,0.6447,model,0
 2026-09-25,1. Liga,Zlin,Vysoka,total,Over 152.5,0.5821,model,0
 2026-09-25,NB I A,Szolnoki Olaj,OSE Lions,total,Over 168.5,0.5869,model,1
@@ -487,12 +487,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-25,Latvia-Estonian League,Keila Coolbet,Rigas Zelli,total,Over 174,0.6346,model,0
 2026-09-25,Pro A,Giessen,Artland,match,Giessen,0.6531,model,1
 2026-09-25,League Cup,Hapoel Jerusalem,Bnei Herzliya,total,Over 177.25,0.6413,model,0
-2026-09-25,BBL,Trier,Bonn,total,Over 177,0.5771,model,1
 2026-09-25,Basketligan,Boras,Nassjo,total,Over 172.25,0.6534,model,0
 2026-09-25,KBL Cup,Anyang JungKwanJang,Suwon KT,total,Under 163.5,0.6872,model,1
 2026-09-25,Pro B,Denain-Voltaire,Ada Blois,match,Denain-Voltaire,0.572,model,1
 2026-09-25,BBL,Trier,Bonn,match,Bonn,0.5741,model,0
 2026-09-25,B League,Kyoto,Shiga,match,Kyoto,0.5917,model,1
+2026-09-25,BBL,Trier,Bonn,total,Over 177,0.5771,model,1
 2026-09-25,Pro B,La Rochelle,ASA,match,La Rochelle,0.6044,model,1
 2026-09-25,LNB,Dijon,Strasbourg,match,Dijon,0.6191,model,1
 2026-09-25,B League,Saga,Hiroshima D.,match,Saga,0.6277,model,0
@@ -545,18 +545,17 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-26,Extraliga W,Samorin W,Young Angels Kosice W,total,Under 134.5,0.6918,model,0
 2026-09-26,1 Liga,Spojnia Stargard,Bytom,total,Over 164.5,0.6855,model,1
 2026-09-26,Romanian Cup,Municipal Galati,CSM Targu Mures,match,CSM Targu Mures,0.7166,model,1
-2026-09-27,Basketbol Süper Ligi,Trabzonspor,Bursaspor,hcap,Trabzonspor -1.5,0.7378,model,1
-2026-09-27,ACB,Valencia,Forca Lleida,hcap,Valencia +2.5,0.9278,model,0
-2026-09-27,League Cup,Ironi Eilat,Maccabi Ashdod,match,Ironi Eilat,0.7914,model,1
+2026-09-27,BBL,Oldenburg,Hamburg,hcap,Oldenburg +3.5,0.7538,model,1
+2026-09-27,NBL,Adelaide,Cairns Taipans,match,Adelaide,0.7984,model,1
 2026-09-27,SLB,Cheshire Phoenix,Leicester Riders,match,Cheshire Phoenix,0.8132,model,1
 2026-09-27,LFB W,Angers W,Landes W,match,Landes W,0.8511,model,1
 2026-09-27,ACB,Real Madrid,Unicaja,match,Real Madrid,0.8572,model,1
 2026-09-27,NBL,Sydney,Illawarra Hawks,match,Sydney,0.8599,model,1
 2026-09-27,WBL Women,Leiden W,Den Helder W,match,Den Helder W,0.8752,model,1
 2026-09-27,SLB,Sheffield Sharks,Caledonia Gladiators,hcap,Sheffield Sharks +1.5,0.7184,model,1
-2026-09-27,BBL,Oldenburg,Hamburg,hcap,Oldenburg +3.5,0.7538,model,1
-2026-09-27,League Cup,Maccabi Tel Aviv,Ironi Kiryat Ata,hcap,Maccabi Tel Aviv +2.5,0.9188,model,1
-2026-09-27,Latvia-Estonian League,Viimsi,BC Kalev/Cramo,hcap,BC Kalev/Cramo -4.5,0.7605,model,1
+2026-09-27,Basketbol Süper Ligi,Trabzonspor,Bursaspor,hcap,Trabzonspor -1.5,0.7378,model,1
+2026-09-27,Premijer liga,Alkar,Cibona,hcap,Cibona -2.5,0.7558,model,1
+2026-09-27,ACB,Valencia,Forca Lleida,hcap,Valencia +2.5,0.9278,model,0
 2026-09-27,NBL,Adelaide,Cairns Taipans,hcap,Adelaide -1.5,0.7627,model,1
 2026-09-27,KBL Cup,KCC Egis,KoGas,hcap,KCC Egis +1.5,0.767,model,0
 2026-09-27,SB League,Lugano Tigers,BBC Monthey,hcap,Lugano Tigers +3,0.7684,model,1
@@ -566,11 +565,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-27,League Cup,Ironi Eilat,Maccabi Ashdod,hcap,Ironi Eilat +3.5,0.8608,model,1
 2026-09-27,Lega A,Olimpia Milano,Trieste,hcap,Olimpia Milano +4.5,0.8755,model,1
 2026-09-27,NBL,Sydney,Illawarra Hawks,hcap,Sydney +4.5,0.8979,model,1
-2026-09-27,Premijer liga,Alkar,Cibona,hcap,Cibona -2.5,0.7558,model,1
-2026-09-27,ACB,Tenerife,Basket Zaragoza,match,Tenerife,0.7669,model,0
-2026-09-27,NBL,Adelaide,Cairns Taipans,match,Adelaide,0.7984,model,1
-2026-09-27,Basketligan,Sloga Uppsala,Uppsala,match,Uppsala,0.749,model,1
+2026-09-27,League Cup,Maccabi Tel Aviv,Ironi Kiryat Ata,hcap,Maccabi Tel Aviv +2.5,0.9188,model,1
+2026-09-27,Latvia-Estonian League,Viimsi,BC Kalev/Cramo,hcap,BC Kalev/Cramo -4.5,0.7605,model,1
+2026-09-27,League Cup,Ironi Eilat,Maccabi Ashdod,match,Ironi Eilat,0.7914,model,1
+2026-09-27,Superettan,Huddinge,Trelleborg,match,Huddinge,0.7473,model,0
 2026-09-27,Basketbol Süper Ligi,Trabzonspor,Bursaspor,match,Trabzonspor,0.7549,model,1
+2026-09-27,ACB,Tenerife,Basket Zaragoza,match,Tenerife,0.7669,model,0
 2026-09-27,NBL,Plzen,Srsni Pisek,total,Under 176.5,0.6311,model,1
 2026-09-27,Lega A,Olimpia Milano,Trieste,total,Over 168.5,0.6412,model,0
 2026-09-27,SLB,Sheffield Sharks,Caledonia Gladiators,total,Over 167.5,0.6427,model,1
@@ -580,9 +580,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-27,Basketbol Süper Ligi,Trabzonspor,Bursaspor,total,Over 163.5,0.6571,model,0
 2026-09-27,B League,Shinshu,Toyama,total,Under 175,0.6591,model,0
 2026-09-27,Basketligaen,Bears Academy,Bakken Bears,total,Under 171.75,0.6657,model,0
+2026-09-27,ACB,Breogan,Joventut Badalona,total,Over 173.5,0.6768,model,1
 2026-09-27,WASL,Shahrdari Gorgan,Sagesse Beirut,total,Under 173.5,0.672,model,0
-2026-09-27,Superettan,Huddinge,Trelleborg,match,Huddinge,0.7473,model,0
-2026-09-27,KBSL W,Besiktas W,Melikgazi Kayseri W,total,Under 155.25,0.6781,model,1
 2026-09-27,Superliga,Vellaznimi,Sigal Prishtina,total,Under 157.5,0.6848,model,1
 2026-09-27,Serie A2,Libertas Livorno,Pistoia,total,Over 156.25,0.6862,model,0
 2026-09-27,ZBL W,KP Brno W,Hradec Kralove W,total,Over 148.25,0.6891,model,0
@@ -591,11 +590,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-27,SLB,Sheffield Sharks,Caledonia Gladiators,match,Sheffield Sharks,0.7277,model,1
 2026-09-27,WASL,AlUla,Al Arabi,match,AlUla,0.7364,model,1
 2026-09-27,1 Liga,LKS Lodz,GKS Tychy,match,LKS Lodz,0.7425,model,1
-2026-09-27,ACB,Breogan,Joventut Badalona,total,Over 173.5,0.6768,model,1
 2026-09-27,Superliga,Vellaznimi,Sigal Prishtina,match,Vellaznimi,0.7431,model,0
+2026-09-27,Basketligan,Sloga Uppsala,Uppsala,match,Uppsala,0.749,model,1
+2026-09-27,KBSL W,Besiktas W,Melikgazi Kayseri W,total,Under 155.25,0.6781,model,1
+2026-09-28,WBL Women,Maccabi Haifa W,Maccabi Karmiel W,match,Maccabi Haifa W,0.6408,model,1
 2026-09-28,WBL Women,Maccabi Haifa W,Maccabi Karmiel W,hcap,Maccabi Haifa W -3.5,0.5605,model,1
 2026-09-28,WBL Women,Maccabi Ramat Gan W,Hapoel Jerusalem W,match,Maccabi Ramat Gan W,0.8667,model,0
-2026-09-28,WBL Women,Maccabi Haifa W,Maccabi Karmiel W,match,Maccabi Haifa W,0.6408,model,1
 2026-09-28,WASL,Kuwait SC,Al-Riyadi,match,Al-Riyadi,0.507,model,1
 2026-09-28,Latvia-Estonian League,Latvijas Universitate,Ventspils,total,Over 177.25,0.665,model,1
 2026-09-28,WASL,Kuwait SC,Al-Riyadi,total,Under 180.5,0.582,model,1
@@ -612,8 +612,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-29,Korisliiga,Kataja,Helsinki Seagulls,hcap,Kataja -2.5,0.5821,model,1
 2026-09-29,Euroleague,Paris,Partizan Mozzart Bet,hcap,Partizan Mozzart Bet +1.5,0.6096,model,1
 2026-09-29,WASL,Sagesse Beirut,AlUla,hcap,AlUla +3.5,0.6496,model,0
-2026-09-29,Euroleague,Valencia,Baskonia,hcap,Valencia +2.5,0.8606,model,1
 2026-09-29,Euroleague,Crvena Zvezda Meridianbet,Hapoel Tel Aviv,hcap,Crvena Zvezda Meridianbet -1.5,0.6702,model,0
+2026-09-29,Euroleague,Fenerbahce,Bayern,match,Fenerbahce,0.7299,model,1
 2026-09-29,Basketligan,Jamtland,BC Lulea,hcap,Jamtland +2.5,0.6931,model,1
 2026-09-29,League Cup,Hapoel HaEmek,Maccabi Rishon,hcap,Hapoel HaEmek +3.5,0.7081,model,1
 2026-09-29,Basketligan,Umea,Sodertalje,hcap,Sodertalje -2.5,0.718,model,1
@@ -621,14 +621,14 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-29,Euroleague,Olimpia Milano,Virtus Bologna,hcap,Olimpia Milano +3.5,0.8039,model,1
 2026-09-29,Eurocup,Hapoel Jerusalem,Rostock,hcap,Hapoel Jerusalem +2.5,0.8237,model,1
 2026-09-29,Euroleague,Fenerbahce,Bayern,hcap,Fenerbahce +4.5,0.8304,model,1
-2026-09-29,Euroleague,Dubai,Barcelona,match,Dubai,0.6927,model,1
+2026-09-29,Euroleague,Valencia,Baskonia,hcap,Valencia +2.5,0.8606,model,1
 2026-09-29,Eurocup,Venezia,Frankfurt,hcap,Venezia +4.5,0.8623,model,1
 2026-09-29,Euroleague,Dubai,Barcelona,hcap,Dubai -1.5,0.6651,model,1
-2026-09-29,Euroleague,Olimpia Milano,Virtus Bologna,match,Olimpia Milano,0.6904,model,1
-2026-09-29,Euroleague,Fenerbahce,Bayern,match,Fenerbahce,0.7299,model,1
-2026-09-29,Euroleague,Crvena Zvezda Meridianbet,Hapoel Tel Aviv,match,Crvena Zvezda Meridianbet,0.6824,model,0
-2026-09-29,Euroleague,Paris,Partizan Mozzart Bet,total,Under 175,0.564,model,1
+2026-09-29,Euroleague,Dubai,Barcelona,match,Dubai,0.6927,model,1
+2026-09-29,Basketligan,Nassjo,Norrkoping,match,Norrkoping,0.6419,model,1
 2026-09-29,Premier League W,KR Reykjavik W,Stjarnan W,match,KR Reykjavik W,0.6897,model,1
+2026-09-29,Euroleague,Paris,Partizan Mozzart Bet,total,Under 175,0.564,model,1
+2026-09-29,Euroleague,Olimpia Milano,Virtus Bologna,match,Olimpia Milano,0.6904,model,1
 2026-09-29,ENBL,Dubrava,CIU,total,Under 163.5,0.5689,model,0
 2026-09-29,Korisliiga,KTP Kotka Basket,Bisons Loimaa,total,Over 165.5,0.5727,model,0
 2026-09-29,Euroleague,Anadolu Efes,Real Madrid,total,Over 172.5,0.5731,model,1
@@ -640,9 +640,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-29,Latvia-Estonian League,Valmiera Glass Via,Keila Coolbet,total,Over 176,0.6324,model,0
 2026-09-29,Korisliiga,Kataja,Helsinki Seagulls,total,Under 164,0.6198,model,0
 2026-09-29,WASL,Al Arabi,Shahrdari Gorgan,total,Under 174.5,0.655,model,1
+2026-09-29,Euroleague,Crvena Zvezda Meridianbet,Hapoel Tel Aviv,match,Crvena Zvezda Meridianbet,0.6824,model,0
 2026-09-29,Euroleague,Olimpia Milano,Virtus Bologna,total,Over 162.5,0.6424,model,1
 2026-09-29,Korisliiga,Kataja,Helsinki Seagulls,match,Kataja,0.6512,model,1
-2026-09-29,Basketligan,Nassjo,Norrkoping,match,Norrkoping,0.6419,model,1
 2026-09-29,Eurocup,Tofas,Chemnitz,match,Tofas,0.5937,model,1
 2026-09-29,Eurocup,Neptunas,Trento,match,Trento,0.568,model,1
 2026-09-29,Basketligan,Jamtland,BC Lulea,match,Jamtland,0.6606,model,1
@@ -650,18 +650,17 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-29,Premier League W,KR Reykjavik W,Stjarnan W,total,Over 153,0.7132,model,1
 2026-09-29,Basketligan,Umea,Sodertalje,total,Over 162.5,0.6708,model,0
 2026-09-29,League Cup,Hapoel HaEmek,Maccabi Rishon,match,Hapoel HaEmek,0.5621,model,1
-2026-09-30,Euroleague,Panathinaikos,Lyon-Villeurbanne,hcap,Panathinaikos +6.5,0.9259,model,1
+2026-09-30,Eurocup,Siauliai,London Lions,match,London Lions,0.7179,model,0
+2026-09-30,Eurocup,Tenerife,Turk Telekom,hcap,Tenerife +1.5,0.5927,model,1
 2026-09-30,Eurocup,PAOK,Manresa,match,PAOK,0.7478,model,1
 2026-09-30,Extraliga,BKM Lucenec,Slovan Bratislava,match,Slovan Bratislava,0.7486,model,1
 2026-09-30,VTB United League,Saratov,Uralmash Ekaterinburg,match,Uralmash Ekaterinburg,0.7721,model,1
 2026-09-30,SB League,Neuchatel,Lugano Tigers,match,Neuchatel,0.8249,model,1
 2026-09-30,Eurocup,San Pablo Burgos,Cedevita Olimpija,hcap,San Pablo Burgos +0.5,0.5642,model,1
 2026-09-30,NBL,Decin,Brno,hcap,Decin -2,0.5758,model,1
-2026-09-30,Eurocup,Siauliai,London Lions,match,London Lions,0.7179,model,0
 2026-09-30,NBL,Usti n. Labem,Opava,hcap,Usti n. Labem -2.5,0.5883,model,1
-2026-09-30,Eurocup,Tenerife,Turk Telekom,hcap,Tenerife +1.5,0.5927,model,1
-2026-09-30,SB League,Neuchatel,Lugano Tigers,hcap,Neuchatel +4.5,0.857,model,1
-2026-09-30,Eurocup,Rigas Zelli,Tortona,hcap,Rigas Zelli +2.5,0.651,model,1
+2026-09-30,NBL,NH Ostrava,Hradec Kralove,hcap,NH Ostrava +3.5,0.6128,model,1
+2026-09-30,Euroleague,Panathinaikos,Lyon-Villeurbanne,hcap,Panathinaikos +6.5,0.9259,model,1
 2026-09-30,NBL,Srsni Pisek,Pardubice,hcap,Pardubice +1.5,0.6524,model,1
 2026-09-30,ENBL,Bristol Flyers,Tindastoll,hcap,Tindastoll -1.5,0.6563,model,1
 2026-09-30,SB League,SAM Massagno,Lausanne Basket,hcap,Lausanne Basket +2.5,0.6587,model,0
@@ -670,69 +669,71 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-09-30,Eurocup,Siauliai,London Lions,hcap,London Lions -0.5,0.7345,model,0
 2026-09-30,NBL,New Zealand Breakers,Cairns Taipans,hcap,New Zealand Breakers +2.5,0.7865,model,1
 2026-09-30,Eurocup,PAOK,Manresa,hcap,PAOK +4.5,0.8353,model,1
+2026-09-30,SB League,Neuchatel,Lugano Tigers,hcap,Neuchatel +4.5,0.857,model,1
 2026-09-30,NBL,New Zealand Breakers,Cairns Taipans,match,New Zealand Breakers,0.7157,model,1
-2026-09-30,NBL,NH Ostrava,Hradec Kralove,hcap,NH Ostrava +3.5,0.6128,model,1
+2026-09-30,Eurocup,Rigas Zelli,Tortona,hcap,Rigas Zelli +2.5,0.651,model,1
 2026-09-30,Eurocup,Slask Wroclaw,Buducnost,match,Buducnost,0.7097,model,1
-2026-09-30,Euroleague,Maccabi Tel Aviv,Besiktas,total,Under 174.5,0.681,model,0
+2026-09-30,FIBA Europe Cup,Dinamo Bucharest,Peja,total,Under 170.75,0.6343,model,0
 2026-09-30,NBL,Usti n. Labem,Opava,match,Usti n. Labem,0.7034,model,1
-2026-09-30,Extraliga,Iskra Svit,Kosice Wolves,match,Iskra Svit,0.7096,model,0
 2026-09-30,Eurocup,Tenerife,Turk Telekom,total,Under 170.5,0.5995,model,1
 2026-09-30,Eurocup,Lietkabelis,KK Bosna,total,Under 166.5,0.6061,model,1
 2026-09-30,WASL,Al-Riyadi,Al Ittihad,total,Under 181.5,0.612,model,1
 2026-09-30,Premijer liga,Zabok,Cibona,total,Under 159,0.622,model,0
 2026-09-30,ENBL,Bristol Flyers,Tindastoll,total,Over 171.5,0.6228,model,0
-2026-09-30,VTB United League,Saratov,Uralmash Ekaterinburg,total,Under 160.5,0.6282,model,1
 2026-09-30,ENBL,Fyllingen,Spartak Pleven,total,Over 168.25,0.6306,model,0
 2026-09-30,Extraliga,Spisski Rytieri,BC Komarno,total,Under 167.5,0.6431,model,1
 2026-09-30,Romanian Cup,CSM Targu Mures,Municipal Galati,total,Over 168.5,0.6494,model,1
 2026-09-30,NBL,Sydney,Brisbane Bullets,total,Under 193.5,0.6535,model,1
-2026-09-30,FIBA Europe Cup,Dinamo Bucharest,Peja,total,Under 170.75,0.6343,model,0
-2026-09-30,Eurocup,Slask Wroclaw,Buducnost,total,Over 168.25,0.6771,model,1
 2026-09-30,NBL,Srsni Pisek,Pardubice,total,Under 172.5,0.6706,model,0
+2026-09-30,VTB United League,Saratov,Uralmash Ekaterinburg,total,Under 160.5,0.6282,model,1
+2026-09-30,Euroleague,Maccabi Tel Aviv,Besiktas,total,Under 174.5,0.681,model,0
+2026-09-30,Eurocup,Slask Wroclaw,Buducnost,total,Over 168.25,0.6771,model,1
+2026-09-30,NBL,Decin,Brno,match,Decin,0.6961,model,1
 2026-09-30,ENBL,Bristol Flyers,Tindastoll,match,Tindastoll,0.6926,model,1
 2026-09-30,FIBA Europe Cup,BC Prievidza,Samobor,match,BC Prievidza,0.6823,model,1
 2026-09-30,Euroleague,Maccabi Tel Aviv,Besiktas,match,Maccabi Tel Aviv,0.6773,model,0
-2026-09-30,NBL,Decin,Brno,match,Decin,0.6961,model,1
+2026-09-30,Extraliga,Iskra Svit,Kosice Wolves,match,Iskra Svit,0.7096,model,0
 2026-09-30,Premier League W,Valur W,Njardvik W,match,Njardvik W,0.6295,model,0
 2026-09-30,NBL,Srsni Pisek,Pardubice,match,Pardubice,0.6241,model,1
 2026-09-30,Eurocup,San Pablo Burgos,Cedevita Olimpija,total,Over 170.5,0.7052,model,0
 2026-09-30,Romanian Cup,Petrolul Ploiesti,SCM Timisoara,total,Over 154.5,0.7042,model,1
 2026-09-30,Extraliga,Spisski Rytieri,BC Komarno,match,Spisski Rytieri,0.6514,model,1
-2026-10-01,Euroleague,Virtus Bologna,Olympiacos,hcap,Olympiacos -4.5,0.7288,model,0
 2026-10-01,Euroleague,Crvena Zvezda Meridianbet,Anadolu Efes,match,Crvena Zvezda Meridianbet,0.6062,model,1
+2026-10-01,Euroleague,Hapoel Tel Aviv,Real Madrid,hcap,Real Madrid +1.5,0.673,model,0
 2026-10-01,BBL,Jena,Vechta,hcap,Vechta -2.5,0.6518,model,0
 2026-10-01,WASL,Shahrdari Gorgan,AlUla,hcap,AlUla +2.5,0.6298,model,1
+2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,hcap,Tasmania JackJumpers +3.5,0.58,model,1
 2026-10-01,Euroleague,Paris,Zalgiris Kaunas,hcap,Paris +3.5,0.5524,model,1
 2026-10-01,Euroleague,Crvena Zvezda Meridianbet,Anadolu Efes,hcap,Crvena Zvezda Meridianbet -1.5,0.511,model,1
 2026-10-01,Euroleague,Virtus Bologna,Olympiacos,match,Olympiacos,0.7624,model,0
 2026-10-01,BBL,Jena,Vechta,match,Vechta,0.7083,model,0
 2026-10-01,WASL,Shahrdari Gorgan,AlUla,match,AlUla,0.6871,model,1
-2026-10-01,Euroleague,Hapoel Tel Aviv,Real Madrid,hcap,Real Madrid +1.5,0.673,model,0
-2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,hcap,Tasmania JackJumpers +3.5,0.58,model,1
-2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,match,Melbourne United,0.539,model,0
-2026-10-01,EuroCup Women,Chomutov W,Chartres W,match,Chartres W,0.5626,model,1
-2026-10-01,Euroleague,Virtus Bologna,Olympiacos,total,Over 168.5,0.5123,model,1
-2026-10-01,EuroCup Women,Ferrol W,Beroe W,total,Under 145.5,0.5401,model,1
-2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,total,Under 183,0.5535,model,1
-2026-10-01,Euroleague,Hapoel Tel Aviv,Real Madrid,total,Under 175.5,0.573,model,0
+2026-10-01,Euroleague,Virtus Bologna,Olympiacos,hcap,Olympiacos -4.5,0.7288,model,0
 2026-10-01,Euroleague,Hapoel Tel Aviv,Real Madrid,match,Real Madrid,0.5946,model,0
-2026-10-01,Euroleague,Paris,Zalgiris Kaunas,total,Under 178.5,0.5964,model,1
-2026-10-01,WASL,Al Arabi,Sagesse Beirut,total,Under 183,0.637,model,1
-2026-10-01,Euroleague,Crvena Zvezda Meridianbet,Anadolu Efes,total,Over 167.5,0.6593,model,0
+2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,match,Melbourne United,0.539,model,0
 2026-10-01,EuroCup Women,Chomutov W,Chartres W,total,Over 142.5,0.6636,model,0
+2026-10-01,Euroleague,Crvena Zvezda Meridianbet,Anadolu Efes,total,Over 167.5,0.6593,model,0
+2026-10-01,WASL,Al Arabi,Sagesse Beirut,total,Under 183,0.637,model,1
+2026-10-01,Euroleague,Paris,Zalgiris Kaunas,total,Under 178.5,0.5964,model,1
 2026-10-01,BBL,Jena,Vechta,total,Over 169,0.5952,model,0
-2026-10-02,BNXT League,Kortrijk,Donar Groningen,match,Kortrijk,0.7217,model,0
-2026-10-02,Superleague,MZT Skopje,MKK Kumanovo,match,MZT Skopje,0.726,model,1
-2026-10-02,Energa Basket Liga,Czarni Slupsk,Legia,match,Legia,0.7466,model,1
-2026-10-02,BNXT League,Rotterdam,Leiden,match,Leiden,0.7543,model,1
-2026-10-02,SLB,Newcastle Eagles,Caledonia Gladiators,match,Newcastle Eagles,0.7832,model,1
-2026-10-02,Pro B,Nantes,Quimper,match,Nantes,0.8332,model,1
-2026-10-02,Pro B,Hyeres-Toulon,La Rochelle,hcap,Hyeres-Toulon +1.5,0.6775,model,1
+2026-10-01,Euroleague,Hapoel Tel Aviv,Real Madrid,total,Under 175.5,0.573,model,0
+2026-10-01,NBL,Tasmania JackJumpers,Melbourne United,total,Under 183,0.5535,model,1
+2026-10-01,EuroCup Women,Ferrol W,Beroe W,total,Under 145.5,0.5401,model,1
+2026-10-01,Euroleague,Virtus Bologna,Olympiacos,total,Over 168.5,0.5123,model,1
+2026-10-01,EuroCup Women,Chomutov W,Chartres W,match,Chartres W,0.5626,model,1
 2026-10-02,Basketligan,Uppsala,Hogsbo,hcap,Uppsala -2,0.6801,model,1
+2026-10-02,Pro B,Hyeres-Toulon,La Rochelle,hcap,Hyeres-Toulon +1.5,0.6775,model,1
+2026-10-02,Pro B,Nantes,Quimper,match,Nantes,0.8332,model,1
+2026-10-02,Korisliiga,Helsinki Seagulls,Lahti Basketball,match,Helsinki Seagulls,0.7153,model,1
+2026-10-02,BNXT League,Rotterdam,Leiden,match,Leiden,0.7543,model,1
+2026-10-02,Energa Basket Liga,Czarni Slupsk,Legia,match,Legia,0.7466,model,1
+2026-10-02,Superleague,MZT Skopje,MKK Kumanovo,match,MZT Skopje,0.726,model,1
 2026-10-02,B League,Chiba,Alvark,hcap,Chiba +4,0.6876,model,0
+2026-10-02,SLB,Newcastle Eagles,Caledonia Gladiators,match,Newcastle Eagles,0.7832,model,1
 2026-10-02,BNXT League,Kortrijk,Donar Groningen,hcap,Kortrijk -2.5,0.691,model,0
-2026-10-02,Euroleague,Lyon-Villeurbanne,Valencia,hcap,Valencia +1.5,0.7215,model,1
+2026-10-02,Euroleague,Besiktas,Barcelona,hcap,Besiktas +4.5,0.7512,model,0
 2026-10-02,Energa Basket Liga,Czarni Slupsk,Legia,hcap,Legia -1.5,0.7155,model,1
+2026-10-02,Euroleague,Lyon-Villeurbanne,Valencia,hcap,Valencia +1.5,0.7215,model,1
 2026-10-02,BNXT League,Rotterdam,Leiden,hcap,Leiden -1.5,0.7367,model,1
 2026-10-02,Pro B,St. Chamond,Caen,hcap,St. Chamond +2.5,0.7477,model,0
 2026-10-02,Basketligaen,Svendborg,Vejen,hcap,Svendborg -4.5,0.7607,model,1
@@ -741,10 +742,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-02,BNXT League,Limburg,Mechelen,hcap,Limburg +2.5,0.8764,model,0
 2026-10-02,Premijer liga,Split,Kvarner,hcap,Split +6.5,0.9228,model,1
 2026-10-02,Pro B,Nantes,Quimper,hcap,Nantes +4.5,0.9234,model,1
-2026-10-02,Korisliiga,Helsinki Seagulls,Lahti Basketball,match,Helsinki Seagulls,0.7153,model,1
 2026-10-02,NBL,Perth,South East Melbourne,hcap,Perth +3.5,0.7009,model,1
-2026-10-02,Euroleague,Besiktas,Barcelona,hcap,Besiktas +4.5,0.7512,model,0
 2026-10-02,Pro A,Nurnberger,Koblenz,match,Nurnberger,0.7148,model,1
+2026-10-02,BNXT League,Kortrijk,Donar Groningen,match,Kortrijk,0.7217,model,0
 2026-10-02,Basketligan,Uppsala,Hogsbo,match,Uppsala,0.7022,model,1
 2026-10-02,Basketligan,Koping Stars,Boras,match,Boras,0.7051,model,1
 2026-10-02,Pro A,Artland,Gottingen,total,Under 174,0.5951,model,1
@@ -757,43 +757,43 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-02,B League,Chiba,Alvark,total,Over 163,0.6464,model,1
 2026-10-02,Superleague,Batumi,Kutaisi,total,Over 165.5,0.6467,model,0
 2026-10-02,Primera FEB,Tizona Burgos,Albacete,total,Under 168.5,0.6493,model,0
-2026-10-02,Basketligan,Koping Stars,Boras,total,Over 178,0.699,model,0
-2026-10-02,1. Liga,MS Academy,Brno U23,total,Over 162.5,0.6712,model,0
-2026-10-02,Pro B,St. Chamond,Caen,match,St. Chamond,0.6815,model,0
-2026-10-02,Tauihi Women,Mid-North Whai W,Southern Hoiho W,match,Mid-North Whai W,0.6765,model,0
-2026-10-02,Pro B,Hyeres-Toulon,La Rochelle,match,Hyeres-Toulon,0.6496,model,1
-2026-10-02,Euroleague,Lyon-Villeurbanne,Valencia,match,Valencia,0.6335,model,1
 2026-10-02,Euroleague,Fenerbahce,Dubai,match,Fenerbahce,0.6252,model,1
+2026-10-02,1. Liga,MS Academy,Brno U23,total,Over 162.5,0.6712,model,0
 2026-10-02,NBL,Illawarra Hawks,Adelaide,total,Over 186,0.6697,model,1
+2026-10-02,Tauihi Women,Mid-North Whai W,Southern Hoiho W,match,Mid-North Whai W,0.6765,model,0
+2026-10-02,Euroleague,Lyon-Villeurbanne,Valencia,match,Valencia,0.6335,model,1
+2026-10-02,Pro B,St. Chamond,Caen,match,St. Chamond,0.6815,model,0
+2026-10-02,Pro B,Hyeres-Toulon,La Rochelle,match,Hyeres-Toulon,0.6496,model,1
+2026-10-02,Basketligan,Koping Stars,Boras,total,Over 178,0.699,model,0
 2026-10-02,Top Division Women,Namur W,Lummen W,total,Under 141.5,0.6882,model,0
 2026-10-02,1. Liga,Opava 2,Basketbal Olomouc,total,Over 147.5,0.6789,model,1
-2026-10-02,Pro A,Bayreuth,PS Karlsruhe,match,Bayreuth,0.6169,model,0
 2026-10-02,Euroleague,Lyon-Villeurbanne,Valencia,total,Over 167.5,0.6758,model,1
-2026-10-03,SB League,Lausanne Basket,BBC Monthey,hcap,Lausanne Basket -2.5,0.9025,blend,1
+2026-10-02,Pro A,Bayreuth,PS Karlsruhe,match,Bayreuth,0.6169,model,0
+2026-10-03,Latvia-Estonian League,BC Kalev/Cramo,Parnu,hcap,BC Kalev/Cramo +1.5,0.7139,blend,1
 2026-10-03,NB I A,NKA Pecs,Szolnoki Olaj,hcap,Szolnoki Olaj -1.5,0.6874,blend,1
 2026-10-03,LPB,Benfica,Sporting CP,hcap,Benfica -2.5,0.6895,blend,1
 2026-10-03,Primera FEB,Zamora,Estudiantes,hcap,Estudiantes +1.5,0.6915,blend,1
 2026-10-03,Korisliiga,Pyrinto Tampere,Salon Vilpas,hcap,Salon Vilpas -1.5,0.7094,blend,1
 2026-10-03,LNB,Limoges,Saint Quentin,hcap,Limoges -2.5,0.7218,blend,1
-2026-10-03,Liga Nova KBM,Tajfun Sentjur,Sencur,hcap,Sencur +2.5,0.7341,blend,1
-2026-10-03,NBL,Melbourne United,Cairns Taipans,hcap,Melbourne United +2.5,0.7609,blend,0
-2026-10-03,ABA League,Cedevita Olimpija,Cibona,hcap,Cedevita Olimpija +2.5,0.6844,blend,1
-2026-10-03,Basket League,AEK Athens,Maroussi,hcap,AEK Athens +1.5,0.7684,blend,1
-2026-10-03,LKL,Neptunas,Nevezis,hcap,Neptunas +4.5,0.7725,blend,1
-2026-10-03,ACB,Joventut Badalona,MoraBanc Andorra,hcap,Joventut Badalona +3.5,0.7929,blend,0
 2026-10-03,B League,Gunma,Ibaraki Robots,hcap,Gunma +3.5,0.8088,blend,1
 2026-10-03,Basket League,AS Karditsas,Aris,hcap,Aris +2.5,0.7483,blend,0
+2026-10-03,NBL,Melbourne United,Cairns Taipans,hcap,Melbourne United +2.5,0.7609,blend,0
+2026-10-03,Basket League,AEK Athens,Maroussi,hcap,AEK Athens +1.5,0.7684,blend,1
+2026-10-03,LKL,Neptunas,Nevezis,hcap,Neptunas +4.5,0.7725,blend,1
+2026-10-03,ABA League,Cedevita Olimpija,Cibona,hcap,Cedevita Olimpija +2.5,0.6844,blend,1
+2026-10-03,SB League,Lausanne Basket,BBC Monthey,hcap,Lausanne Basket -2.5,0.9025,blend,1
+2026-10-03,Liga Nova KBM,Tajfun Sentjur,Sencur,hcap,Sencur +2.5,0.7341,blend,1
 2026-10-03,Liga Nova KBM,Polzela,Rogaska,hcap,Polzela +2.5,0.6817,blend,1
-2026-10-03,Latvia-Estonian League,BC Kalev/Cramo,Parnu,hcap,BC Kalev/Cramo +1.5,0.7139,blend,1
+2026-10-03,ACB,Joventut Badalona,MoraBanc Andorra,hcap,Joventut Badalona +3.5,0.7929,blend,0
 2026-10-03,Superettan,Malbas,Ockelbo,match,Malbas,0.7909,blend,0
 2026-10-03,KBSL W,CBK Mersin W,Ormanspor W,match,CBK Mersin W,0.8162,blend,1
 2026-10-03,B League,Shiga,Ryukyu,match,Ryukyu,0.721,blend,1
 2026-10-03,Super Cup,Balkan,Cherno More,match,Balkan,0.7228,blend,1
+2026-10-03,Basketbol Süper Ligi,Bursaspor,Turk Telekom,match,Turk Telekom,0.7203,blend,1
 2026-10-03,Latvia-Estonian League,BC Kalev/Cramo,Parnu,match,BC Kalev/Cramo,0.7339,blend,1
-2026-10-03,ABA League,Igokea,Slovan Bratislava,match,Igokea,0.7488,blend,1
 2026-10-03,NKL,Kauno Atletas,Jurbarkas,match,Jurbarkas,0.7492,blend,1
 2026-10-03,LNB,Limoges,Saint Quentin,match,Limoges,0.755,blend,1
-2026-10-03,Basketbol Süper Ligi,Bursaspor,Turk Telekom,match,Turk Telekom,0.7203,blend,1
+2026-10-03,ABA League,Igokea,Slovan Bratislava,match,Igokea,0.7488,blend,1
 2026-10-03,LFB W,Landes W,ESB Villeneuve W,match,Landes W,0.7614,blend,1
 2026-10-03,Basket League,AS Karditsas,Aris,match,Aris,0.7625,blend,0
 2026-10-03,Basket League,AEK Athens,Maroussi,match,AEK Athens,0.776,blend,1
@@ -801,47 +801,47 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-03,LPB,Benfica,Sporting CP,match,Benfica,0.7817,blend,1
 2026-10-03,NBL,Melbourne United,Cairns Taipans,match,Melbourne United,0.7875,blend,0
 2026-10-03,ABA League,Cedevita Olimpija,Cibona,match,Cedevita Olimpija,0.7596,blend,1
+2026-10-04,Pro A,Gottingen,Wolmirstedt,hcap,Gottingen -1.5,0.6923,blend,0
 2026-10-04,B League,Altiri Chiba,Brave Thunders,hcap,Altiri Chiba -1.5,0.6657,blend,0
 2026-10-04,B League,Shiga,Ryukyu,hcap,Ryukyu -3.5,0.67,blend,0
 2026-10-04,NBL,Usti n. Labem,Brno,hcap,Usti n. Labem +3.5,0.6771,blend,1
 2026-10-04,Primera FEB,Gipuzkoa,Ourense,hcap,Gipuzkoa +2.5,0.6883,blend,0
-2026-10-04,Pro A,Gottingen,Wolmirstedt,hcap,Gottingen -1.5,0.6923,blend,0
 2026-10-04,Energa Basket Liga,GTK Gliwice,Dabrowa Gornicza,hcap,Dabrowa Gornicza +2.5,0.6938,blend,1
-2026-10-04,ACB,Obradoiro CAB,Real Madrid,hcap,Real Madrid +1.5,0.7536,blend,1
+2026-10-04,BBL,Bayern,Oldenburg,hcap,Bayern +3.5,0.7881,blend,1
 2026-10-04,Liga A,Gimnasia,La Union,hcap,Gimnasia +1.5,0.7211,blend,1
 2026-10-04,B League,Saga,NeoPhoenix,hcap,NeoPhoenix +2.5,0.7404,blend,1
+2026-10-04,ACB,Obradoiro CAB,Real Madrid,hcap,Real Madrid +1.5,0.7536,blend,1
 2026-10-04,ACB,Baskonia,Basquet Girona,hcap,Baskonia +4.5,0.7605,blend,1
 2026-10-04,B League,Gunma,Ibaraki Robots,hcap,Gunma +1.5,0.7753,blend,1
-2026-10-04,BBL,Bayern,Oldenburg,hcap,Bayern +3.5,0.7881,blend,1
 2026-10-04,KBL,Suwon KT,Seoul Thunders,hcap,Suwon KT +4.5,0.6553,blend,0
 2026-10-04,B League,Osaka,SeaHorses Mikawa,hcap,SeaHorses Mikawa -1.5,0.7026,blend,1
 2026-10-04,VTB United League,Samara,Dynamo Vladivostok,hcap,Dynamo Vladivostok -1.5,0.6536,blend,1
-2026-10-04,Primera FEB,Gipuzkoa,Ourense,match,Gipuzkoa,0.6908,blend,0
+2026-10-04,First League,BKK Radnicki,Kolubara,match,BKK Radnicki,0.7359,blend,0
 2026-10-04,B League,Gunma,Ibaraki Robots,match,Gunma,0.7799,blend,1
 2026-10-04,B League,Toyama,Utsunomiya Brex,match,Utsunomiya Brex,0.688,blend,1
+2026-10-04,Primera FEB,Gipuzkoa,Ourense,match,Gipuzkoa,0.6908,blend,0
 2026-10-04,Superliga,Peja,Vellaznimi,match,Peja,0.6946,blend,0
-2026-10-04,B League,Altiri Chiba,Brave Thunders,match,Altiri Chiba,0.6984,blend,0
+2026-10-04,Pro A,Giessen,Bochum,match,Giessen,0.8111,blend,1
 2026-10-04,B League,Shiga,Ryukyu,match,Ryukyu,0.7118,blend,0
 2026-10-04,LFB Women,Sporting CP W,Benfica W,match,Benfica W,0.719,blend,1
-2026-10-04,Pro A,Giessen,Bochum,match,Giessen,0.8111,blend,1
-2026-10-04,Liga A,Gimnasia,La Union,match,Gimnasia,0.7253,blend,1
+2026-10-04,B League,Altiri Chiba,Brave Thunders,match,Altiri Chiba,0.6984,blend,0
+2026-10-04,Pro A,Gottingen,Wolmirstedt,match,Gottingen,0.7258,blend,0
 2026-10-04,Pro A,PS Karlsruhe,Crailsheim Merlins,match,Crailsheim Merlins,0.7304,blend,1
 2026-10-04,NBL,Usti n. Labem,Brno,match,Usti n. Labem,0.7307,blend,1
 2026-10-04,B League,Osaka,SeaHorses Mikawa,match,SeaHorses Mikawa,0.7328,blend,1
-2026-10-04,First League,BKK Radnicki,Kolubara,match,BKK Radnicki,0.7359,blend,0
 2026-10-04,B League,Saga,NeoPhoenix,match,NeoPhoenix,0.739,blend,1
 2026-10-04,Premijer liga,Samobor,Alkar,match,Samobor,0.7678,blend,0
-2026-10-04,Pro A,Gottingen,Wolmirstedt,match,Gottingen,0.7258,blend,0
-2026-10-05,KBL,KoGas,Anyang JungKwanJang,hcap,Anyang JungKwanJang +1.5,0.6466,blend,1
-2026-10-05,BBL,Vechta,Basketball Braunschweig,hcap,Vechta -2.5,0.6756,blend,0
-2026-10-05,Lega A,Verona,Olimpia Milano,hcap,Olimpia Milano +2.5,0.7361,blend,0
-2026-10-05,Basketbol Süper Ligi,Besiktas,Trabzonspor,hcap,Besiktas +1.5,0.6338,blend,1
-2026-10-05,Energa Basket Liga,Anwil Wloclawek,Gornik Walbrzych,hcap,Anwil Wloclawek -1.5,0.7338,blend,0
-2026-10-05,Lega A,Cantu,Udine,hcap,Cantu +1.5,0.5288,blend,1
+2026-10-04,Liga A,Gimnasia,La Union,match,Gimnasia,0.7253,blend,1
 2026-10-05,ABA League,Zadar,Studentski Centar,hcap,Zadar +1.5,0.6158,blend,1
+2026-10-05,Lega A,Verona,Olimpia Milano,hcap,Olimpia Milano +2.5,0.7361,blend,0
+2026-10-05,Energa Basket Liga,Anwil Wloclawek,Gornik Walbrzych,hcap,Anwil Wloclawek -1.5,0.7338,blend,0
+2026-10-05,BBL,Vechta,Basketball Braunschweig,hcap,Vechta -2.5,0.6756,blend,0
+2026-10-05,KBL,KoGas,Anyang JungKwanJang,hcap,Anyang JungKwanJang +1.5,0.6466,blend,1
+2026-10-05,Lega A,Cantu,Udine,hcap,Cantu +1.5,0.5288,blend,1
+2026-10-05,Basketbol Süper Ligi,Besiktas,Trabzonspor,hcap,Besiktas +1.5,0.6338,blend,1
 2026-10-05,Lega A,Verona,Olimpia Milano,match,Olimpia Milano,0.7604,blend,0
-2026-10-05,Lega A,Cantu,Udine,match,Cantu,0.5577,blend,0
 2026-10-05,BBL,Vechta,Basketball Braunschweig,match,Vechta,0.7037,blend,0
+2026-10-05,Lega A,Cantu,Udine,match,Cantu,0.5577,blend,0
 2026-10-05,LFB Women,Gdessa Barreiro W,Quinta Dos Lombos W,match,Quinta Dos Lombos W,0.684,blend,1
 2026-10-05,Basketbol Süper Ligi,Besiktas,Trabzonspor,match,Besiktas,0.6651,blend,1
 2026-10-05,KBL,KoGas,Anyang JungKwanJang,match,Anyang JungKwanJang,0.6341,blend,1
@@ -849,29 +849,29 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-05,Energa Basket Liga,Anwil Wloclawek,Gornik Walbrzych,match,Anwil Wloclawek,0.7611,blend,1
 2026-10-06,French Cup,Poitiers,Orleans,hcap,Poitiers +1.5,0.557,blend,1
 2026-10-06,Korisliiga,UU-Korihait Uusikaupunki,Helsinki Seagulls,hcap,UU-Korihait Uusikaupunki +4.5,0.5645,blend,1
-2026-10-06,Champions League,Strasbourg,Legia,hcap,Strasbourg +1.5,0.5907,blend,1
 2026-10-06,Champions League,Hapoel Holon,Cholet,hcap,Cholet -1.5,0.5925,blend,1
 2026-10-06,Eurocup,Frankfurt,Siauliai,hcap,Frankfurt +1.5,0.6097,blend,1
 2026-10-06,Eurocup,JL Bourg,Tofas,hcap,JL Bourg +1.5,0.6499,blend,0
-2026-10-06,KBL,Suwon KT,LG Sakers,hcap,LG Sakers +1.5,0.684,blend,0
-2026-10-06,Eurocup,Rostock,Rigas Zelli,hcap,Rostock +4.5,0.6759,blend,1
-2026-10-06,Korisliiga,Honka,Pyrinto Tampere,hcap,Honka +2.5,0.6798,blend,1
-2026-10-06,Liga A,Platense,La Union,hcap,Platense -1.5,0.5466,blend,0
+2026-10-06,VTB United League,Enisey,Saratov,hcap,Enisey +1.5,0.6551,blend,0
 2026-10-06,Korisliiga,Karhu Basket,Bisons Loimaa,hcap,Karhu Basket +1.5,0.6844,blend,1
+2026-10-06,Korisliiga,Honka,Pyrinto Tampere,hcap,Honka +2.5,0.6798,blend,1
+2026-10-06,KBL,Suwon KT,LG Sakers,hcap,LG Sakers +1.5,0.684,blend,0
+2026-10-06,Liga A,Platense,La Union,hcap,Platense -1.5,0.5466,blend,0
 2026-10-06,Eurocup,Trento,Slask Wroclaw,hcap,Trento +3.5,0.723,blend,0
 2026-10-06,French Cup,Hyeres-Toulon,Fos-sur-Mer,hcap,Hyeres-Toulon +4.5,0.7476,blend,1
-2026-10-06,VTB United League,Enisey,Saratov,hcap,Enisey +1.5,0.6551,blend,0
-2026-10-06,BNXT League,Donar Groningen,Leuven Bears,hcap,Donar Groningen -2,0.5197,blend,1
 2026-10-06,Champions League,Rytas,Sabah Baku,hcap,Rytas +3.5,0.8253,blend,1
+2026-10-06,Eurocup,Rostock,Rigas Zelli,hcap,Rostock +4.5,0.6759,blend,1
+2026-10-06,BNXT League,Donar Groningen,Leuven Bears,hcap,Donar Groningen -2,0.5197,blend,1
+2026-10-06,Champions League,Strasbourg,Legia,hcap,Strasbourg +1.5,0.5907,blend,1
 2026-10-06,French Cup,Hyeres-Toulon,Fos-sur-Mer,match,Hyeres-Toulon,0.7871,blend,1
-2026-10-06,Premier League,Samaheej,Al Muharraq,match,Al Muharraq,0.7902,blend,1
 2026-10-06,Liga A,Platense,La Union,match,Platense,0.5825,blend,0
+2026-10-06,Premier League,Samaheej,Al Muharraq,match,Al Muharraq,0.7902,blend,1
 2026-10-06,Eurocup,London Lions,Tenerife,match,Tenerife,0.5906,blend,0
 2026-10-06,Premier League W,Valur W,KR Reykjavik W,match,Valur W,0.6093,blend,0
 2026-10-06,First League,KK Metalac,Cacak 94,match,KK Metalac,0.6201,blend,0
-2026-10-06,Eurocup,Frankfurt,Siauliai,match,Frankfurt,0.6284,blend,1
-2026-10-06,Champions League,Hapoel Holon,Cholet,match,Cholet,0.6313,blend,1
 2026-10-06,Champions League,Strasbourg,Legia,match,Strasbourg,0.6216,blend,1
+2026-10-06,Champions League,Hapoel Holon,Cholet,match,Cholet,0.6313,blend,1
+2026-10-06,Eurocup,Frankfurt,Siauliai,match,Frankfurt,0.6284,blend,1
 2026-10-06,VTB United League,Enisey,Saratov,match,Enisey,0.6658,blend,0
 2026-10-06,KBL,Suwon KT,LG Sakers,match,LG Sakers,0.6901,blend,0
 2026-10-06,Korisliiga,Honka,Pyrinto Tampere,match,Honka,0.6966,blend,1
@@ -894,46 +894,46 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-07,TBL,Buyukcekmece,iLab Basketbol,hcap,Buyukcekmece -1.5,0.5924,blend,1
 2026-10-07,B League,Sendai,Altiri Chiba,hcap,Sendai -1.5,0.6652,blend,1
 2026-10-07,Korisliiga,Lahti Basketball,Kataja,hcap,Kataja -1,0.5684,blend,0
-2026-10-07,Champions League,Trabzonspor,Nanterre,match,Trabzonspor,0.7162,blend,1
+2026-10-07,LFB W,Tronche Meylan W,Toulouse W,match,Tronche Meylan W,0.6609,blend,1
 2026-10-07,Liga Femenina W,Gernika Bizkaia W,Zaragoza W,match,Zaragoza W,0.755,blend,1
+2026-10-07,B League,Osaka,Yokohama,hcap,Yokohama +2,0.5649,blend,1
 2026-10-07,VTB United League,Zenit Petersburg,Parma Perm,match,Zenit Petersburg,0.6335,blend,1
 2026-10-07,LFB W,Angers W,Lattes Montpellier W,match,Lattes Montpellier W,0.6466,blend,1
 2026-10-07,Champions League,Spartak Subotica,Vechta,match,Spartak Subotica,0.6531,blend,1
 2026-10-07,Champions League,Antwerp Giants,Szombathely,match,Antwerp Giants,0.6563,blend,1
-2026-10-07,B League,Osaka,Yokohama,hcap,Yokohama +2,0.5649,blend,1
-2026-10-07,Eurocup,Chemnitz,Neptunas,match,Chemnitz,0.6676,blend,1
 2026-10-07,Euroleague,Paris,Lyon-Villeurbanne,match,Paris,0.6781,blend,0
-2026-10-07,LFB W,Tronche Meylan W,Toulouse W,match,Tronche Meylan W,0.6609,blend,1
-2026-10-07,Premier League W,Njardvik W,Keflavik W,match,Njardvik W,0.6878,blend,1
+2026-10-07,LFB W,ESB Villeneuve W,Landerneau Bretagne W,match,ESB Villeneuve W,0.685,blend,0
+2026-10-07,Eurocup,Chemnitz,Neptunas,match,Chemnitz,0.6676,blend,1
 2026-10-07,KBL,KCC Egis,KoGas,match,KCC Egis,0.6896,blend,1
 2026-10-07,B League,Ibaraki Robots,Hiroshima D.,match,Hiroshima D.,0.7035,blend,1
+2026-10-07,Champions League,Trabzonspor,Nanterre,match,Trabzonspor,0.7162,blend,1
 2026-10-07,Liga Femenina W,Valencia W,Perfumerias Avenida W,match,Valencia W,0.7192,blend,1
 2026-10-07,B League,Sendai,Altiri Chiba,match,Sendai,0.7209,blend,1
 2026-10-07,Champions League,Juventus,Unicaja,match,Unicaja,0.7549,blend,1
-2026-10-07,LFB W,ESB Villeneuve W,Landerneau Bretagne W,match,ESB Villeneuve W,0.685,blend,0
+2026-10-07,Premier League W,Njardvik W,Keflavik W,match,Njardvik W,0.6878,blend,1
+2026-10-08,I Divisioona A,Pyrinto Akatemia,Raholan Pyrkiva,hcap,Raholan Pyrkiva +2,0.5605,blend,1
 2026-10-08,Extraliga W,Slovan Bratislava W,Young Angels Kosice W,hcap,Slovan Bratislava W +2.5,0.5307,blend,0
 2026-10-08,Premier league,Valur,Stjarnan,hcap,Stjarnan +2,0.5312,blend,0
 2026-10-08,KBL,Wonju DB,LG Sakers,hcap,Wonju DB -2,0.544,blend,0
-2026-10-08,I Divisioona A,Pyrinto Akatemia,Raholan Pyrkiva,hcap,Raholan Pyrkiva +2,0.5605,blend,1
 2026-10-08,NBL,Cairns Taipans,Brisbane Bullets,hcap,Cairns Taipans -1.5,0.5515,blend,1
 2026-10-08,Basketligaen,Vejen,Vaerlose,hcap,Vejen -1.5,0.5608,blend,1
-2026-10-08,Euroleague,Dubai,Crvena Zvezda Meridianbet,hcap,Dubai +3.5,0.6933,blend,0
+2026-10-08,B League,Alvark,Saga,hcap,Alvark +3.5,0.8032,blend,1
 2026-10-08,Liga Femenina W,Araski W,Estudiantes W,hcap,Estudiantes W +1,0.5809,blend,1
+2026-10-08,Liga Femenina W,Estepona W,Ensino W,hcap,Estepona W -2,0.5269,blend,1
 2026-10-08,B League,Akita,Brave Thunders,hcap,Brave Thunders +1.5,0.6149,blend,1
 2026-10-08,Euroleague,Bayern,Virtus Bologna,hcap,Bayern +3.5,0.6913,blend,0
+2026-10-08,Euroleague,Dubai,Crvena Zvezda Meridianbet,hcap,Dubai +3.5,0.6933,blend,0
 2026-10-08,Euroleague,Real Madrid,Partizan Mozzart Bet,hcap,Real Madrid +4.5,0.7218,blend,1
-2026-10-08,B League,Alvark,Saga,hcap,Alvark +3.5,0.8032,blend,1
-2026-10-08,Liga Femenina W,Estepona W,Ensino W,hcap,Estepona W -2,0.5269,blend,1
 2026-10-08,B League,Nagasaki,Shinshu,hcap,Nagasaki +1.5,0.5654,blend,1
 2026-10-08,B League,Ryukyu,Gunma,hcap,Ryukyu +4.5,0.5266,blend,0
 2026-10-08,Euroleague,Panathinaikos,Fenerbahce,hcap,Panathinaikos -1.5,0.6095,blend,1
 2026-10-08,Liga Femenina W,Jairis W,Ferrol W,match,Jairis W,0.7706,blend,1
+2026-10-08,Euroleague,Maccabi Tel Aviv,Olimpia Milano,match,Maccabi Tel Aviv,0.556,blend,1
 2026-10-08,B League,Nagasaki,Shinshu,match,Nagasaki,0.5583,blend,1
 2026-10-08,KBL,Wonju DB,LG Sakers,match,Wonju DB,0.565,blend,0
 2026-10-08,Premier league,Valur,Stjarnan,match,Stjarnan,0.5749,blend,0
 2026-10-08,Liga Femenina W,Araski W,Estudiantes W,match,Estudiantes W,0.5862,blend,1
 2026-10-08,Liga Femenina W,Estepona W,Ensino W,match,Estepona W,0.5984,blend,1
-2026-10-08,Euroleague,Maccabi Tel Aviv,Olimpia Milano,match,Maccabi Tel Aviv,0.556,blend,1
 2026-10-08,I Divisioona A,Pyrinto Akatemia,Raholan Pyrkiva,match,Raholan Pyrkiva,0.599,blend,1
 2026-10-08,Euroleague,Real Madrid,Partizan Mozzart Bet,match,Real Madrid,0.7802,blend,1
 2026-10-08,B League,Akita,Brave Thunders,match,Brave Thunders,0.6253,blend,1
@@ -1100,11 +1100,11 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-13,LNB,Espanol de Talca,Las Animas,match,Las Animas,0.7642,blend,0
 2026-10-13,Champions League,Alba Berlin,Igokea,match,Alba Berlin,0.7945,blend,1
 2026-10-13,Euroleague,Barcelona,Maccabi Tel Aviv,match,Barcelona,0.7001,blend,1
-2026-10-14,Eurocup,Ulm,KK Bosna,hcap,Ulm -2.5,0.6275,blend,1
+2026-10-14,Euroleague,Paris,Virtus Bologna,hcap,Paris +2.5,0.67,blend,1
 2026-10-14,Euroleague Women,Zaragoza W,Landes W,hcap,Zaragoza W -2,0.6279,blend,0
 2026-10-14,Korisliiga,Lahti Basketball,Kouvot Kouvola,hcap,Lahti Basketball -1.5,0.655,blend,1
+2026-10-14,Champions League,Trabzonspor,Sabah Baku,hcap,Trabzonspor +4.5,0.8417,blend,1
 2026-10-14,Eurocup,Le Mans,Rostock,hcap,Le Mans -1.5,0.6668,blend,1
-2026-10-14,Euroleague,Paris,Virtus Bologna,hcap,Paris +2.5,0.67,blend,1
 2026-10-14,Champions League,Spartak Subotica,Hapoel Holon,hcap,Spartak Subotica -2.5,0.6732,blend,0
 2026-10-14,Eurocup,Aris,Tortona,hcap,Aris +7.5,0.7984,blend,1
 2026-10-14,Euroleague,Anadolu Efes,Bayern,hcap,Anadolu Efes +3.5,0.6943,blend,0
@@ -1114,8 +1114,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-14,Champions League,Cholet,Vechta,hcap,Cholet +3.5,0.7815,blend,1
 2026-10-14,NBL,Sydney,New Zealand Breakers,hcap,Sydney +4.5,0.7826,blend,1
 2026-10-14,Euroleague,Hapoel Tel Aviv,Besiktas,hcap,Hapoel Tel Aviv +1.5,0.6777,blend,1
-2026-10-14,Champions League,Trabzonspor,Sabah Baku,hcap,Trabzonspor +4.5,0.8417,blend,1
 2026-10-14,Eurocup,Siauliai,Cluj-Napoca,hcap,Cluj-Napoca -1.5,0.6017,blend,1
+2026-10-14,Eurocup,Ulm,KK Bosna,hcap,Ulm -2.5,0.6275,blend,1
 2026-10-14,NBL,Sydney,New Zealand Breakers,match,Sydney,0.781,blend,0
 2026-10-14,EASL,Alvark,Xac Broncos,match,Alvark,0.7889,blend,1
 2026-10-14,Higher League,Tigers-KazATU,Karaganda,match,Karaganda,0.6483,blend,0
@@ -1124,14 +1124,14 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-14,ENBL,CIU,Lausanne Basket,match,CIU,0.6667,blend,1
 2026-10-14,Champions League,Spartak Subotica,Hapoel Holon,match,Spartak Subotica,0.6784,blend,0
 2026-10-14,Eurocup,Le Mans,Rostock,match,Le Mans,0.6888,blend,1
-2026-10-14,Korisliiga,Lahti Basketball,Kouvot Kouvola,match,Lahti Basketball,0.7023,blend,1
+2026-10-14,EASL,Nagasaki,KCC Egis,match,Nagasaki,0.7095,blend,0
 2026-10-14,Euroleague Women,Zaragoza W,Landes W,match,Zaragoza W,0.6904,blend,1
 2026-10-14,King Mindaugas Cup,Nevezis,Gargzdai,match,Gargzdai,0.6896,blend,1
 2026-10-14,Euroleague Women,USK Prague W,Bourges W,match,USK Prague W,0.7158,blend,1
 2026-10-14,Superettan,IK Eos,Malbas,match,IK Eos,0.7444,blend,1
-2026-10-14,Euroleague,Anadolu Efes,Bayern,match,Anadolu Efes,0.7026,blend,0
+2026-10-14,Korisliiga,Lahti Basketball,Kouvot Kouvola,match,Lahti Basketball,0.7023,blend,1
 2026-10-14,Euroleague,Hapoel Tel Aviv,Besiktas,match,Hapoel Tel Aviv,0.6985,blend,1
-2026-10-14,EASL,Nagasaki,KCC Egis,match,Nagasaki,0.7095,blend,0
+2026-10-14,Euroleague,Anadolu Efes,Bayern,match,Anadolu Efes,0.7026,blend,0
 2026-10-15,Euroleague,Real Madrid,Lyon-Villeurbanne,hcap,Real Madrid +6.5,0.8218,blend,1
 2026-10-15,Premier league,KR Basket,Njardvik,hcap,KR Basket +4.5,0.8125,blend,1
 2026-10-15,Euroleague,Fenerbahce,Partizan Mozzart Bet,hcap,Fenerbahce +4.5,0.7528,blend,1
@@ -1278,9 +1278,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-19,B League,Shinshu,Diamond Dolphins,match,Diamond Dolphins,0.7609,blend,1
 2026-10-19,B League,Nagasaki,Altiri Chiba,match,Nagasaki,0.6584,blend,0
 2026-10-20,NBA,Detroit Pistons,Boston Celtics,hcap,Boston Celtics +1,0.5036,blend,0
-2026-10-20,Liga Nova KBM,Rogaska,KK Krka Novo mesto,hcap,KK Krka Novo mesto +2.5,0.8861,blend,1
+2026-10-20,Premier League W,Stjarnan W,Tindastoll W,hcap,Tindastoll W +1,0.5632,blend,0
 2026-10-20,CBA,Beijing,Guangdong,hcap,Beijing -1.5,0.5914,blend,1
-2026-10-20,NBA,New York Knicks,Philadelphia 76ers,hcap,New York Knicks -1.5,0.5974,blend,0
+2026-10-20,Liga Nova KBM,Rogaska,KK Krka Novo mesto,hcap,KK Krka Novo mesto +2.5,0.8861,blend,1
 2026-10-20,NBA,San Antonio Spurs,Oklahoma City Thunder,hcap,San Antonio Spurs +1.5,0.6208,blend,0
 2026-10-20,Champions League,Szombathely,Salon Vilpas,hcap,Szombathely -1.5,0.6241,blend,1
 2026-10-20,Pro B,Chalons-Reims,Vichy,hcap,Chalons-Reims -1.5,0.6374,blend,1
@@ -1295,9 +1295,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-20,Eurocup,Buducnost,Neptunas,match,Buducnost,0.8093,blend,1
 2026-10-20,Champions League,Cibona,Legia,hcap,Cibona -1.5,0.6594,blend,0
 2026-10-20,Eurocup,Buducnost,Neptunas,hcap,Buducnost -1.5,0.7921,blend,1
-2026-10-20,Premier League W,Stjarnan W,Tindastoll W,hcap,Tindastoll W +1,0.5632,blend,0
+2026-10-20,NBA,New York Knicks,Philadelphia 76ers,hcap,New York Knicks -1.5,0.5974,blend,0
 2026-10-20,NBB,Caxias do Sul,Minas,match,Minas,0.7382,blend,1
-2026-10-20,LNB,Puerto Montt,Valdivia,match,Valdivia,0.765,blend,1
+2026-10-20,Pro B,Fos-sur-Mer,Poitiers,match,Poitiers,0.7488,blend,1
 2026-10-20,NBA,San Antonio Spurs,Oklahoma City Thunder,total,Under 232,0.5039,blend,1
 2026-10-20,NBA,Detroit Pistons,Boston Celtics,total,Over 222,0.5039,blend,1
 2026-10-20,NBA,Detroit Pistons,Boston Celtics,match,Boston Celtics,0.5076,blend,0
@@ -1306,7 +1306,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-20,Champions League,Cibona,Legia,match,Cibona,0.6689,blend,0
 2026-10-20,Premier League,Al Najma,Al Ahli,match,Al Najma,0.672,blend,1
 2026-10-20,Champions League,Galatasaray,Strasbourg,match,Galatasaray,0.6789,blend,1
-2026-10-20,Pro B,Fos-sur-Mer,Poitiers,match,Poitiers,0.7488,blend,1
+2026-10-20,LNB,Puerto Montt,Valdivia,match,Valdivia,0.765,blend,1
 2026-10-20,CBA,Beijing,Guangdong,match,Beijing,0.7046,blend,1
 2026-10-20,Pro B,Orleans,Ada Blois,match,Orleans,0.7048,blend,0
 2026-10-20,Pro B,Caen,Quimper,match,Caen,0.713,blend,0
@@ -1369,7 +1369,6 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-22,Euroleague,Olimpia Milano,Barcelona,match,Olimpia Milano,0.5991,blend,0
 2026-10-22,I Divisioona A,Pyrinto Akatemia,Huima,match,Huima,0.6016,blend,0
 2026-10-22,Euroleague,Anadolu Efes,Besiktas,match,Anadolu Efes,0.6326,blend,1
-2026-10-22,NBA,Philadelphia 76ers,Cleveland Cavaliers,match,Philadelphia 76ers,0.5818,blend,1
 2026-10-22,Euroleague,Maccabi Tel Aviv,Real Madrid,match,Real Madrid,0.6511,blend,1
 2026-10-22,FIBA Europe Cup,Levice,Szolnoki Olaj,match,Levice,0.6614,blend,0
 2026-10-22,ABA League,Siroki Brijeg,Slovan Bratislava,match,Siroki Brijeg,0.65,blend,0
@@ -1380,12 +1379,13 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-22,CBA,Shanxi Zhongyu,Shanghai,match,Shanghai,0.7214,blend,0
 2026-10-22,CBA,Beijing,Shenzhen,match,Beijing,0.7659,blend,1
 2026-10-22,NBB,Uniao Corinthians,Minas,match,Minas,0.6718,blend,1
+2026-10-22,NBA,Philadelphia 76ers,Cleveland Cavaliers,match,Philadelphia 76ers,0.5818,blend,1
+2026-10-23,NBA,Washington Wizards,Toronto Raptors,hcap,Toronto Raptors +1.5,0.634,blend,1
 2026-10-23,NBA,Boston Celtics,New York Knicks,hcap,Boston Celtics -2.5,0.573,blend,1
+2026-10-23,Basketligan,Jamtland,Sloga Uppsala,hcap,Jamtland -4.5,0.9269,blend,1
 2026-10-23,NBA,Utah Jazz,New Orleans Pelicans,hcap,Utah Jazz +1.5,0.5782,blend,1
 2026-10-23,NBA,Golden State Warriors,Memphis Grizzlies,hcap,Golden State Warriors -1,0.5822,blend,0
-2026-10-23,Basketligan,Jamtland,Sloga Uppsala,hcap,Jamtland -4.5,0.9269,blend,1
 2026-10-23,NBA,Charlotte Hornets,Atlanta Hawks,hcap,Atlanta Hawks +2.5,0.5957,blend,1
-2026-10-23,NBA,Washington Wizards,Toronto Raptors,hcap,Toronto Raptors +1.5,0.634,blend,1
 2026-10-23,BLNO,Nidaros Jets,Tromso,hcap,Tromso +2.5,0.8921,blend,1
 2026-10-23,NBA,Indiana Pacers,Dallas Mavericks,hcap,Indiana Pacers +1.5,0.6399,blend,0
 2026-10-23,NBA,Los Angeles Lakers,Los Angeles Clippers,hcap,Los Angeles Lakers +5.5,0.6968,blend,1
@@ -1395,7 +1395,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-23,NBA,Orlando Magic,Minnesota Timberwolves,hcap,Orlando Magic +2.5,0.5341,blend,0
 2026-10-23,NBA,San Antonio Spurs,Houston Rockets,hcap,San Antonio Spurs +4.5,0.6376,blend,1
 2026-10-23,NBA,Milwaukee Bucks,Chicago Bulls,hcap,Milwaukee Bucks +3,0.534,blend,0
-2026-10-23,FBU Superleague,Goverla,Kharkivski Sokoly,match,Kharkivski Sokoly,0.7313,blend,1
+2026-10-23,Liga A,Argentino,Quimsa,match,Quimsa,0.7475,blend,1
 2026-10-23,ABA League,Cluj-Napoca,Studentski Centar,match,Cluj-Napoca,0.7978,blend,1
 2026-10-23,NBA,Miami Heat,Detroit Pistons,hcap,Detroit Pistons +1,0.5175,blend,1
 2026-10-23,NBA,Milwaukee Bucks,Chicago Bulls,match,Milwaukee Bucks,0.5121,blend,0
@@ -1403,12 +1403,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-23,NBA,Charlotte Hornets,Atlanta Hawks,match,Atlanta Hawks,0.5643,blend,1
 2026-10-23,NBA,Utah Jazz,New Orleans Pelicans,match,Utah Jazz,0.5993,blend,1
 2026-10-23,NBA,Washington Wizards,Toronto Raptors,match,Toronto Raptors,0.6119,blend,1
-2026-10-23,NBA,Indiana Pacers,Dallas Mavericks,match,Indiana Pacers,0.6372,blend,0
 2026-10-23,NBA,Golden State Warriors,Memphis Grizzlies,match,Golden State Warriors,0.6141,blend,0
+2026-10-23,NBA,Indiana Pacers,Dallas Mavericks,match,Indiana Pacers,0.6372,blend,0
 2026-10-23,NBA,Sacramento Kings,Portland Trail Blazers,match,Portland Trail Blazers,0.7173,blend,1
 2026-10-23,Liga Leumit,Maccabi Rehovot,Elitzur Shomron,match,Maccabi Rehovot,0.724,blend,0
+2026-10-23,FBU Superleague,Goverla,Kharkivski Sokoly,match,Kharkivski Sokoly,0.7313,blend,1
 2026-10-23,Pro B,Nantes,ASA,match,Nantes,0.7428,blend,1
-2026-10-23,Liga A,Argentino,Quimsa,match,Quimsa,0.7475,blend,1
 2026-10-23,LNB,Saint Quentin,Dijon,match,Dijon,0.7521,blend,1
 2026-10-23,NBA,San Antonio Spurs,Houston Rockets,match,San Antonio Spurs,0.6936,blend,0
 2026-10-23,First League,Vojvodina Novi Sad,BKK Radnicki,match,Vojvodina Novi Sad,0.785,blend,1
@@ -1417,16 +1417,16 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-24,Basket League,PAOK,AEK Athens,hcap,PAOK +4.5,0.7297,blend,1
 2026-10-24,Basket League,Peristeri,Maroussi,hcap,Peristeri +2.5,0.7445,blend,1
 2026-10-24,LNB,Chalon/Saone,Strasbourg,hcap,Chalon/Saone +1.5,0.7505,blend,1
+2026-10-24,Energa Basket Liga,Szczecin,Lublin,hcap,Szczecin -1.5,0.7532,blend,1
 2026-10-24,ACB,Barcelona,Basket Zaragoza,hcap,Barcelona +4.5,0.7843,blend,1
-2026-10-24,ACB,Murcia,Leyma Coruna,hcap,Murcia -1.5,0.7725,blend,1
 2026-10-24,B League,Brave Thunders,Sendai,hcap,Sendai +1.5,0.7133,blend,1
+2026-10-24,BLNO,Fyllingen,Ammerud,hcap,Fyllingen +2.5,0.7859,blend,1
 2026-10-24,Pro B,Quimper,Fos-sur-Mer,hcap,Quimper +2.5,0.7908,blend,1
-2026-10-24,NBL,USK Prague,Olomoucko,hcap,USK Prague +4.5,0.8191,blend,1
 2026-10-24,Basketligaen,Copenhagen,Vejen,hcap,Copenhagen -4.5,0.8522,blend,0
 2026-10-24,SB League,SAM Massagno,BBC Monthey,hcap,SAM Massagno -4.5,0.919,blend,1
-2026-10-24,LNB,JL Bourg,Gravelines-Dunkerque,hcap,JL Bourg +4.5,0.7654,blend,1
+2026-10-24,ACB,Murcia,Leyma Coruna,hcap,Murcia -1.5,0.7725,blend,1
 2026-10-24,B League,Utsunomiya Brex,Shinshu,hcap,Utsunomiya Brex -2.5,0.7042,blend,1
-2026-10-24,BLNO,Fyllingen,Ammerud,hcap,Fyllingen +2.5,0.7859,blend,1
+2026-10-24,NBL,USK Prague,Olomoucko,hcap,USK Prague +4.5,0.8191,blend,1
 2026-10-24,ACB,Barcelona,Basket Zaragoza,match,Barcelona,0.8133,blend,1
 2026-10-24,1 Liga,LKS Lodz,Krosno,match,LKS Lodz,0.8174,blend,1
 2026-10-24,ABA League,KK Bosna,Dubai,match,Dubai,0.7574,blend,1
@@ -1435,7 +1435,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-24,Energa Basket Liga,Szczecin,Lublin,match,Szczecin,0.7694,blend,1
 2026-10-24,Korisliiga,Salon Vilpas,Helsinki Seagulls,match,Salon Vilpas,0.7749,blend,1
 2026-10-24,ABA League,Spartak Subotica,Partizan Mozzart Bet,match,Partizan Mozzart Bet,0.7762,blend,1
-2026-10-24,Energa Basket Liga,Szczecin,Lublin,hcap,Szczecin -1.5,0.7532,blend,1
+2026-10-24,LNB,JL Bourg,Gravelines-Dunkerque,hcap,JL Bourg +4.5,0.7654,blend,1
 2026-10-24,Basket League,PAOK,AEK Athens,match,PAOK,0.7782,blend,1
 2026-10-24,Divizia A,CSM Oradea,CSU Sibiu,match,CSM Oradea,0.7822,blend,1
 2026-10-24,CBA,Zhejiang Guangsha,Jilin,match,Zhejiang Guangsha,0.7893,blend,0
@@ -1444,76 +1444,76 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-24,ACB,Murcia,Leyma Coruna,match,Murcia,0.8016,blend,1
 2026-10-24,B League,Kobe,NeoPhoenix,match,NeoPhoenix,0.7778,blend,1
 2026-10-24,TB2L,Akhisar Belediye,Gungoren Doruk,match,Akhisar Belediye,0.8069,blend,0
-2026-10-25,Basket League,Kolossos Rhodes,Vikos,hcap,Kolossos Rhodes +2.5,0.6885,blend,1
 2026-10-25,Energa Basket Liga,Legia,Ostrow Wielkopolski,hcap,Legia -2.5,0.7175,blend,1
 2026-10-25,Liga Femenina W,Uni Girona W,IDK Gipuzkoa W,hcap,Uni Girona W +3.5,0.7228,blend,1
 2026-10-25,ACB,Tenerife,Obradoiro CAB,hcap,Tenerife +4.5,0.7314,blend,1
-2026-10-25,BNXT League,Okapi Aalst,Donar Groningen,hcap,Okapi Aalst +3.5,0.7388,blend,1
+2026-10-25,Serie A2,Pesaro,Basket Torino,hcap,Pesaro -1.5,0.7323,blend,0
 2026-10-25,Pro B,Ada Blois,Antibes,hcap,Ada Blois +1.5,0.7324,blend,0
-2026-10-25,Lega A,Reggiana,Cantu,hcap,Reggiana +3.5,0.6837,blend,1
-2026-10-25,ACB,Valencia,Baskonia,hcap,Valencia -2.5,0.7413,blend,1
 2026-10-25,ACB,Forca Lleida,Real Madrid,hcap,Real Madrid -4.5,0.7442,blend,1
+2026-10-25,ACB,Valencia,Baskonia,hcap,Valencia -2.5,0.7413,blend,1
+2026-10-25,Basket League,Kolossos Rhodes,Vikos,hcap,Kolossos Rhodes +2.5,0.6885,blend,1
 2026-10-25,ACB,Bilbao,MoraBanc Andorra,hcap,Bilbao -2.5,0.7646,blend,1
 2026-10-25,LNB,Lyon-Villeurbanne,Nancy,hcap,Lyon-Villeurbanne +4.5,0.7718,blend,1
-2026-10-25,Serie A2,Pesaro,Basket Torino,hcap,Pesaro -1.5,0.7323,blend,0
-2026-10-25,Liga Femenina W,Perfumerias Avenida W,Zaragoza W,match,Zaragoza W,0.8008,blend,1
-2026-10-25,ACB,Bilbao,MoraBanc Andorra,match,Bilbao,0.7849,blend,1
-2026-10-25,NBL,Eng Tat Hornets,Xin Hua,match,Eng Tat Hornets,0.7913,blend,1
+2026-10-25,Energa Basket Liga,Dziki Warszawa,Czarni Slupsk,hcap,Dziki Warszawa +3.5,0.8087,blend,1
+2026-10-25,LFB W,Lattes Montpellier W,Tronche Meylan W,hcap,Lattes Montpellier W +2.5,0.8306,blend,1
+2026-10-25,LPB,FC Porto,CAB Madeira,hcap,FC Porto -2.5,0.8844,blend,1
+2026-10-25,BNXT League,Okapi Aalst,Donar Groningen,hcap,Okapi Aalst +3.5,0.7388,blend,1
+2026-10-25,Lega A,Reggiana,Cantu,hcap,Reggiana +3.5,0.6837,blend,1
 2026-10-25,Basketbol Süper Ligi,Karsiyaka,Fenerbahce,match,Fenerbahce,0.7855,blend,1
+2026-10-25,ACB,Tenerife,Obradoiro CAB,match,Tenerife,0.797,blend,1
+2026-10-25,NBL,Eng Tat Hornets,Xin Hua,match,Eng Tat Hornets,0.7913,blend,1
+2026-10-25,ACB,Bilbao,MoraBanc Andorra,match,Bilbao,0.7849,blend,1
 2026-10-25,BNXT League,Okapi Aalst,Donar Groningen,match,Okapi Aalst,0.7714,blend,1
 2026-10-25,Premijer liga,Alkar,Split,match,Split,0.7707,blend,1
-2026-10-25,CBA,Sichuan,Zhejiang Chouzhou,match,Zhejiang Chouzhou,0.7645,blend,1
 2026-10-25,First League,Hercegovac,Borac Zemun,match,Hercegovac,0.7636,blend,0
+2026-10-25,Serie A2,Rimini,Sebastiani Rieti,match,Rimini,0.7612,blend,1
 2026-10-25,Energa Basket Liga,Legia,Ostrow Wielkopolski,match,Legia,0.7595,blend,1
 2026-10-25,Pro B,Ada Blois,Antibes,match,Ada Blois,0.7576,blend,0
 2026-10-25,ACB,Valencia,Baskonia,match,Valencia,0.7534,blend,1
 2026-10-25,Basket League,Kolossos Rhodes,Vikos,match,Kolossos Rhodes,0.7528,blend,1
 2026-10-25,NBA,Utah Jazz,Los Angeles Lakers,match,Los Angeles Lakers,0.6665,blend,1
 2026-10-25,NBA,Minnesota Timberwolves,Toronto Raptors,match,Minnesota Timberwolves,0.6173,blend,1
-2026-10-25,Energa Basket Liga,Dziki Warszawa,Czarni Slupsk,hcap,Dziki Warszawa +3.5,0.8087,blend,1
-2026-10-25,ACB,Tenerife,Obradoiro CAB,match,Tenerife,0.797,blend,1
-2026-10-25,Serie A2,Rimini,Sebastiani Rieti,match,Rimini,0.7612,blend,1
-2026-10-25,LFB W,Lattes Montpellier W,Tronche Meylan W,hcap,Lattes Montpellier W +2.5,0.8306,blend,1
 2026-10-25,Basket League,Promitheas,Olympiacos,hcap,Olympiacos +2.5,0.9129,blend,1
-2026-10-25,LPB,FC Porto,CAB Madeira,hcap,FC Porto -2.5,0.8844,blend,1
-2026-10-26,NBA,Charlotte Hornets,Washington Wizards,hcap,Charlotte Hornets +3.5,0.5804,blend,1
-2026-10-26,KBL,Goyang Sono,LG Sakers,hcap,Goyang Sono -1.5,0.5859,blend,0
-2026-10-26,A2,NE Megaridas,Panerythraikos,hcap,NE Megaridas +1,0.6059,blend,1
-2026-10-26,Super League,Maccabi Ashdod,Galil Elyon,hcap,Maccabi Ashdod +3.5,0.6127,blend,0
-2026-10-26,Super League,Maccabi Ironi Ramat Gan,Ironi Kiryat Ata,hcap,Maccabi Ironi Ramat Gan -1.5,0.6168,blend,1
-2026-10-26,NBA,Houston Rockets,Atlanta Hawks,hcap,Houston Rockets +4.5,0.6425,blend,1
-2026-10-26,Basketligan,Norrkoping,Jamtland,hcap,Norrkoping -1.5,0.6448,blend,0
-2026-10-26,NBB,Mogi,Unifacisa,hcap,Mogi -2.5,0.6681,blend,1
-2026-10-26,NBA,Denver Nuggets,Golden State Warriors,hcap,Denver Nuggets +3.5,0.6842,blend,0
-2026-10-26,NBA,Miami Heat,Dallas Mavericks,hcap,Miami Heat -2.5,0.6954,blend,0
-2026-10-26,B League,Utsunomiya Brex,Brave Thunders,hcap,Utsunomiya Brex +2.5,0.7195,blend,0
-2026-10-26,NBA,Boston Celtics,Chicago Bulls,hcap,Boston Celtics +6.5,0.8019,blend,1
-2026-10-26,B League,Kyoto,Akita,hcap,Kyoto +2.5,0.8167,blend,1
-2026-10-26,WBL Women,Maccabi Haifa W,Maccabi Ramat Gan W,hcap,Maccabi Ramat Gan W +1.5,0.5288,blend,1
-2026-10-26,NBA,Utah Jazz,Memphis Grizzlies,hcap,Utah Jazz +1.5,0.5098,blend,0
-2026-10-26,NBB,Corinthians Paulista,Franca,hcap,Franca -1.5,0.6446,blend,0
-2026-10-26,Division A,ETHA Engomi,AEL,match,AEL,0.7734,blend,1
-2026-10-26,B League,Yokohama,Hiroshima D.,match,Hiroshima D.,0.7849,blend,1
+2026-10-25,Liga Femenina W,Perfumerias Avenida W,Zaragoza W,match,Zaragoza W,0.8008,blend,1
+2026-10-25,CBA,Sichuan,Zhejiang Chouzhou,match,Zhejiang Chouzhou,0.7645,blend,1
 2026-10-26,NBA,Utah Jazz,Memphis Grizzlies,match,Utah Jazz,0.5056,blend,0
-2026-10-26,NBA,Charlotte Hornets,Washington Wizards,match,Charlotte Hornets,0.5329,blend,1
 2026-10-26,NBA,Cleveland Cavaliers,Minnesota Timberwolves,match,Cleveland Cavaliers,0.5966,blend,1
+2026-10-26,NBA,Charlotte Hornets,Washington Wizards,match,Charlotte Hornets,0.5329,blend,1
+2026-10-26,B League,Kyoto,Akita,hcap,Kyoto +2.5,0.8167,blend,1
+2026-10-26,NBA,Boston Celtics,Chicago Bulls,hcap,Boston Celtics +6.5,0.8019,blend,1
+2026-10-26,B League,Utsunomiya Brex,Brave Thunders,hcap,Utsunomiya Brex +2.5,0.7195,blend,0
+2026-10-26,NBA,Miami Heat,Dallas Mavericks,hcap,Miami Heat -2.5,0.6954,blend,0
+2026-10-26,NBA,Denver Nuggets,Golden State Warriors,hcap,Denver Nuggets +3.5,0.6842,blend,0
+2026-10-26,NBB,Mogi,Unifacisa,hcap,Mogi -2.5,0.6681,blend,1
+2026-10-26,NBB,Corinthians Paulista,Franca,hcap,Franca -1.5,0.6446,blend,0
+2026-10-26,NBA,Houston Rockets,Atlanta Hawks,hcap,Houston Rockets +4.5,0.6425,blend,1
+2026-10-26,Super League,Maccabi Ironi Ramat Gan,Ironi Kiryat Ata,hcap,Maccabi Ironi Ramat Gan -1.5,0.6168,blend,1
+2026-10-26,Super League,Maccabi Ashdod,Galil Elyon,hcap,Maccabi Ashdod +3.5,0.6127,blend,0
+2026-10-26,A2,NE Megaridas,Panerythraikos,hcap,NE Megaridas +1,0.6059,blend,1
+2026-10-26,KBL,Goyang Sono,LG Sakers,hcap,Goyang Sono -1.5,0.5859,blend,0
+2026-10-26,NBA,Charlotte Hornets,Washington Wizards,hcap,Charlotte Hornets +3.5,0.5804,blend,1
+2026-10-26,Basketligan,Norrkoping,Jamtland,hcap,Norrkoping -1.5,0.6448,blend,0
+2026-10-26,NBA,Utah Jazz,Memphis Grizzlies,hcap,Utah Jazz +1.5,0.5098,blend,0
+2026-10-26,WBL Women,Maccabi Haifa W,Maccabi Ramat Gan W,hcap,Maccabi Ramat Gan W +1.5,0.5288,blend,1
 2026-10-26,NBA,Houston Rockets,Atlanta Hawks,match,Houston Rockets,0.637,blend,1
+2026-10-26,NBB,Corinthians Paulista,Franca,match,Franca,0.6811,blend,0
 2026-10-26,First League,Mladost Zemun,Radnicki,match,Mladost Zemun,0.6822,blend,1
 2026-10-26,1. ZLS Women,Novosadska Novi Sad W,Mega MIS W,match,Mega MIS W,0.6829,blend,1
-2026-10-26,NBB,Corinthians Paulista,Franca,match,Franca,0.6811,blend,0
 2026-10-26,NBA,Denver Nuggets,Golden State Warriors,match,Denver Nuggets,0.7072,blend,0
 2026-10-26,B League,Shimane,Sendai,match,Sendai,0.7171,blend,1
+2026-10-26,NBB,Mogi,Unifacisa,match,Mogi,0.6893,blend,1
 2026-10-26,First League,KK Metalac,Dynamic,match,KK Metalac,0.7173,blend,1
 2026-10-26,B League,Utsunomiya Brex,Brave Thunders,match,Utsunomiya Brex,0.7244,blend,0
 2026-10-26,NBA,Miami Heat,Dallas Mavericks,match,Miami Heat,0.7304,blend,0
 2026-10-26,B League,Nagasaki,Ryukyu,match,Ryukyu,0.7536,blend,0
-2026-10-26,NBB,Mogi,Unifacisa,match,Mogi,0.6893,blend,1
-2026-10-27,Champions League,Bamberg,Varese,hcap,Bamberg +3.5,0.6641,blend,0
+2026-10-26,Division A,ETHA Engomi,AEL,match,AEL,0.7734,blend,1
+2026-10-26,B League,Yokohama,Hiroshima D.,match,Hiroshima D.,0.7849,blend,1
 2026-10-27,NBA,Boston Celtics,Brooklyn Nets,hcap,Boston Celtics +5.5,0.7512,blend,1
 2026-10-27,CBA,Xinjiang,Zhejiang Chouzhou,hcap,Zhejiang Chouzhou +1.5,0.6688,blend,1
 2026-10-27,Euroleague,Crvena Zvezda Meridianbet,Maccabi Tel Aviv,hcap,Crvena Zvezda Meridianbet +1.5,0.6865,blend,1
 2026-10-27,NBB,Cruzeiro,Brasilia,hcap,Brasilia +2.5,0.7087,blend,1
 2026-10-27,Basketligan,Sodertalje,Uppsala,hcap,Sodertalje +4.5,0.7397,blend,1
+2026-10-27,Champions League,Bamberg,Varese,hcap,Bamberg +3.5,0.6641,blend,0
 2026-10-27,Euroleague,Baskonia,Real Madrid,hcap,Real Madrid -1.5,0.7528,blend,1
 2026-10-27,NBA,San Antonio Spurs,Sacramento Kings,hcap,San Antonio Spurs -3.5,0.8645,blend,1
 2026-10-27,Liga A,Penarol,San Martin,hcap,Penarol +1.5,0.7719,blend,1
@@ -1525,7 +1525,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-27,FIBA Europe Cup,Dinamo Bucharest,Levice,hcap,Dinamo Bucharest +3.5,0.6503,blend,1
 2026-10-27,Basketligan,Nassjo,Sloga Uppsala,hcap,Nassjo +4.5,0.7684,blend,1
 2026-10-27,VTB United League,Dynamo Vladivostok,Saratov,hcap,Dynamo Vladivostok +1.5,0.6439,blend,1
-2026-10-27,Basketligan,Sodertalje,Uppsala,match,Sodertalje,0.7718,blend,1
+2026-10-27,Extraliga,Iskra Svit,Slovan Bratislava,match,Slovan Bratislava,0.775,blend,1
 2026-10-27,Euroleague,Dubai,Paris,match,Dubai,0.8022,blend,0
 2026-10-27,NBA,Los Angeles Lakers,Portland Trail Blazers,hcap,Los Angeles Lakers +4.5,0.5866,blend,0
 2026-10-27,NBA,Los Angeles Lakers,Portland Trail Blazers,match,Los Angeles Lakers,0.5701,blend,0
@@ -1538,7 +1538,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-27,VTB United League,Dynamo Vladivostok,Saratov,match,Dynamo Vladivostok,0.6578,blend,1
 2026-10-27,FIBA Europe Cup,Dinamo Bucharest,Levice,match,Dinamo Bucharest,0.7209,blend,0
 2026-10-27,Euroleague,Baskonia,Real Madrid,match,Real Madrid,0.7495,blend,1
-2026-10-27,Extraliga,Iskra Svit,Slovan Bratislava,match,Slovan Bratislava,0.775,blend,1
+2026-10-27,Basketligan,Sodertalje,Uppsala,match,Sodertalje,0.7718,blend,1
 2026-10-27,Liga A,Penarol,San Martin,match,Penarol,0.7773,blend,1
 2026-10-27,CBA,Shandong,Beijing,match,Beijing,0.7829,blend,1
 2026-10-27,Basketligan,Nassjo,Sloga Uppsala,match,Nassjo,0.7919,blend,1
@@ -1548,8 +1548,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-28,Euroleague,Virtus Bologna,Zalgiris Kaunas,hcap,Zalgiris Kaunas +1.5,0.5959,blend,1
 2026-10-28,NBA,Toronto Raptors,Orlando Magic,hcap,Toronto Raptors -1.5,0.6046,blend,1
 2026-10-28,NBA,Los Angeles Clippers,Los Angeles Lakers,hcap,Los Angeles Lakers +2,0.6105,blend,1
+2026-10-28,NB I A,Soproni KC,NKA Pecs,hcap,Soproni KC +3.5,0.611,blend,1
 2026-10-28,Eurocup,Neptunas,Basket Napoli,hcap,Basket Napoli +0.5,0.611,blend,1
-2026-10-28,NBA,New Orleans Pelicans,Denver Nuggets,hcap,Denver Nuggets +1.5,0.6204,blend,1
 2026-10-28,Pro A,Koln,Nurnberger,hcap,Koln -1.5,0.6342,blend,0
 2026-10-28,Liga A,Gimnasia,Ferro,hcap,Gimnasia -2,0.6682,blend,1
 2026-10-28,NBA,Cleveland Cavaliers,Washington Wizards,hcap,Cleveland Cavaliers +5.5,0.7382,blend,1
@@ -1563,7 +1563,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-28,NBA,Atlanta Hawks,Miami Heat,hcap,Atlanta Hawks -1,0.5813,blend,0
 2026-10-28,NBA,Milwaukee Bucks,Houston Rockets,hcap,Houston Rockets -3.5,0.6823,blend,1
 2026-10-28,NBA,Indiana Pacers,Philadelphia 76ers,hcap,Philadelphia 76ers +2.5,0.555,blend,1
-2026-10-28,NB I A,Soproni KC,NKA Pecs,hcap,Soproni KC +3.5,0.611,blend,1
+2026-10-28,NBA,New Orleans Pelicans,Denver Nuggets,hcap,Denver Nuggets +1.5,0.6204,blend,1
 2026-10-28,NBA,Cleveland Cavaliers,Washington Wizards,match,Cleveland Cavaliers,0.7734,blend,1
 2026-10-28,Eurocup,Tenerife,Venezia,match,Tenerife,0.7746,blend,1
 2026-10-28,NBA,Atlanta Hawks,Miami Heat,match,Atlanta Hawks,0.5985,blend,0
@@ -1577,9 +1577,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-28,NBA,Los Angeles Clippers,Los Angeles Lakers,match,Los Angeles Lakers,0.6133,blend,1
 2026-10-28,NBA,Detroit Pistons,Charlotte Hornets,match,Detroit Pistons,0.7101,blend,1
 2026-10-28,Prva A Liga,Sutjeska,Jedinstvo,match,Sutjeska,0.7217,blend,1
+2026-10-28,NBA,Indiana Pacers,Philadelphia 76ers,match,Philadelphia 76ers,0.536,blend,1
 2026-10-28,EuroCup Women,San Giovanni W,Alba Berlin W,match,San Giovanni W,0.7356,blend,1
 2026-10-28,Champions League,Cholet,Spartak Subotica,match,Cholet,0.7489,blend,0
-2026-10-28,NBA,Indiana Pacers,Philadelphia 76ers,match,Philadelphia 76ers,0.536,blend,1
 2026-10-28,NBA,Milwaukee Bucks,Houston Rockets,match,Houston Rockets,0.749,blend,1
 2026-10-28,EuroCup Women,Jairis W,DVTK W,match,Jairis W,0.7599,blend,1
 2026-10-28,Eurocup,San Pablo Burgos,Rigas Zelli,match,San Pablo Burgos,0.7684,blend,0
@@ -1666,7 +1666,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-31,NBA,Houston Rockets,Oklahoma City Thunder,hcap,Houston Rockets +2.5,0.6309,blend,1
 2026-10-31,Latvia-Estonian League,VEF Riga,Tartu Ulikool,hcap,VEF Riga +4.5,0.7456,blend,0
 2026-10-31,NBA,New Orleans Pelicans,Atlanta Hawks,hcap,Atlanta Hawks +2.5,0.6275,blend,0
-2026-10-31,CBA,Beijing Royal Fighters,Xinjiang,match,Beijing Royal Fighters,0.77,blend,1
+2026-10-31,Latvia-Estonian League,BK Liepaja,Viimsi,match,BK Liepaja,0.7844,blend,1
 2026-10-31,ACB,Murcia,Forca Lleida,match,Murcia,0.8327,blend,1
 2026-10-31,NBA,Charlotte Hornets,Philadelphia 76ers,hcap,Philadelphia 76ers -2.5,0.5186,blend,1
 2026-10-31,NBA,Houston Rockets,Oklahoma City Thunder,match,Houston Rockets,0.6154,blend,1
@@ -1677,9 +1677,9 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-10-31,NBA,Milwaukee Bucks,Cleveland Cavaliers,match,Cleveland Cavaliers,0.7495,blend,1
 2026-10-31,NBL,USK Prague,Pardubice,match,Pardubice,0.7501,blend,1
 2026-10-31,NBA,New Orleans Pelicans,Atlanta Hawks,match,Atlanta Hawks,0.6164,blend,0
-2026-10-31,NBA,Charlotte Hornets,Philadelphia 76ers,match,Philadelphia 76ers,0.5269,blend,1
+2026-10-31,CBA,Beijing Royal Fighters,Xinjiang,match,Beijing Royal Fighters,0.77,blend,1
 2026-10-31,NBL,Perth,Illawarra Hawks,match,Perth,0.7745,blend,0
-2026-10-31,Latvia-Estonian League,BK Liepaja,Viimsi,match,BK Liepaja,0.7844,blend,1
+2026-10-31,NBA,Charlotte Hornets,Philadelphia 76ers,match,Philadelphia 76ers,0.5269,blend,1
 2026-10-31,Basketligan,Koping Stars,Umea,match,Koping Stars,0.7846,blend,1
 2026-10-31,TBL,OGM Ormanspor,Darussafaka,match,OGM Ormanspor,0.7867,blend,1
 2026-10-31,Premijer liga,Kvarner,Dubrava,match,Kvarner,0.7944,blend,1
@@ -1842,8 +1842,8 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-05,BNXT League,Spirou Charleroi,Rotterdam,hcap,Spirou Charleroi -2.5,0.8902,blend,1
 2026-11-05,NBL W,Geelong Venom W,Townsville W,hcap,Townsville W +2.5,0.6994,blend,1
 2026-11-05,LNB,Dep. San Jose,Olimpia Kings,hcap,Dep. San Jose +1.5,0.5577,blend,1
-2026-11-05,Premier league,Hottur,Tindastoll,match,Tindastoll,0.7638,blend,1
 2026-11-05,LKL,Jonava,Rytas,match,Rytas,0.7988,blend,1
+2026-11-05,NBA,Phoenix Suns,Orlando Magic,match,Phoenix Suns,0.5002,blend,1
 2026-11-05,ABA League,Spartak Subotica,Zadar,match,Spartak Subotica,0.6405,blend,1
 2026-11-05,Euroleague,Hapoel Tel Aviv,Barcelona,match,Hapoel Tel Aviv,0.6458,blend,0
 2026-11-05,Premier league,IR Reykjavik,Keflavik,match,Keflavik,0.647,blend,1
@@ -1858,7 +1858,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-05,Premier league,Armann,Grindavik,match,Grindavik,0.7262,blend,1
 2026-11-05,Premier League,Al Manama,Al Ittihad,match,Al Manama,0.7348,blend,0
 2026-11-05,Liga A,Obera TC,Argentino,match,Obera TC,0.7378,blend,1
-2026-11-05,NBA,Phoenix Suns,Orlando Magic,match,Phoenix Suns,0.5002,blend,1
+2026-11-05,Premier league,Hottur,Tindastoll,match,Tindastoll,0.7638,blend,1
 2026-11-05,NBA,Golden State Warriors,Miami Heat,match,Golden State Warriors,0.7058,blend,1
 2026-11-06,NBA,New Orleans Pelicans,Minnesota Timberwolves,hcap,Minnesota Timberwolves +2.5,0.6092,blend,1
 2026-11-06,NBA,Dallas Mavericks,Utah Jazz,hcap,Dallas Mavericks -1.5,0.658,blend,1
@@ -2037,35 +2037,35 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-10,NBA,Philadelphia 76ers,Boston Celtics,match,Philadelphia 76ers,0.5078,blend,0
 2026-11-10,NBA,Portland Trail Blazers,Oklahoma City Thunder,match,Oklahoma City Thunder,0.5153,blend,0
 2026-11-10,NBA,Phoenix Suns,Los Angeles Clippers,match,Phoenix Suns,0.6116,blend,1
-2026-11-10,Slovenian Cup,Rogaska,Tajfun Sentjur,match,Rogaska,0.6698,blend,1
+2026-11-10,Basketligan,Koping Stars,Jamtland,match,Jamtland,0.6465,blend,1
 2026-11-10,Champions League,Bilbao,Alba Berlin,match,Bilbao,0.6719,blend,1
 2026-11-10,NBA,Sacramento Kings,Orlando Magic,match,Orlando Magic,0.6725,blend,1
-2026-11-10,Basketligan,Koping Stars,Jamtland,match,Jamtland,0.6465,blend,1
+2026-11-10,Slovenian Cup,Rogaska,Tajfun Sentjur,match,Rogaska,0.6698,blend,1
 2026-11-10,Liga Uruguaya,Hebraica y Macabi,Union Atletica,match,Hebraica y Macabi,0.7026,blend,1
+2026-11-10,Liga A,Ferro,San Martin,match,Ferro,0.7904,blend,0
 2026-11-10,Liga Leumit,H. Hevel Modiin,Ironi Nahariya,match,Ironi Nahariya,0.7273,blend,1
 2026-11-10,Eurocup,Manresa,KK Bosna,match,Manresa,0.7522,blend,1
 2026-11-10,NBA - G League,Oklahoma City Blue,Rio Grande Valley Vipers,match,Rio Grande Valley Vipers,0.7649,blend,1
 2026-11-10,French Cup,Poitiers,Caen,match,Poitiers,0.7799,blend,1
-2026-11-10,Liga A,Ferro,San Martin,match,Ferro,0.7904,blend,0
 2026-11-10,Liga Leumit,Elitzur Shomron,Ramat Hasharon,match,Elitzur Shomron,0.6845,blend,0
-2026-11-11,Eurocup,Le Mans,San Pablo Burgos,hcap,Le Mans +3.5,0.6822,blend,1
+2026-11-11,NBA,Indiana Pacers,Washington Wizards,hcap,Indiana Pacers -2.5,0.5697,blend,1
 2026-11-11,NBA,New Orleans Pelicans,Brooklyn Nets,hcap,New Orleans Pelicans -1,0.5975,blend,0
 2026-11-11,NBA,Utah Jazz,Orlando Magic,hcap,Orlando Magic +1.5,0.6095,blend,1
-2026-11-11,NBA,New York Knicks,Cleveland Cavaliers,hcap,New York Knicks +4.5,0.6262,blend,0
 2026-11-11,NBA,Houston Rockets,Golden State Warriors,hcap,Houston Rockets +1.5,0.628,blend,1
 2026-11-11,Eurocup,Siauliai,Tenerife,hcap,Tenerife -3.5,0.677,blend,1
+2026-11-11,Eurocup,Le Mans,San Pablo Burgos,hcap,Le Mans +3.5,0.6822,blend,1
 2026-11-11,B League,Akita,Ibaraki Robots,hcap,Ibaraki Robots -1.5,0.7118,blend,1
-2026-11-11,European Championship Women,Turkey W,Montenegro W,hcap,Turkey W +4.5,0.8187,blend,1
+2026-11-11,B League,Alvark,Nagasaki,hcap,Alvark +3.5,0.7543,blend,1
 2026-11-11,European Championship Women,Italy W,Slovenia W,hcap,Italy W +2.5,0.7226,blend,1
 2026-11-11,NBB,Minas,Unifacisa,hcap,Minas -1.5,0.7345,blend,1
-2026-11-11,B League,Alvark,Nagasaki,hcap,Alvark +3.5,0.7543,blend,1
+2026-11-11,NBA,Memphis Grizzlies,Denver Nuggets,hcap,Denver Nuggets +1.5,0.565,blend,1
 2026-11-11,Euroleague,Partizan Mozzart Bet,Baskonia,hcap,Partizan Mozzart Bet +4.5,0.76,blend,1
 2026-11-11,Eurocup,Aris,Rigas Zelli,hcap,Aris +4.5,0.8135,blend,1
 2026-11-11,Champions League,Murcia,Bamberg,hcap,Murcia +4.5,0.8175,blend,1
-2026-11-11,NBA,Indiana Pacers,Washington Wizards,hcap,Indiana Pacers -2.5,0.5697,blend,1
+2026-11-11,European Championship Women,Turkey W,Montenegro W,hcap,Turkey W +4.5,0.8187,blend,1
 2026-11-11,NBL,South East Melbourne,Illawarra Hawks,hcap,South East Melbourne +2.5,0.714,blend,0
 2026-11-11,NBA,Portland Trail Blazers,Oklahoma City Thunder,hcap,Portland Trail Blazers +3.5,0.5156,blend,1
-2026-11-11,NBA,Memphis Grizzlies,Denver Nuggets,hcap,Denver Nuggets +1.5,0.565,blend,1
+2026-11-11,NBA,New York Knicks,Cleveland Cavaliers,hcap,New York Knicks +4.5,0.6262,blend,0
 2026-11-11,NBB,Minas,Unifacisa,match,Minas,0.78,blend,1
 2026-11-11,NBA,Portland Trail Blazers,Oklahoma City Thunder,match,Oklahoma City Thunder,0.5353,blend,0
 2026-11-11,B League,Alvark,Nagasaki,match,Alvark,0.8087,blend,1
@@ -2085,58 +2085,57 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-11,Euroleague,Partizan Mozzart Bet,Baskonia,match,Partizan Mozzart Bet,0.7513,blend,1
 2026-11-11,Serie A2,Libertas Livorno,Brindisi,match,Libertas Livorno,0.7572,blend,0
 2026-11-11,Suomen Cup,Kataja,Kouvot Kouvola,match,Kataja,0.7105,blend,1
-2026-11-12,NBA,Minnesota Timberwolves,Dallas Mavericks,hcap,Minnesota Timberwolves +1.5,0.6657,blend,1
+2026-11-12,NBA,Phoenix Suns,Charlotte Hornets,hcap,Phoenix Suns +2.5,0.6654,blend,1
+2026-11-12,B League,Altiri Chiba,Yokohama,hcap,Altiri Chiba -2.5,0.561,blend,1
+2026-11-12,I Divisioona A,Lappeenranta,Pyrinto Akatemia,hcap,Lappeenranta -1.5,0.5698,blend,1
 2026-11-12,FIBA Europe Cup,Parnu,Keravnos,hcap,Keravnos +2.5,0.589,blend,1
 2026-11-12,Euroleague,Olimpia Milano,Zalgiris Kaunas,hcap,Zalgiris Kaunas +1,0.6064,blend,1
 2026-11-12,Premier league,Stjarnan,Keflavik,hcap,Stjarnan +3.5,0.6224,blend,1
-2026-11-12,I Divisioona A,Lappeenranta,Pyrinto Akatemia,hcap,Lappeenranta -1.5,0.5698,blend,1
 2026-11-12,NBB,Caxias do Sul,Pato,hcap,Caxias do Sul -2.5,0.6348,blend,0
-2026-11-12,NBA,Phoenix Suns,Charlotte Hornets,hcap,Phoenix Suns +2.5,0.6654,blend,1
-2026-11-12,Euroleague,Olympiacos,Dubai,hcap,Olympiacos +2.5,0.6677,blend,1
-2026-11-12,Premier league,KR Basket,Hottur,hcap,KR Basket -4.5,0.8559,blend,1
+2026-11-12,NBA,Minnesota Timberwolves,Dallas Mavericks,hcap,Minnesota Timberwolves +1.5,0.6657,blend,1
+2026-11-12,B League,Toyama,Osaka,hcap,Toyama +3.5,0.8179,blend,1
+2026-11-12,Basketligaen,Randers,Team FOG Naestved,hcap,Team FOG Naestved +3.5,0.6705,blend,0
 2026-11-12,Euroleague,Real Madrid,Crvena Zvezda Meridianbet,hcap,Real Madrid -2.5,0.6738,blend,1
 2026-11-12,Premier league,Njardvik,Armann,hcap,Njardvik +1.5,0.6936,blend,1
-2026-11-12,Liga Uruguaya,Nacional,Urunday,hcap,Nacional +4.5,0.6962,blend,1
+2026-11-12,NBA,Philadelphia 76ers,Toronto Raptors,hcap,Philadelphia 76ers +5.5,0.7017,blend,1
 2026-11-12,Liga A,Atenas,San Lorenzo,hcap,Atenas +1.5,0.7082,blend,1
 2026-11-12,Euroleague,Valencia,Bayern,hcap,Valencia -2.5,0.7642,blend,1
-2026-11-12,B League,Toyama,Osaka,hcap,Toyama +3.5,0.8179,blend,1
-2026-11-12,B League,Altiri Chiba,Yokohama,hcap,Altiri Chiba -2.5,0.561,blend,1
-2026-11-12,Basketligaen,Randers,Team FOG Naestved,hcap,Team FOG Naestved +3.5,0.6705,blend,0
 2026-11-12,Super League,CSKA Moscow 2,Ufa,hcap,Ufa +1.5,0.5573,blend,1
-2026-11-12,NBA,Philadelphia 76ers,Toronto Raptors,hcap,Philadelphia 76ers +5.5,0.7017,blend,1
-2026-11-12,NBA,Washington Wizards,Detroit Pistons,match,Detroit Pistons,0.7903,blend,1
+2026-11-12,Premier league,KR Basket,Hottur,hcap,KR Basket -4.5,0.8559,blend,1
 2026-11-12,NBB,Botafogo,Franca,match,Franca,0.7971,blend,1
+2026-11-12,Liga Uruguaya,Nacional,Urunday,hcap,Nacional +4.5,0.6962,blend,1
+2026-11-12,Premier league,Njardvik,Armann,match,Njardvik,0.7802,blend,1
+2026-11-12,NBA,Washington Wizards,Detroit Pistons,match,Detroit Pistons,0.7903,blend,1
 2026-11-12,I Divisioona A,Lappeenranta,Pyrinto Akatemia,match,Lappeenranta,0.5629,blend,1
+2026-11-12,Euroleague,Olimpia Milano,Zalgiris Kaunas,match,Zalgiris Kaunas,0.5736,blend,1
 2026-11-12,FIBA Europe Cup,Parnu,Keravnos,match,Keravnos,0.5798,blend,1
 2026-11-12,B League,Altiri Chiba,Yokohama,match,Altiri Chiba,0.6043,blend,1
 2026-11-12,Premier league,Stjarnan,Keflavik,match,Stjarnan,0.612,blend,1
 2026-11-12,NBL,Adelaide,Melbourne United,match,Melbourne United,0.6145,blend,0
 2026-11-12,LNBP,Soles,Astros,match,Soles,0.616,blend,1
 2026-11-12,NBB,Caxias do Sul,Pato,match,Caxias do Sul,0.6347,blend,0
-2026-11-12,Basketligaen,Randers,Team FOG Naestved,match,Team FOG Naestved,0.6531,blend,0
-2026-11-12,Euroleague,Olimpia Milano,Zalgiris Kaunas,match,Zalgiris Kaunas,0.5736,blend,1
+2026-11-12,Euroleague,Olympiacos,Dubai,hcap,Olympiacos +2.5,0.6677,blend,1
+2026-11-12,Euroleague,Olympiacos,Dubai,match,Olympiacos,0.6651,blend,1
 2026-11-12,NBA,Minnesota Timberwolves,Dallas Mavericks,match,Minnesota Timberwolves,0.6668,blend,1
 2026-11-12,NBA,Phoenix Suns,Charlotte Hornets,match,Phoenix Suns,0.6773,blend,1
 2026-11-12,Liga Uruguaya,Nacional,Urunday,match,Nacional,0.6784,blend,1
 2026-11-12,Euroleague,Real Madrid,Crvena Zvezda Meridianbet,match,Real Madrid,0.6984,blend,1
 2026-11-12,Liga A,Atenas,San Lorenzo,match,Atenas,0.7287,blend,1
 2026-11-12,NBA,Philadelphia 76ers,Toronto Raptors,match,Philadelphia 76ers,0.7318,blend,1
+2026-11-12,Basketligaen,Randers,Team FOG Naestved,match,Team FOG Naestved,0.6531,blend,0
 2026-11-12,Euroleague,Valencia,Bayern,match,Valencia,0.7659,blend,1
-2026-11-12,Premier league,Njardvik,Armann,match,Njardvik,0.7802,blend,1
-2026-11-12,Euroleague,Olympiacos,Dubai,match,Olympiacos,0.6651,blend,1
 2026-11-13,NBA,Indiana Pacers,New York Knicks,hcap,New York Knicks -1.5,0.6345,blend,0
 2026-11-13,NBA,Chicago Bulls,Atlanta Hawks,hcap,Atlanta Hawks -3.5,0.6362,blend,0
 2026-11-13,NBA,Los Angeles Clippers,Oklahoma City Thunder,hcap,Oklahoma City Thunder +1.5,0.6668,blend,1
 2026-11-13,Pro B,Vichy,Quimper,hcap,Vichy -1.5,0.6933,blend,0
 2026-11-13,Korisliiga,Honka,Bisons Loimaa,hcap,Honka +2.5,0.6993,blend,0
 2026-11-13,Liga Leumit,Maccabi Petah Tikva,Elitzur Yavne,hcap,Maccabi Petah Tikva +1.5,0.6996,blend,1
-2026-11-13,NBA,San Antonio Spurs,Golden State Warriors,hcap,San Antonio Spurs +6.5,0.759,blend,1
-2026-11-13,NBL,Cairns Taipans,Sydney,hcap,Sydney +1.5,0.7222,blend,0
-2026-11-13,NBA,Orlando Magic,Milwaukee Bucks,hcap,Orlando Magic +4.5,0.7479,blend,1
 2026-11-13,Euroleague,Panathinaikos,Barcelona,hcap,Panathinaikos +4.5,0.7501,blend,1
+2026-11-13,NBL,Cairns Taipans,Sydney,hcap,Sydney +1.5,0.7222,blend,0
+2026-11-13,NBA,New Orleans Pelicans,Memphis Grizzlies,hcap,Memphis Grizzlies -1,0.584,blend,1
+2026-11-13,NBA,San Antonio Spurs,Golden State Warriors,hcap,San Antonio Spurs +6.5,0.759,blend,1
 2026-11-13,Pro B,Denain-Voltaire,Caen,hcap,Denain-Voltaire +4.5,0.7693,blend,1
 2026-11-13,SLB,London Lions,Surrey 89ers,hcap,London Lions +6.5,0.7939,blend,1
-2026-11-13,NBA,New Orleans Pelicans,Memphis Grizzlies,hcap,Memphis Grizzlies -1,0.584,blend,1
 2026-11-13,Basketligan,BC Lulea,Sodertalje,hcap,BC Lulea +1.5,0.7153,blend,1
 2026-11-13,NBA,Miami Heat,Cleveland Cavaliers,hcap,Miami Heat +3.5,0.5574,blend,1
 2026-11-13,NBA,Houston Rockets,Utah Jazz,hcap,Houston Rockets -3.5,0.8601,blend,1
@@ -2146,66 +2145,67 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-13,NBA,New Orleans Pelicans,Memphis Grizzlies,match,Memphis Grizzlies,0.5902,blend,1
 2026-11-13,NBA,Indiana Pacers,New York Knicks,match,New York Knicks,0.6036,blend,0
 2026-11-13,NBA,Chicago Bulls,Atlanta Hawks,match,Atlanta Hawks,0.6915,blend,0
-2026-11-13,Pro B,Vichy,Quimper,match,Vichy,0.7181,blend,0
-2026-11-13,Liga Leumit,Maccabi Rehovot,Maccabi Raanana,match,Maccabi Rehovot,0.7258,blend,0
 2026-11-13,Liga Leumit,Maccabi Petah Tikva,Elitzur Yavne,match,Maccabi Petah Tikva,0.7097,blend,1
-2026-11-13,W League Women,Chanson V-Magic W,Toyota Antelopes W,match,Toyota Antelopes W,0.7335,blend,0
-2026-11-13,Pro A,Giessen,Nurnberger,match,Giessen,0.7438,blend,1
-2026-11-13,Basketligan,BC Lulea,Sodertalje,match,BC Lulea,0.7517,blend,1
-2026-11-13,Korisliiga,Honka,Bisons Loimaa,match,Honka,0.7576,blend,0
-2026-11-13,NBA,Orlando Magic,Milwaukee Bucks,match,Orlando Magic,0.7648,blend,1
-2026-11-13,Prva A Liga,Tivat,Sutjeska,match,Sutjeska,0.7665,blend,1
+2026-11-13,Pro B,Vichy,Quimper,match,Vichy,0.7181,blend,0
+2026-11-13,NBA,Orlando Magic,Milwaukee Bucks,hcap,Orlando Magic +4.5,0.7479,blend,1
 2026-11-13,NBL,Cairns Taipans,Sydney,match,Sydney,0.7334,blend,0
-2026-11-14,ACB,Joventut Badalona,Basket Zaragoza,hcap,Joventut Badalona +3.5,0.7181,blend,1
+2026-11-13,Prva A Liga,Tivat,Sutjeska,match,Sutjeska,0.7665,blend,1
+2026-11-13,NBA,Orlando Magic,Milwaukee Bucks,match,Orlando Magic,0.7648,blend,1
+2026-11-13,Korisliiga,Honka,Bisons Loimaa,match,Honka,0.7576,blend,0
+2026-11-13,Liga Leumit,Maccabi Rehovot,Maccabi Raanana,match,Maccabi Rehovot,0.7258,blend,0
+2026-11-13,Pro A,Giessen,Nurnberger,match,Giessen,0.7438,blend,1
+2026-11-13,W League Women,Chanson V-Magic W,Toyota Antelopes W,match,Toyota Antelopes W,0.7335,blend,0
+2026-11-13,Basketligan,BC Lulea,Sodertalje,match,BC Lulea,0.7517,blend,1
 2026-11-14,NBL,Melbourne United,South East Melbourne,hcap,Melbourne United +2.5,0.6981,blend,1
 2026-11-14,Korisliiga,Kouvot Kouvola,Salon Vilpas,hcap,Salon Vilpas -1.5,0.7015,blend,0
 2026-11-14,NBL W,Canberra Capitals W,Townsville W,hcap,Townsville W +2.5,0.7051,blend,1
 2026-11-14,ACB,Breogan,San Pablo Burgos,hcap,Breogan +5.5,0.7122,blend,1
+2026-11-14,ACB,Joventut Badalona,Basket Zaragoza,hcap,Joventut Badalona +3.5,0.7181,blend,1
 2026-11-14,Basket League,AEK Athens,Lefkadas,hcap,AEK Athens +4.5,0.7466,blend,1
-2026-11-14,Primera FEB,Alicante,Fibwi Palma,hcap,Alicante -4.5,0.8601,blend,1
-2026-11-14,BBL,Ulm,Jena,hcap,Ulm +4.5,0.7625,blend,1
-2026-11-14,B League,SeaHorses Mikawa,Toyama,hcap,SeaHorses Mikawa +4.5,0.7709,blend,1
+2026-11-14,Liga Leumit,Ironi Nahariya,Maccabi Kiryat Gat,hcap,Ironi Nahariya -1.5,0.7623,blend,1
+2026-11-14,LNB,Limoges,Paris,hcap,Paris -2.5,0.688,blend,1
 2026-11-14,Latvia-Estonian League,Valmiera Glass Via,BK Liepaja,hcap,Valmiera Glass Via +4.5,0.7756,blend,1
 2026-11-14,LNB,Chalon/Saone,Boulazac,hcap,Chalon/Saone +3.5,0.8011,blend,1
 2026-11-14,BNXT League,Antwerp Giants,Brussels Basketball,hcap,Antwerp Giants +2.5,0.824,blend,1
 2026-11-14,NBB,Corinthians Paulista,Osasco,hcap,Corinthians Paulista +6.5,0.8439,blend,1
-2026-11-14,Liga Leumit,Ironi Nahariya,Maccabi Kiryat Gat,hcap,Ironi Nahariya -1.5,0.7623,blend,1
+2026-11-14,Primera FEB,Alicante,Fibwi Palma,hcap,Alicante -4.5,0.8601,blend,1
+2026-11-14,BBL,Ulm,Jena,hcap,Ulm +4.5,0.7625,blend,1
+2026-11-14,B League,SeaHorses Mikawa,Toyama,hcap,SeaHorses Mikawa +4.5,0.7709,blend,1
 2026-11-14,LPB,Sporting CP,CD Povoa,hcap,Sporting CP -1.5,0.6839,blend,1
-2026-11-14,LNB,Limoges,Paris,hcap,Paris -2.5,0.688,blend,1
 2026-11-14,NBL,Sydney,New Zealand Breakers,match,Sydney,0.8025,blend,1
-2026-11-14,ABA League,Zadar,Partizan Mozzart Bet,match,Partizan Mozzart Bet,0.8172,blend,0
 2026-11-14,NBA,Memphis Grizzlies,Brooklyn Nets,match,Memphis Grizzlies,0.6081,blend,1
 2026-11-14,Liga A,Gimnasia,Platense,match,Gimnasia,0.7622,blend,1
-2026-11-14,Superettan,Trelleborg,Malbas,match,Trelleborg,0.7636,blend,0
+2026-11-14,ABA League,Zadar,Partizan Mozzart Bet,match,Partizan Mozzart Bet,0.8172,blend,0
+2026-11-14,TBL,OGM Ormanspor,Ankara Kolejliler,match,OGM Ormanspor,0.7655,blend,1
 2026-11-14,TBL,Buyukcekmece,Balikesir,match,Buyukcekmece,0.7679,blend,1
 2026-11-14,Primera FEB,Zamora,Palencia,match,Palencia,0.7771,blend,1
-2026-11-14,BNXT League,Okapi Aalst,Den Bosch,match,Okapi Aalst,0.78,blend,1
-2026-11-14,TBL,OGM Ormanspor,Ankara Kolejliler,match,OGM Ormanspor,0.7655,blend,1
+2026-11-14,Superettan,Trelleborg,Malbas,match,Trelleborg,0.7636,blend,0
+2026-11-14,Tauihi Women,Mainland Pouakai W,Northern Kahu W,match,Mainland Pouakai W,0.7845,blend,1
 2026-11-14,Liga Leumit,Ironi Nahariya,Maccabi Kiryat Gat,match,Ironi Nahariya,0.7881,blend,1
 2026-11-14,ACB,Breogan,San Pablo Burgos,match,Breogan,0.7884,blend,1
 2026-11-14,Latvia-Estonian League,Valmiera Glass Via,BK Liepaja,match,Valmiera Glass Via,0.7888,blend,1
-2026-11-14,NBL W,Southside W,Perth Lynx W,match,Perth Lynx W,0.7894,blend,1
 2026-11-14,First League,Sloga,OKK Beograd,match,Sloga,0.7902,blend,1
 2026-11-14,Basket League,AEK Athens,Lefkadas,match,AEK Athens,0.8018,blend,0
-2026-11-14,Tauihi Women,Mainland Pouakai W,Northern Kahu W,match,Mainland Pouakai W,0.7845,blend,1
-2026-11-15,ABA League,KK Bosna,Mega Basket,hcap,KK Bosna +4.5,0.7333,blend,1
+2026-11-14,BNXT League,Okapi Aalst,Den Bosch,match,Okapi Aalst,0.78,blend,1
+2026-11-14,NBL W,Southside W,Perth Lynx W,match,Perth Lynx W,0.7894,blend,1
+2026-11-15,BBL,Chemnitz,Basketball Braunschweig,hcap,Chemnitz -2.5,0.7421,blend,1
 2026-11-15,NBA,Philadelphia 76ers,Indiana Pacers,hcap,Philadelphia 76ers -1.5,0.6923,blend,1
 2026-11-15,Serie A2,Pesaro,Vigevano,hcap,Pesaro +1.5,0.7173,blend,0
 2026-11-15,Lega A,Basket Napoli,Trieste,hcap,Basket Napoli +3.5,0.7204,blend,1
-2026-11-15,NBA,Toronto Raptors,New York Knicks,hcap,New York Knicks +1.5,0.5797,blend,1
+2026-11-15,Lega A,Treviso,Scafati,hcap,Treviso -2.5,0.7256,blend,1
 2026-11-15,Premijer liga,Kvarner,Alkar,hcap,Kvarner +1.5,0.726,blend,0
-2026-11-15,BBL,Chemnitz,Basketball Braunschweig,hcap,Chemnitz -2.5,0.7421,blend,1
-2026-11-15,LKL,Rytas,Jonava,hcap,Rytas +6.5,0.8304,blend,1
-2026-11-15,NBA,Boston Celtics,Dallas Mavericks,hcap,Boston Celtics +6.5,0.7904,blend,1
+2026-11-15,ABA League,KK Bosna,Mega Basket,hcap,KK Bosna +4.5,0.7333,blend,1
+2026-11-15,NBA,Toronto Raptors,New York Knicks,hcap,New York Knicks +1.5,0.5797,blend,1
 2026-11-15,ABA League,Crvena Zvezda Meridianbet,Cedevita Olimpija,hcap,Crvena Zvezda Meridianbet +3.5,0.7968,blend,1
 2026-11-15,European Championship Women,Sweden W,Belgium W,hcap,Belgium W -2.5,0.8153,blend,1
 2026-11-15,ABA League,Dubai,Spartak Subotica,hcap,Dubai +2.5,0.8202,blend,1
 2026-11-15,Basketbol Süper Ligi,Besiktas,Bursaspor,hcap,Besiktas +2.5,0.8233,blend,1
 2026-11-15,ACB,Barcelona,Obradoiro CAB,hcap,Barcelona +4.5,0.8291,blend,1
+2026-11-15,LKL,Rytas,Jonava,hcap,Rytas +6.5,0.8304,blend,1
 2026-11-15,ACB,Valencia,Leyma Coruna,hcap,Valencia -3.5,0.9,blend,1
-2026-11-15,Basket League,Peristeri,Mykonos,hcap,Peristeri +1.5,0.7546,blend,1
+2026-11-15,NBA,Boston Celtics,Dallas Mavericks,hcap,Boston Celtics +6.5,0.7904,blend,1
 2026-11-15,NBA,Los Angeles Clippers,Charlotte Hornets,hcap,Los Angeles Clippers +1.5,0.5142,blend,1
-2026-11-15,Lega A,Treviso,Scafati,hcap,Treviso -2.5,0.7256,blend,1
+2026-11-15,Basket League,Peristeri,Mykonos,hcap,Peristeri +1.5,0.7546,blend,1
 2026-11-15,Basket League,Peristeri,Mykonos,match,Peristeri,0.7807,blend,1
 2026-11-15,1. Liga,Jindrichuv Hradec,Sokol Prazsky,match,Jindrichuv Hradec,0.8199,blend,1
 2026-11-15,NBA,Los Angeles Clippers,Charlotte Hornets,match,Los Angeles Clippers,0.5148,blend,1
@@ -2398,12 +2398,12 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-20,NBA,Utah Jazz,Phoenix Suns,hcap,Phoenix Suns +1.5,0.6134,blend,1
 2026-11-20,Pro B,Orleans,Poitiers,hcap,Orleans +4.5,0.7327,blend,1
 2026-11-20,NBA,Chicago Bulls,Washington Wizards,hcap,Chicago Bulls +1.5,0.5915,blend,0
-2026-11-20,NBA,Atlanta Hawks,Charlotte Hornets,match,Atlanta Hawks,0.6524,blend,1
-2026-11-20,TKBL Women,Gallardo W,Emlak Konut Gelisim 2 W,match,Gallardo W,0.8082,blend,1
 2026-11-20,NBA,Denver Nuggets,Houston Rockets,hcap,Denver Nuggets -1.5,0.5264,blend,1
+2026-11-20,TKBL Women,Gallardo W,Emlak Konut Gelisim 2 W,match,Gallardo W,0.8082,blend,1
+2026-11-20,NBA,Denver Nuggets,Houston Rockets,match,Denver Nuggets,0.5636,blend,1
 2026-11-20,NBA,Utah Jazz,Phoenix Suns,match,Phoenix Suns,0.6232,blend,1
 2026-11-20,NBA,Brooklyn Nets,Orlando Magic,match,Orlando Magic,0.6447,blend,1
-2026-11-20,NBA,Denver Nuggets,Houston Rockets,match,Denver Nuggets,0.5636,blend,1
+2026-11-20,NBA,Atlanta Hawks,Charlotte Hornets,match,Atlanta Hawks,0.6524,blend,1
 2026-11-20,Pro B,Aix Maurienne,Ada Blois,match,Ada Blois,0.7032,blend,1
 2026-11-20,NBA,Cleveland Cavaliers,Indiana Pacers,match,Cleveland Cavaliers,0.7036,blend,1
 2026-11-20,Korisliiga,Salon Vilpas,Karhu Basket,match,Salon Vilpas,0.7104,blend,1
@@ -2435,6 +2435,7 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-21,NBA,Dallas Mavericks,Los Angeles Clippers,hcap,Dallas Mavericks +1.5,0.6416,blend,1
 2026-11-21,BNXT League,Antwerp Giants,Spirou Charleroi,match,Antwerp Giants,0.831,blend,1
 2026-11-21,NBA,New York Knicks,Portland Trail Blazers,hcap,New York Knicks -2.5,0.6128,blend,0
+2026-11-21,NBA,Dallas Mavericks,Los Angeles Clippers,match,Dallas Mavericks,0.6503,blend,1
 2026-11-21,NBA,New York Knicks,Portland Trail Blazers,match,New York Knicks,0.6575,blend,1
 2026-11-21,NBA,Minnesota Timberwolves,Memphis Grizzlies,match,Minnesota Timberwolves,0.662,blend,1
 2026-11-21,SB League,Neuchatel,SAM Massagno,match,SAM Massagno,0.7548,blend,1
@@ -2449,147 +2450,146 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-21,BBL,Trier,Chemnitz,match,Trier,0.8087,blend,0
 2026-11-21,ABA League,Spartak Subotica,Vienna Basket,match,Spartak Subotica,0.8132,blend,1
 2026-11-21,NBL,Melbourne United,New Zealand Breakers,match,Melbourne United,0.7689,blend,1
-2026-11-21,NBA,Dallas Mavericks,Los Angeles Clippers,match,Dallas Mavericks,0.6503,blend,1
-2026-11-22,SLB,Manchester Basketball,London Lions,hcap,London Lions +1.5,0.7078,blend,1
-2026-11-22,NBA,Miami Heat,Oklahoma City Thunder,hcap,Miami Heat -1,0.581,blend,1
+2026-11-22,NBA,New York Knicks,Indiana Pacers,hcap,New York Knicks +4.5,0.7239,blend,1
 2026-11-22,Liga Femenina W,Gernika Bizkaia W,Cadi La Seu W,hcap,Gernika Bizkaia W +3.5,0.683,blend,1
-2026-11-22,NBA,Utah Jazz,Dallas Mavericks,hcap,Utah Jazz +2.5,0.5028,blend,1
+2026-11-22,NBA,Miami Heat,Oklahoma City Thunder,hcap,Miami Heat -1,0.581,blend,1
 2026-11-22,LNB,Lyon-Villeurbanne,JL Bourg,hcap,Lyon-Villeurbanne -2.5,0.6871,blend,0
 2026-11-22,Liga Femenina W,Araski W,Perfumerias Avenida W,hcap,Perfumerias Avenida W -3.5,0.6921,blend,1
 2026-11-22,LFB W,Lattes Montpellier W,Landerneau Bretagne W,hcap,Lattes Montpellier W +2.5,0.6989,blend,1
 2026-11-22,BBL,Bonn,Ulm,hcap,Bonn -2.5,0.6989,blend,1
-2026-11-22,NBB,Brasilia,Pato,hcap,Brasilia +2.5,0.8519,blend,1
-2026-11-22,LPB,Benfica,Ovarense,hcap,Benfica +3.5,0.777,blend,1
+2026-11-22,SLB,Manchester Basketball,London Lions,hcap,London Lions +1.5,0.7078,blend,1
+2026-11-22,Serie A2,Cento,Fortitudo Bologna,hcap,Fortitudo Bologna +1.5,0.7388,blend,1
+2026-11-22,Liga Femenina W,Jairis W,Estudiantes W,hcap,Jairis W +2.5,0.8675,blend,1
 2026-11-22,ABA League,Buducnost,Siroki Brijeg,hcap,Buducnost +6.5,0.78,blend,1
 2026-11-22,LKL,Rytas,Juventus,hcap,Rytas +4.5,0.7809,blend,1
 2026-11-22,NBB,Mogi,Paulistano,hcap,Mogi +2.5,0.8166,blend,1
 2026-11-22,ACB,Real Madrid,Joventut Badalona,hcap,Real Madrid +3.5,0.8246,blend,1
 2026-11-22,ACB,Valencia,Breogan,hcap,Valencia +2.5,0.8353,blend,1
-2026-11-22,Liga Femenina W,Jairis W,Estudiantes W,hcap,Jairis W +2.5,0.8675,blend,1
+2026-11-22,NBB,Brasilia,Pato,hcap,Brasilia +2.5,0.8519,blend,1
 2026-11-22,LNB,Paris,Gravelines-Dunkerque,hcap,Paris -2.5,0.9125,blend,1
+2026-11-22,NBA,Utah Jazz,Dallas Mavericks,hcap,Utah Jazz +2.5,0.5028,blend,1
+2026-11-22,LPB,Benfica,Ovarense,hcap,Benfica +3.5,0.777,blend,1
 2026-11-22,NBB,Brasilia,Pato,match,Brasilia,0.838,blend,1
-2026-11-22,Serie A2,Cento,Fortitudo Bologna,hcap,Fortitudo Bologna +1.5,0.7388,blend,1
-2026-11-22,NBB,Mogi,Paulistano,match,Mogi,0.8259,blend,1
-2026-11-22,NBA,New York Knicks,Indiana Pacers,hcap,New York Knicks +4.5,0.7239,blend,1
-2026-11-22,LKL,Rytas,Juventus,match,Rytas,0.7864,blend,1
+2026-11-22,NBA,Miami Heat,Oklahoma City Thunder,match,Miami Heat,0.5947,blend,1
 2026-11-22,Liga Femenina W,Estepona W,Celta W,match,Estepona W,0.7919,blend,1
 2026-11-22,NBA,Utah Jazz,Dallas Mavericks,match,Dallas Mavericks,0.5187,blend,1
 2026-11-22,NBA,Atlanta Hawks,Detroit Pistons,match,Detroit Pistons,0.5468,blend,0
-2026-11-22,NBA,Miami Heat,Oklahoma City Thunder,match,Miami Heat,0.5947,blend,1
-2026-11-22,NBA,Golden State Warriors,Boston Celtics,match,Boston Celtics,0.7387,blend,0
+2026-11-22,NBA,Washington Wizards,Orlando Magic,match,Orlando Magic,0.6513,blend,0
+2026-11-22,NBB,Mogi,Paulistano,match,Mogi,0.8259,blend,1
 2026-11-22,Basketligan W,Brahe W,AIK Basket W,match,AIK Basket W,0.7515,blend,1
 2026-11-22,LKL,Lietkabelis,Zalgiris Kaunas,match,Zalgiris Kaunas,0.7533,blend,1
 2026-11-22,NBA,New York Knicks,Indiana Pacers,match,New York Knicks,0.7556,blend,1
 2026-11-22,Segunda FEB,Benicarlo,Sol Girones Bisbal,match,Benicarlo,0.763,blend,1
-2026-11-22,NBA,Washington Wizards,Orlando Magic,match,Orlando Magic,0.6513,blend,0
-2026-11-22,NBA,Chicago Bulls,Denver Nuggets,match,Denver Nuggets,0.7663,blend,1
 2026-11-22,ZBL W,Trutnov W,Hradec Kralove W,match,Trutnov W,0.764,blend,0
-2026-11-22,Serie A2,Libertas Livorno,Sassari,match,Libertas Livorno,0.7773,blend,1
-2026-11-22,W League Women,Toyota Antelopes W,Eneos Sunflowers W,match,Toyota Antelopes W,0.7745,blend,1
-2026-11-22,LFB Women,Uniao Sportiva W,Quinta Dos Lombos W,match,Quinta Dos Lombos W,0.7741,blend,0
-2026-11-22,VTB United League,CSKA Moscow,Unics Kazan,match,CSKA Moscow,0.7791,blend,1
-2026-11-22,Serie A1 W,San Giovanni W,Venezia W,match,Venezia W,0.7721,blend,1
-2026-11-22,Basketligan W,Visby W,Ostersund W,match,Ostersund W,0.7692,blend,0
-2026-11-22,Serie A2,Sebastiani Rieti,Urania Milano,match,Sebastiani Rieti,0.768,blend,1
+2026-11-22,NBA,Golden State Warriors,Boston Celtics,match,Boston Celtics,0.7387,blend,0
 2026-11-22,1 Liga,Leszno,Krosno,match,Leszno,0.7668,blend,1
-2026-11-23,WCBA Women,Shanghai W,Jiangsu Phoenix W,hcap,Shanghai W +2.5,0.5223,blend,1
+2026-11-22,Serie A2,Sebastiani Rieti,Urania Milano,match,Sebastiani Rieti,0.768,blend,1
+2026-11-22,Basketligan W,Visby W,Ostersund W,match,Ostersund W,0.7692,blend,0
+2026-11-22,Serie A1 W,San Giovanni W,Venezia W,match,Venezia W,0.7721,blend,1
+2026-11-22,LFB Women,Uniao Sportiva W,Quinta Dos Lombos W,match,Quinta Dos Lombos W,0.7741,blend,0
+2026-11-22,W League Women,Toyota Antelopes W,Eneos Sunflowers W,match,Toyota Antelopes W,0.7745,blend,1
+2026-11-22,Serie A2,Libertas Livorno,Sassari,match,Libertas Livorno,0.7773,blend,1
+2026-11-22,VTB United League,CSKA Moscow,Unics Kazan,match,CSKA Moscow,0.7791,blend,1
+2026-11-22,LKL,Rytas,Juventus,match,Rytas,0.7864,blend,1
+2026-11-22,NBA,Chicago Bulls,Denver Nuggets,match,Denver Nuggets,0.7663,blend,1
 2026-11-23,Premier League W,Njardvik W,Haukar W,hcap,Njardvik W -2,0.5395,blend,0
 2026-11-23,NBA,Philadelphia 76ers,Portland Trail Blazers,hcap,Philadelphia 76ers -1.5,0.5667,blend,0
 2026-11-23,WCBA Women,Shandong W,Sichuan W,hcap,Sichuan W -1.5,0.6041,blend,0
 2026-11-23,NBA,New Orleans Pelicans,Phoenix Suns,hcap,Phoenix Suns +2,0.6163,blend,1
-2026-11-23,NBA,Indiana Pacers,Oklahoma City Thunder,hcap,Oklahoma City Thunder +1.5,0.632,blend,0
-2026-11-23,NBA,Sacramento Kings,San Antonio Spurs,match,San Antonio Spurs,0.8112,blend,1
+2026-11-23,NBA,Charlotte Hornets,Memphis Grizzlies,hcap,Memphis Grizzlies +1.5,0.6299,blend,1
+2026-11-23,NBA,Minnesota Timberwolves,Brooklyn Nets,hcap,Minnesota Timberwolves +5.5,0.7729,blend,1
 2026-11-23,WKBL W,S-Birds W,Hana Bank W,hcap,S-Birds W +4.5,0.7425,blend,1
 2026-11-23,NBA,Toronto Raptors,Milwaukee Bucks,hcap,Toronto Raptors +5.5,0.7528,blend,1
-2026-11-23,NBA,Minnesota Timberwolves,Brooklyn Nets,hcap,Minnesota Timberwolves +5.5,0.7729,blend,1
-2026-11-23,NBA,Los Angeles Lakers,Utah Jazz,hcap,Los Angeles Lakers +6.5,0.7818,blend,1
-2026-11-23,NBA,Charlotte Hornets,Memphis Grizzlies,hcap,Memphis Grizzlies +1.5,0.6299,blend,1
-2026-11-23,NBA,Toronto Raptors,Milwaukee Bucks,match,Toronto Raptors,0.8045,blend,0
 2026-11-23,NBA,Houston Rockets,Los Angeles Clippers,hcap,Houston Rockets +5.5,0.7724,blend,1
-2026-11-23,WKBL W,S-Birds W,Hana Bank W,match,S-Birds W,0.7724,blend,1
-2026-11-23,Premier League W,Njardvik W,Haukar W,match,Njardvik W,0.5582,blend,0
+2026-11-23,NBA,Los Angeles Lakers,Utah Jazz,hcap,Los Angeles Lakers +6.5,0.7818,blend,1
+2026-11-23,WCBA Women,Shanghai W,Jiangsu Phoenix W,hcap,Shanghai W +2.5,0.5223,blend,1
+2026-11-23,NBA,Indiana Pacers,Oklahoma City Thunder,hcap,Oklahoma City Thunder +1.5,0.632,blend,0
+2026-11-23,NBA,Sacramento Kings,San Antonio Spurs,match,San Antonio Spurs,0.8112,blend,1
 2026-11-23,NBA,New Orleans Pelicans,Phoenix Suns,match,Phoenix Suns,0.5811,blend,1
+2026-11-23,WCBA Women,Xinjiang W,Hebei W,match,Xinjiang W,0.7974,blend,1
+2026-11-23,NBA,Toronto Raptors,Milwaukee Bucks,match,Toronto Raptors,0.8045,blend,0
+2026-11-23,WCBA Women,Shanghai W,Jiangsu Phoenix W,match,Jiangsu Phoenix W,0.5222,blend,0
 2026-11-23,NBA,Philadelphia 76ers,Portland Trail Blazers,match,Philadelphia 76ers,0.5842,blend,0
 2026-11-23,WCBA Women,Shandong W,Sichuan W,match,Sichuan W,0.5872,blend,0
 2026-11-23,NBA,Charlotte Hornets,Memphis Grizzlies,match,Memphis Grizzlies,0.6055,blend,1
-2026-11-23,WCBA Women,Shanghai W,Jiangsu Phoenix W,match,Jiangsu Phoenix W,0.5222,blend,0
-2026-11-23,Premier League W,Keflavik W,KR Reykjavik W,match,KR Reykjavik W,0.6449,blend,1
 2026-11-23,NBA,Indiana Pacers,Oklahoma City Thunder,match,Oklahoma City Thunder,0.6292,blend,0
-2026-11-23,NBA,Chicago Bulls,Cleveland Cavaliers,match,Cleveland Cavaliers,0.7296,blend,0
-2026-11-23,WCBA Women,Xinjiang W,Hebei W,match,Xinjiang W,0.7974,blend,1
-2026-11-23,A1 Women,Giannina W,PAOK W,match,Giannina W,0.7121,blend,1
+2026-11-23,Premier League W,Njardvik W,Haukar W,match,Njardvik W,0.5582,blend,0
 2026-11-23,TKBL Women,Burhaniye W,Bodrum W,match,Burhaniye W,0.6911,blend,1
+2026-11-23,A1 Women,Giannina W,PAOK W,match,Giannina W,0.7121,blend,1
 2026-11-23,1 Liga,Polonia Warszawa,Bytom,match,Polonia Warszawa,0.7259,blend,1
-2026-11-24,NBA,Washington Wizards,Boston Celtics,match,Boston Celtics,0.7911,blend,1
-2026-11-24,NBL W,Perth Lynx W,Canberra Capitals W,hcap,Perth Lynx W +4.5,0.7734,blend,1
-2026-11-24,Euroleague,Crvena Zvezda Meridianbet,Virtus Bologna,hcap,Crvena Zvezda Meridianbet -2.5,0.7353,blend,0
-2026-11-24,NBA,Denver Nuggets,Dallas Mavericks,hcap,Denver Nuggets -3.5,0.6774,blend,0
-2026-11-24,Euroleague,Besiktas,Paris,hcap,Besiktas +1.5,0.6113,blend,0
-2026-11-24,NKL,Kretinga,Silute,hcap,Silute +1.5,0.5655,blend,0
-2026-11-24,Euroleague,Valencia,Panathinaikos,hcap,Valencia — draw no bet,0.5564,blend,0
-2026-11-24,Euroleague,Bayern,Maccabi Tel Aviv,hcap,Bayern -1.5,0.5532,blend,0
-2026-11-24,Euroleague,Barcelona,Fenerbahce,hcap,Fenerbahce +1.5,0.5064,blend,1
+2026-11-23,NBA,Chicago Bulls,Cleveland Cavaliers,match,Cleveland Cavaliers,0.7296,blend,0
+2026-11-23,WKBL W,S-Birds W,Hana Bank W,match,S-Birds W,0.7724,blend,1
+2026-11-23,Premier League W,Keflavik W,KR Reykjavik W,match,KR Reykjavik W,0.6449,blend,1
 2026-11-24,Liga Leumit,Ramat Hasharon,Elitzur Ashkelon,hcap,Elitzur Ashkelon +1.5,0.5013,blend,1
-2026-11-24,Euroleague,Lyon-Villeurbanne,Olimpia Milano,hcap,Lyon-Villeurbanne — draw no bet,0.5013,blend,0
+2026-11-24,Euroleague,Barcelona,Fenerbahce,hcap,Fenerbahce +1.5,0.5064,blend,1
+2026-11-24,Euroleague,Bayern,Maccabi Tel Aviv,hcap,Bayern -1.5,0.5532,blend,0
+2026-11-24,Euroleague,Valencia,Panathinaikos,hcap,Valencia — draw no bet,0.5564,blend,0
+2026-11-24,NKL,Kretinga,Silute,hcap,Silute +1.5,0.5655,blend,0
+2026-11-24,NBA,Denver Nuggets,Dallas Mavericks,hcap,Denver Nuggets -3.5,0.6774,blend,0
 2026-11-24,Liga Leumit,Elitzur Maccabi Netanya,Hapoel Haifa,hcap,Elitzur Maccabi Netanya -1.5,0.6258,blend,1
+2026-11-24,Euroleague,Crvena Zvezda Meridianbet,Virtus Bologna,hcap,Crvena Zvezda Meridianbet -2.5,0.7353,blend,0
+2026-11-24,NBL W,Perth Lynx W,Canberra Capitals W,hcap,Perth Lynx W +4.5,0.7734,blend,1
+2026-11-24,Euroleague,Lyon-Villeurbanne,Olimpia Milano,hcap,Lyon-Villeurbanne — draw no bet,0.5013,blend,0
+2026-11-24,Euroleague,Besiktas,Paris,hcap,Besiktas +1.5,0.6113,blend,0
+2026-11-24,NBA,Washington Wizards,Boston Celtics,match,Boston Celtics,0.7911,blend,1
 2026-11-24,Premier League,Grodno,Minsk,match,Grodno,0.745,blend,0
-2026-11-24,NBA,Denver Nuggets,Dallas Mavericks,match,Denver Nuggets,0.7279,blend,0
-2026-11-24,Euroleague,Crvena Zvezda Meridianbet,Virtus Bologna,match,Crvena Zvezda Meridianbet,0.7349,blend,0
 2026-11-24,NBA,Orlando Magic,Detroit Pistons,match,Detroit Pistons,0.5338,blend,1
+2026-11-24,Euroleague,Crvena Zvezda Meridianbet,Virtus Bologna,match,Crvena Zvezda Meridianbet,0.7349,blend,0
 2026-11-24,Euroleague,Bayern,Maccabi Tel Aviv,match,Bayern,0.5394,blend,0
 2026-11-24,Liga Femenina Women,Obras Sanitarias W,El Talar W,match,El Talar W,0.569,blend,1
-2026-11-24,NKL,Kretinga,Silute,match,Silute,0.6083,blend,0
-2026-11-24,Prva A Liga,Studentski Centar,Podgorica,match,Studentski Centar,0.6143,blend,0
 2026-11-24,WCBA Women,Liaoning W,Hefei W,match,Liaoning W,0.603,blend,1
-2026-11-24,Prva A Liga,Mornar Bar,Primorje,match,Mornar Bar,0.6364,blend,1
+2026-11-24,Prva A Liga,Studentski Centar,Podgorica,match,Studentski Centar,0.6143,blend,0
+2026-11-24,Liga Leumit,Elitzur Maccabi Netanya,Hapoel Haifa,match,Elitzur Maccabi Netanya,0.632,blend,1
+2026-11-24,NKL,Kretinga,Silute,match,Silute,0.6083,blend,0
 2026-11-24,Euroleague,Besiktas,Paris,match,Besiktas,0.6462,blend,0
 2026-11-24,NBA - G League,Capital City Go-Go,Long Island Nets,match,Long Island Nets,0.6482,blend,0
 2026-11-24,Prvenstvo BiH,Leotar Trebinje,Basket Zivinice,match,Leotar Trebinje,0.6515,blend,0
 2026-11-24,NKL,Jurbarkas,Vytis VDU,match,Jurbarkas,0.707,blend,0
-2026-11-24,Liga Leumit,Elitzur Maccabi Netanya,Hapoel Haifa,match,Elitzur Maccabi Netanya,0.632,blend,1
-2026-11-25,WKBL W,Woori WON W,KB Stars W,hcap,KB Stars W -1,0.5903,blend,1
-2026-11-25,NBA,Charlotte Hornets,Chicago Bulls,hcap,Charlotte Hornets -1.5,0.5539,blend,0
+2026-11-24,NBA,Denver Nuggets,Dallas Mavericks,match,Denver Nuggets,0.7279,blend,0
+2026-11-24,Prva A Liga,Mornar Bar,Primorje,match,Mornar Bar,0.6364,blend,1
+2026-11-25,Euroleague Women,Kibirkstis Vilnius W,Landes W,hcap,Kibirkstis Vilnius W +2.5,0.5927,blend,1
 2026-11-25,Euroleague Women,Emlak Konut W,Bourges W,hcap,Bourges W -2,0.5584,blend,0
 2026-11-25,NBA,Portland Trail Blazers,San Antonio Spurs,hcap,San Antonio Spurs +1,0.5747,blend,0
 2026-11-25,NBA,Philadelphia 76ers,Miami Heat,hcap,Philadelphia 76ers -1.5,0.5867,blend,1
-2026-11-25,Euroleague Women,Kibirkstis Vilnius W,Landes W,hcap,Kibirkstis Vilnius W +2.5,0.5927,blend,1
-2026-11-25,NBA,Milwaukee Bucks,Brooklyn Nets,hcap,Milwaukee Bucks +2,0.5223,blend,0
-2026-11-25,Euroleague,Olympiacos,Hapoel Tel Aviv,hcap,Olympiacos -1.5,0.6732,blend,1
+2026-11-25,WKBL W,Woori WON W,KB Stars W,hcap,KB Stars W -1,0.5903,blend,1
+2026-11-25,NBA,New York Knicks,Cleveland Cavaliers,hcap,New York Knicks -2,0.5929,blend,1
+2026-11-25,NBA,Charlotte Hornets,Chicago Bulls,hcap,Charlotte Hornets -1.5,0.5539,blend,0
 2026-11-25,NBA,Golden State Warriors,Sacramento Kings,hcap,Golden State Warriors -1.5,0.6735,blend,1
 2026-11-25,NBA,Memphis Grizzlies,Los Angeles Clippers,hcap,Memphis Grizzlies -1.5,0.6826,blend,1
 2026-11-25,Euroleague,Dubai,Partizan Mozzart Bet,hcap,Dubai +3.5,0.7057,blend,0
 2026-11-25,NBA,Houston Rockets,Phoenix Suns,hcap,Houston Rockets +5.5,0.7083,blend,1
-2026-11-25,Euroleague Women,Zaragoza W,Athinaikos W,hcap,Zaragoza W +4.5,0.7618,blend,1
-2026-11-25,NBA,New York Knicks,Cleveland Cavaliers,hcap,New York Knicks -2,0.5929,blend,1
-2026-11-25,NBA,Oklahoma City Thunder,Minnesota Timberwolves,hcap,Oklahoma City Thunder +2,0.5131,blend,0
 2026-11-25,Euroleague,Real Madrid,Zalgiris Kaunas,hcap,Real Madrid +3.5,0.7174,blend,1
-2026-11-25,EuroCup Women,Ostrava W,Keltern W,match,Keltern W,0.7701,blend,1
+2026-11-25,Euroleague Women,Zaragoza W,Athinaikos W,hcap,Zaragoza W +4.5,0.7618,blend,1
+2026-11-25,Euroleague,Olympiacos,Hapoel Tel Aviv,hcap,Olympiacos -1.5,0.6732,blend,1
+2026-11-25,NBA,Milwaukee Bucks,Brooklyn Nets,hcap,Milwaukee Bucks +2,0.5223,blend,0
+2026-11-25,NBA,Oklahoma City Thunder,Minnesota Timberwolves,match,Oklahoma City Thunder,0.5236,blend,0
 2026-11-25,EuroCup Women,Perfumerias Avenida W,Chartres W,match,Perfumerias Avenida W,0.7704,blend,1
 2026-11-25,NBA,Milwaukee Bucks,Brooklyn Nets,match,Milwaukee Bucks,0.5132,blend,0
-2026-11-25,NBA,Oklahoma City Thunder,Minnesota Timberwolves,match,Oklahoma City Thunder,0.5236,blend,0
-2026-11-25,NBA,Charlotte Hornets,Chicago Bulls,match,Charlotte Hornets,0.5805,blend,0
+2026-11-25,NBA,Portland Trail Blazers,San Antonio Spurs,match,San Antonio Spurs,0.5724,blend,0
+2026-11-25,NBA,Oklahoma City Thunder,Minnesota Timberwolves,hcap,Oklahoma City Thunder +2,0.5131,blend,0
 2026-11-25,NBA,Philadelphia 76ers,Miami Heat,match,Philadelphia 76ers,0.5964,blend,1
 2026-11-25,NBA,New York Knicks,Cleveland Cavaliers,match,New York Knicks,0.5972,blend,1
 2026-11-25,NBA,Golden State Warriors,Sacramento Kings,match,Golden State Warriors,0.6814,blend,1
-2026-11-25,NBA,Portland Trail Blazers,San Antonio Spurs,match,San Antonio Spurs,0.5724,blend,0
-2026-11-25,NBA,Memphis Grizzlies,Los Angeles Clippers,match,Memphis Grizzlies,0.7025,blend,1
+2026-11-25,EuroCup Women,KP Brno W,Cinkarna Celje W,match,Cinkarna Celje W,0.6878,blend,1
+2026-11-25,NBA,Charlotte Hornets,Chicago Bulls,match,Charlotte Hornets,0.5805,blend,0
 2026-11-25,Euroleague,Dubai,Partizan Mozzart Bet,match,Dubai,0.714,blend,0
 2026-11-25,Euroleague,Real Madrid,Zalgiris Kaunas,match,Real Madrid,0.7285,blend,1
 2026-11-25,Suomen Cup Women,Pyrinto W,Tapiolan Honka W,match,Pyrinto W,0.7452,blend,0
 2026-11-25,NBA,Houston Rockets,Phoenix Suns,match,Houston Rockets,0.7501,blend,1
 2026-11-25,Suomen Cup Women,Torpan Pojat Helsinki W,Kouvottaret W,match,Torpan Pojat Helsinki W,0.7671,blend,1
-2026-11-25,EuroCup Women,KP Brno W,Cinkarna Celje W,match,Cinkarna Celje W,0.6878,blend,1
+2026-11-25,EuroCup Women,Ostrava W,Keltern W,match,Keltern W,0.7701,blend,1
+2026-11-25,NBA,Memphis Grizzlies,Los Angeles Clippers,match,Memphis Grizzlies,0.7025,blend,1
 2026-11-26,NKL,Kauno Atletas,Ukmerges Stekas,hcap,Ukmerges Stekas +1,0.5361,blend,1
 2026-11-26,World Cup,Italy,Turkey,hcap,Turkey +4,0.5483,blend,0
 2026-11-26,NKL,Plunges Olimpas,Vytis VDU,hcap,Vytis VDU -1.5,0.5593,blend,0
 2026-11-26,WABA League Women,Sibenik W,Buducnost W,hcap,Buducnost W +2.5,0.5604,blend,1
 2026-11-26,EuroBasket,Norway,Belgium,hcap,Belgium +2.5,0.6982,blend,1
 2026-11-26,World Cup,Greece,Georgia,hcap,Greece +1.5,0.6917,blend,0
-2026-11-26,EuroBasket,North Macedonia,Cyprus,hcap,North Macedonia -4.5,0.9285,blend,0
 2026-11-26,World Cup,Portugal,Ukraine,hcap,Ukraine — draw no bet,0.5092,blend,0
+2026-11-26,EuroBasket,North Macedonia,Cyprus,hcap,North Macedonia -4.5,0.9285,blend,0
 2026-11-26,World Cup,Uruguay,Canada,hcap,Canada -2.5,0.6441,blend,0
 2026-11-26,Energa Basket Liga W,Bochnia W,Polonia Warszawa W,match,Bochnia W,0.7491,blend,0
-2026-11-26,EuroBasket,Slovakia,Switzerland,match,Slovakia,0.7482,blend,0
+2026-11-26,NKL,Jurbarkas,Suduva-Mantinga,match,Suduva-Mantinga,0.5295,blend,0
 2026-11-26,WCBA Women,Wuhan W,Hebei W,match,Wuhan W,0.6959,blend,0
 2026-11-26,World Cup,Uruguay,Canada,match,Canada,0.6881,blend,0
 2026-11-26,EuroCup Women,Namur W,MBK Ruzomberok W,match,Namur W,0.6853,blend,1
@@ -2598,10 +2598,10 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-26,World Cup,Iceland,Bosnia & Herzegovina,match,Bosnia & Herzegovina,0.6382,blend,0
 2026-11-26,NKL,Plunges Olimpas,Vytis VDU,match,Vytis VDU,0.5931,blend,0
 2026-11-26,World Cup,Portugal,Ukraine,match,Ukraine,0.5525,blend,0
-2026-11-26,NKL,Jurbarkas,Suduva-Mantinga,match,Suduva-Mantinga,0.5295,blend,0
 2026-11-26,WABA League Women,Sibenik W,Buducnost W,match,Buducnost W,0.5082,blend,1
+2026-11-26,EuroBasket,Slovakia,Switzerland,match,Slovakia,0.7482,blend,0
+2026-11-27,1. Liga,Novy Jicin,Brno U23,hcap,Novy Jicin -1.5,0.5593,blend,0
 2026-11-27,NBA,Los Angeles Clippers,New Orleans Pelicans,hcap,Los Angeles Clippers -1.5,0.5711,blend,0
-2026-11-27,Liga Leumit,Maccabi Petah Tikva,Maccabi Raanana,hcap,Maccabi Raanana +1,0.5928,blend,1
 2026-11-27,NBA,Minnesota Timberwolves,Memphis Grizzlies,hcap,Minnesota Timberwolves -1,0.5967,blend,0
 2026-11-27,NBA,New York Knicks,Miami Heat,hcap,New York Knicks +4.5,0.6221,blend,1
 2026-11-27,NBA,San Antonio Spurs,Los Angeles Lakers,hcap,San Antonio Spurs +4.5,0.6429,blend,1
@@ -2610,96 +2610,95 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-27,World Cup,Chile,Mexico,hcap,Mexico -1.5,0.6904,blend,0
 2026-11-27,NBA,Toronto Raptors,Brooklyn Nets,hcap,Toronto Raptors -2.5,0.6912,blend,1
 2026-11-27,World Cup,Latvia,Germany,hcap,Germany +1.5,0.6983,blend,1
-2026-11-27,1. Liga,Novy Jicin,Brno U23,hcap,Novy Jicin -1.5,0.5593,blend,0
+2026-11-27,NBA,Phoenix Suns,Dallas Mavericks,hcap,Phoenix Suns +2,0.5533,blend,0
 2026-11-27,NBA,Boston Celtics,Atlanta Hawks,hcap,Boston Celtics +5.5,0.7195,blend,1
 2026-11-27,NBA,Detroit Pistons,Milwaukee Bucks,hcap,Detroit Pistons +5.5,0.7536,blend,1
 2026-11-27,NBL W,Sydney W,Townsville W,hcap,Townsville W +3,0.6885,blend,1
-2026-11-27,NBA,Phoenix Suns,Dallas Mavericks,hcap,Phoenix Suns +2,0.5533,blend,0
-2026-11-27,NBA,Portland Trail Blazers,Golden State Warriors,match,Portland Trail Blazers,0.7125,blend,1
-2026-11-27,NBA,Detroit Pistons,Milwaukee Bucks,match,Detroit Pistons,0.7749,blend,1
 2026-11-27,NBA,Indiana Pacers,Philadelphia 76ers,hcap,Philadelphia 76ers -4.5,0.5508,blend,1
+2026-11-27,Liga Leumit,Maccabi Petah Tikva,Maccabi Raanana,hcap,Maccabi Raanana +1,0.5928,blend,1
+2026-11-27,NBA,Utah Jazz,Denver Nuggets,match,Denver Nuggets,0.7741,blend,1
+2026-11-27,NBA,Detroit Pistons,Milwaukee Bucks,match,Detroit Pistons,0.7749,blend,1
+2026-11-27,NBA,Phoenix Suns,Dallas Mavericks,match,Phoenix Suns,0.5493,blend,0
 2026-11-27,NBA,Los Angeles Clippers,New Orleans Pelicans,match,Los Angeles Clippers,0.5895,blend,0
 2026-11-27,NBA,Minnesota Timberwolves,Memphis Grizzlies,match,Minnesota Timberwolves,0.5972,blend,0
 2026-11-27,NBA,New York Knicks,Miami Heat,match,New York Knicks,0.5979,blend,0
-2026-11-27,NBA,Indiana Pacers,Philadelphia 76ers,match,Philadelphia 76ers,0.6232,blend,1
 2026-11-27,NBA,San Antonio Spurs,Los Angeles Lakers,match,San Antonio Spurs,0.6478,blend,1
-2026-11-27,Asia Cup,Indonesia,Thailand,match,Thailand,0.714,blend,1
-2026-11-27,NBA,Phoenix Suns,Dallas Mavericks,match,Phoenix Suns,0.5493,blend,0
+2026-11-27,NBA,Portland Trail Blazers,Golden State Warriors,match,Portland Trail Blazers,0.7125,blend,1
+2026-11-27,NBA,Indiana Pacers,Philadelphia 76ers,match,Philadelphia 76ers,0.6232,blend,1
+2026-11-27,NBL W,Sydney W,Townsville W,match,Townsville W,0.7195,blend,1
 2026-11-27,NBA - G League,Westchester,Capital City Go-Go,match,Westchester,0.7204,blend,1
 2026-11-27,NBA,Toronto Raptors,Brooklyn Nets,match,Toronto Raptors,0.7253,blend,1
 2026-11-27,World Cup,Chile,Mexico,match,Mexico,0.7371,blend,0
 2026-11-27,NBA,Boston Celtics,Atlanta Hawks,match,Boston Celtics,0.7452,blend,0
 2026-11-27,Liga Leumit,Otef Darom,H. Hevel Modiin,match,Otef Darom,0.752,blend,1
-2026-11-27,NBA,Utah Jazz,Denver Nuggets,match,Denver Nuggets,0.7741,blend,1
-2026-11-27,NBL W,Sydney W,Townsville W,match,Townsville W,0.7195,blend,1
-2026-11-28,KBSL W,Galatasaray W,Fenerbahce W,hcap,Fenerbahce W +1.5,0.5726,blend,0
+2026-11-27,Asia Cup,Indonesia,Thailand,match,Thailand,0.714,blend,1
+2026-11-28,WKBL W,Woori WON W,Hana Bank W,hcap,Woori WON W +3.5,0.6159,blend,0
 2026-11-28,Serie A2,Mestre,Avellino Basket,hcap,Avellino Basket +1,0.5824,blend,1
 2026-11-28,NBA,Chicago Bulls,Indiana Pacers,hcap,Chicago Bulls +4.5,0.5829,blend,1
 2026-11-28,LFB Women,CAB Madeira W,Sporting CP W,hcap,CAB Madeira W +1.5,0.5886,blend,1
 2026-11-28,NBA,Washington Wizards,Orlando Magic,hcap,Orlando Magic +1.5,0.6049,blend,1
 2026-11-28,LFB W,Angers W,Charnay Bourgogne Sud W,hcap,Charnay Bourgogne Sud W +1.5,0.6079,blend,0
-2026-11-28,WKBL W,Woori WON W,Hana Bank W,hcap,Woori WON W +3.5,0.6159,blend,0
-2026-11-28,Liga Femenina W,Cadi La Seu W,Araski W,hcap,Cadi La Seu W +2.5,0.7121,blend,1
+2026-11-28,P. League+,Taoyuan Pauian Pilots,Yankey Ark,hcap,Taoyuan Pauian Pilots -1.5,0.6187,blend,0
+2026-11-28,NBL W,Perth Lynx W,Adelaide Lightning W,hcap,Perth Lynx W +3.5,0.8151,blend,1
 2026-11-28,NBA,Charlotte Hornets,Brooklyn Nets,hcap,Charlotte Hornets +4.5,0.627,blend,1
 2026-11-28,Liga Femenina W,Leganes W,Celta W,hcap,Leganes W +4.5,0.6908,blend,1
+2026-11-28,Liga Femenina W,Cadi La Seu W,Araski W,hcap,Cadi La Seu W +2.5,0.7121,blend,1
 2026-11-28,DBBL Women,Alba Berlin W,TK Hannover W,hcap,Alba Berlin W +1.5,0.7431,blend,1
 2026-11-28,NBA,Houston Rockets,Philadelphia 76ers,hcap,Houston Rockets +6.5,0.7447,blend,1
 2026-11-28,LFB W,Landerneau Bretagne W,Toulouse W,hcap,Landerneau Bretagne W +4.5,0.7563,blend,0
-2026-11-28,NBL W,Perth Lynx W,Adelaide Lightning W,hcap,Perth Lynx W +3.5,0.8151,blend,1
+2026-11-28,KBSL W,Galatasaray W,Fenerbahce W,hcap,Fenerbahce W +1.5,0.5726,blend,0
 2026-11-28,Serie A2,Urania Milano,Cento,hcap,Urania Milano -2.5,0.6254,blend,1
 2026-11-28,Serie A2,Cividale,Sebastiani Rieti,hcap,Cividale -2.5,0.5689,blend,1
-2026-11-28,P. League+,Taoyuan Pauian Pilots,Yankey Ark,hcap,Taoyuan Pauian Pilots -1.5,0.6187,blend,0
+2026-11-28,NB I A W,Sopron W,DVTK W,match,Sopron W,0.7456,blend,1
 2026-11-28,Asia Cup,Bahrain,Kazakhstan,match,Bahrain,0.8337,blend,1
 2026-11-28,1 Liga,Lancut,Kotwica Kolobrzeg,hcap,Lancut -1.5,0.5643,blend,0
+2026-11-28,NBA,Chicago Bulls,Indiana Pacers,match,Chicago Bulls,0.572,blend,1
 2026-11-28,NBA,Washington Wizards,Orlando Magic,match,Orlando Magic,0.6053,blend,1
 2026-11-28,NBA,Charlotte Hornets,Brooklyn Nets,match,Charlotte Hornets,0.6625,blend,0
 2026-11-28,Prva Liga,Dakovo,Crikvenica,match,Dakovo,0.7225,blend,0
 2026-11-28,Zweite Liga,Mistelbach,Raiders Tirol,match,Mistelbach,0.7327,blend,0
 2026-11-28,CEWL Women,Piestanske Cajky W,Hradec Kralove W,match,Piestanske Cajky W,0.7416,blend,1
-2026-11-28,NB I A W,Sopron W,DVTK W,match,Sopron W,0.7456,blend,1
-2026-11-28,A2,Lavrio,Sofadon,match,Lavrio,0.7471,blend,1
 2026-11-28,Liga Femenina W,Cadi La Seu W,Araski W,match,Cadi La Seu W,0.7276,blend,1
 2026-11-28,DBBL Women,Alba Berlin W,TK Hannover W,match,Alba Berlin W,0.7493,blend,1
 2026-11-28,TBL,iLab Basketbol,Darussafaka,match,iLab Basketbol,0.7515,blend,0
 2026-11-28,Liga Femenina W,Leganes W,Celta W,match,Leganes W,0.7613,blend,1
-2026-11-28,NBA,Milwaukee Bucks,Oklahoma City Thunder,match,Oklahoma City Thunder,0.8007,blend,0
 2026-11-28,LFB W,Landerneau Bretagne W,Toulouse W,match,Landerneau Bretagne W,0.7668,blend,0
 2026-11-28,Liga Femenina W,Perfumerias Avenida W,Ferrol W,match,Perfumerias Avenida W,0.7691,blend,1
 2026-11-28,Liga Femenina W,Uni Girona W,Gernika Bizkaia W,match,Uni Girona W,0.7839,blend,1
-2026-11-28,NBA,Chicago Bulls,Indiana Pacers,match,Chicago Bulls,0.572,blend,1
-2026-11-29,EuroBasket,Austria,Cyprus,hcap,Austria -1,0.649,blend,0
-2026-11-29,NBA,Utah Jazz,Phoenix Suns,hcap,Phoenix Suns +2,0.6435,blend,0
-2026-11-29,NBA,New York Knicks,Atlanta Hawks,hcap,New York Knicks -2.5,0.6427,blend,0
-2026-11-29,NBA,Golden State Warriors,Los Angeles Clippers,hcap,Golden State Warriors +4.5,0.6096,blend,1
-2026-11-29,NBA,San Antonio Spurs,Boston Celtics,hcap,San Antonio Spurs +4.5,0.6277,blend,1
+2026-11-28,A2,Lavrio,Sofadon,match,Lavrio,0.7471,blend,1
+2026-11-28,NBA,Milwaukee Bucks,Oklahoma City Thunder,match,Oklahoma City Thunder,0.8007,blend,0
 2026-11-29,NBA,Toronto Raptors,Denver Nuggets,hcap,Denver Nuggets +2,0.6015,blend,0
 2026-11-29,World Cup,Georgia,Portugal,hcap,Georgia +4.5,0.6582,blend,1
+2026-11-29,EuroBasket,Austria,Cyprus,hcap,Austria -1,0.649,blend,0
+2026-11-29,NBA,Utah Jazz,Phoenix Suns,hcap,Phoenix Suns +2,0.6435,blend,0
+2026-11-29,NBA,San Antonio Spurs,Boston Celtics,hcap,San Antonio Spurs +4.5,0.6277,blend,1
 2026-11-29,NBA,Detroit Pistons,Orlando Magic,hcap,Detroit Pistons +4.5,0.6317,blend,0
 2026-11-29,World Cup,Bosnia & Herzegovina,Lithuania,hcap,Lithuania +2.5,0.6604,blend,1
+2026-11-29,NBA,New York Knicks,Atlanta Hawks,hcap,New York Knicks -2.5,0.6427,blend,0
+2026-11-29,Serie A2,Sassari,Forli,hcap,Sassari +2.5,0.6845,blend,1
 2026-11-29,NBA,Portland Trail Blazers,New Orleans Pelicans,hcap,Portland Trail Blazers +5.5,0.7672,blend,1
-2026-11-29,LFB W,Landes W,Lattes Montpellier W,hcap,Landes W +2.5,0.6988,blend,1
+2026-11-29,Serie A2,Brindisi,Vigevano,hcap,Brindisi -1.5,0.6995,blend,1
 2026-11-29,LFB W,Lyon W,Chartres W,hcap,Lyon W +3.5,0.7041,blend,1
 2026-11-29,World Cup,Ukraine,Montenegro,hcap,Ukraine +2.5,0.7041,blend,0
 2026-11-29,NBA,Sacramento Kings,Minnesota Timberwolves,hcap,Minnesota Timberwolves -4.5,0.7079,blend,1
 2026-11-29,LFB W,Bourges W,ESB Villeneuve W,hcap,Bourges W +4.5,0.7317,blend,1
 2026-11-29,Liga Femenina W,Zaragoza W,Jairis W,hcap,Zaragoza W +4.5,0.7534,blend,1
-2026-11-29,NBA,Memphis Grizzlies,Los Angeles Lakers,hcap,Los Angeles Lakers +2,0.5842,blend,1
 2026-11-29,World Cup,Turkey,Iceland,hcap,Turkey +2.5,0.8452,blend,1
-2026-11-29,Serie A2,Sassari,Forli,hcap,Sassari +2.5,0.6845,blend,1
+2026-11-29,NBA,Memphis Grizzlies,Los Angeles Lakers,hcap,Los Angeles Lakers +2,0.5842,blend,1
+2026-11-29,LFB W,Landes W,Lattes Montpellier W,hcap,Landes W +2.5,0.6988,blend,1
 2026-11-29,NBA,Cleveland Cavaliers,Miami Heat,hcap,Cleveland Cavaliers +2.5,0.5305,blend,0
-2026-11-29,Serie A2,Brindisi,Vigevano,hcap,Brindisi -1.5,0.6995,blend,1
+2026-11-29,NBA,Golden State Warriors,Los Angeles Clippers,hcap,Golden State Warriors +4.5,0.6096,blend,1
 2026-11-29,Liga Femenina W,Zaragoza W,Jairis W,match,Zaragoza W,0.7892,blend,1
 2026-11-29,NBA,Portland Trail Blazers,New Orleans Pelicans,match,Portland Trail Blazers,0.7966,blend,1
-2026-11-29,NBA,Cleveland Cavaliers,Miami Heat,match,Cleveland Cavaliers,0.5243,blend,0
 2026-11-29,NBA,Golden State Warriors,Los Angeles Clippers,match,Golden State Warriors,0.5905,blend,1
-2026-11-29,NBA,Toronto Raptors,Denver Nuggets,match,Denver Nuggets,0.5964,blend,0
+2026-11-29,NBA,Memphis Grizzlies,Los Angeles Lakers,match,Los Angeles Lakers,0.5919,blend,1
 2026-11-29,NBA,San Antonio Spurs,Boston Celtics,match,San Antonio Spurs,0.6358,blend,1
 2026-11-29,NBA,Detroit Pistons,Orlando Magic,match,Detroit Pistons,0.6402,blend,0
 2026-11-29,NBA,Utah Jazz,Phoenix Suns,match,Phoenix Suns,0.6405,blend,0
 2026-11-29,NBA,New York Knicks,Atlanta Hawks,match,New York Knicks,0.6876,blend,0
 2026-11-29,Serie A2,Brindisi,Vigevano,match,Brindisi,0.7194,blend,1
-2026-11-29,NBA,Memphis Grizzlies,Los Angeles Lakers,match,Los Angeles Lakers,0.5919,blend,1
-2026-11-29,I Divisioona A,Karkkila,Kobrat,match,Karkkila,0.7294,blend,0
+2026-11-29,World Cup,Ukraine,Montenegro,match,Ukraine,0.7256,blend,0
+2026-11-29,NBA,Toronto Raptors,Denver Nuggets,match,Denver Nuggets,0.5964,blend,0
 2026-11-29,LFB W,Landes W,Lattes Montpellier W,match,Landes W,0.7319,blend,0
 2026-11-29,Serie A1 W,Roseto W,Campobasso W,match,Campobasso W,0.7325,blend,1
 2026-11-29,Premijer Liga Women,Studio Zagreb W,Ragusa Dubrovnik W,match,Studio Zagreb W,0.7576,blend,0
@@ -2707,244 +2706,250 @@ sent_date,league,home,away,market,selection,model_prob,basis,won
 2026-11-29,ZBL W,Ostrava W,Brandys nad Labem W,match,Ostrava W,0.7651,blend,1
 2026-11-29,LFB W,Bourges W,ESB Villeneuve W,match,Bourges W,0.7697,blend,1
 2026-11-29,WCBA Women,Guangdong W,Liaoning W,match,Guangdong W,0.7809,blend,1
+2026-11-29,NBA,Cleveland Cavaliers,Miami Heat,match,Cleveland Cavaliers,0.5243,blend,0
 2026-11-29,Energa Basket Liga W,Basket 25 Bydgoszcz W,Pruszkow W,match,Basket 25 Bydgoszcz W,0.783,blend,1
-2026-11-29,World Cup,Ukraine,Montenegro,match,Ukraine,0.7256,blend,0
+2026-11-29,I Divisioona A,Karkkila,Kobrat,match,Karkkila,0.7294,blend,0
 2026-11-30,WKBL W,Woori WON W,S-Birds W,hcap,S-Birds W -3,0.5087,blend,0
 2026-11-30,World Cup,Hungary,Slovenia,hcap,Hungary -3,0.5122,blend,0
 2026-11-30,WBL Women,Hapoel Petah Tikva W,Maccabi Haifa W,hcap,Hapoel Petah Tikva W +3,0.5176,blend,1
 2026-11-30,TKBL Women,Fenerbahce 2 W,Burhaniye W,hcap,Fenerbahce 2 W -2,0.5369,blend,0
 2026-11-30,World Cup,Israel,Latvia,hcap,Latvia +3,0.5621,blend,1
-2026-11-30,World Cup,Finland,Estonia,hcap,Finland +3.5,0.6957,blend,0
-2026-11-30,NBA,Charlotte Hornets,Washington Wizards,hcap,Charlotte Hornets +4.5,0.577,blend,1
+2026-11-30,NBA,Detroit Pistons,Denver Nuggets,hcap,Detroit Pistons +3.5,0.5638,blend,1
+2026-11-30,World Cup,Germany,Poland,hcap,Germany +1.5,0.7602,blend,0
 2026-11-30,NBA,Sacramento Kings,New Orleans Pelicans,hcap,New Orleans Pelicans +2,0.5808,blend,1
 2026-11-30,NBA,Houston Rockets,Los Angeles Lakers,hcap,Houston Rockets +4.5,0.6648,blend,1
-2026-11-30,World Cup,Germany,Poland,hcap,Germany +1.5,0.7602,blend,0
+2026-11-30,World Cup,Finland,Estonia,hcap,Finland +3.5,0.6957,blend,0
 2026-11-30,World Cup,France,Sweden,hcap,France +2.5,0.8122,blend,1
 2026-11-30,World Cup,Germany,Poland,match,Germany,0.7706,blend,0
-2026-11-30,NBA,Detroit Pistons,Denver Nuggets,hcap,Detroit Pistons +3.5,0.5638,blend,1
+2026-11-30,NBA,Charlotte Hornets,Washington Wizards,hcap,Charlotte Hornets +4.5,0.577,blend,1
 2026-11-30,Prva A Liga,Primorje,Sutjeska,match,Sutjeska,0.723,blend,0
-2026-11-30,WBL Women,Maccabi Ramat Gan W,Maccabi Ashdod W,match,Maccabi Ashdod W,0.6925,blend,0
+2026-11-30,NBA,Brooklyn Nets,Oklahoma City Thunder,match,Oklahoma City Thunder,0.6965,blend,1
 2026-11-30,World Cup,Finland,Estonia,match,Finland,0.7041,blend,0
-2026-11-30,MPBL,Quezon Huskers,Abra Weavers,match,Abra Weavers,0.7226,blend,1
 2026-11-30,World Cup,Israel,Latvia,match,Latvia,0.5272,blend,1
+2026-11-30,MPBL,Quezon Huskers,Abra Weavers,match,Abra Weavers,0.7226,blend,1
 2026-11-30,WBL Women,Hapoel Petah Tikva W,Maccabi Haifa W,match,Hapoel Petah Tikva W,0.5297,blend,0
 2026-11-30,TKBL Women,Fenerbahce 2 W,Burhaniye W,match,Fenerbahce 2 W,0.5357,blend,1
-2026-11-30,WKBL W,Woori WON W,S-Birds W,match,S-Birds W,0.5579,blend,0
-2026-11-30,NBA,Sacramento Kings,New Orleans Pelicans,match,New Orleans Pelicans,0.5611,blend,1
 2026-11-30,NBA,Detroit Pistons,Denver Nuggets,match,Detroit Pistons,0.5435,blend,1
+2026-11-30,NBA,Sacramento Kings,New Orleans Pelicans,match,New Orleans Pelicans,0.5611,blend,1
+2026-11-30,WKBL W,Woori WON W,S-Birds W,match,S-Birds W,0.5579,blend,0
 2026-11-30,NBA,Dallas Mavericks,Boston Celtics,match,Boston Celtics,0.5736,blend,1
 2026-11-30,World Cup,Hungary,Slovenia,match,Hungary,0.6159,blend,0
 2026-11-30,A2,Chalkida,Panionios,match,Panionios,0.6813,blend,1
 2026-11-30,NBA,Houston Rockets,Los Angeles Lakers,match,Houston Rockets,0.6836,blend,1
-2026-11-30,NBA,Brooklyn Nets,Oklahoma City Thunder,match,Oklahoma City Thunder,0.6965,blend,1
+2026-11-30,WBL Women,Maccabi Ramat Gan W,Maccabi Ashdod W,match,Maccabi Ashdod W,0.6925,blend,0
 2026-11-30,NBA,Charlotte Hornets,Washington Wizards,match,Charlotte Hornets,0.5725,blend,1
 2026-12-01,NBA,Portland Trail Blazers,Minnesota Timberwolves,hcap,Portland Trail Blazers -2,0.5649,blend,0
-2026-12-01,WCBA Women,Jiangsu Phoenix W,Wuhan W,match,Jiangsu Phoenix W,0.7555,blend,1
 2026-12-01,Liga Leumit,Ironi Nahariya,Elitzur Maccabi Netanya,hcap,Ironi Nahariya -2,0.5019,blend,0
+2026-12-01,Premier League W,Armann W,Keflavik W,match,Keflavik W,0.7766,blend,1
 2026-12-01,Liga Leumit,H. Hevel Modiin,Maccabi Petah Tikva,hcap,Maccabi Petah Tikva +2,0.5572,blend,0
 2026-12-01,NBA,Miami Heat,Atlanta Hawks,hcap,Miami Heat +2,0.5642,blend,1
 2026-12-01,LFB Women,Gdessa Barreiro W,CDEFF W,hcap,Gdessa Barreiro W -1.5,0.5711,blend,0
-2026-12-01,NBL W,Geelong Venom W,Townsville W,hcap,Townsville W -1,0.7246,blend,1
+2026-12-01,Liga Leumit,Maccabi Raanana,Ramat Hasharon,hcap,Maccabi Raanana +3.5,0.6977,blend,1
 2026-12-01,NBA,Golden State Warriors,Utah Jazz,hcap,Golden State Warriors -1.5,0.5994,blend,0
 2026-12-01,NBA,Philadelphia 76ers,Memphis Grizzlies,hcap,Philadelphia 76ers -2.5,0.6075,blend,1
 2026-12-01,NBA,Houston Rockets,Toronto Raptors,hcap,Houston Rockets -1.5,0.6632,blend,1
 2026-12-01,NBA,Phoenix Suns,Los Angeles Clippers,hcap,Phoenix Suns -2.5,0.6675,blend,0
-2026-12-01,Liga Leumit,Maccabi Raanana,Ramat Hasharon,hcap,Maccabi Raanana +3.5,0.6977,blend,1
+2026-12-01,NBL W,Geelong Venom W,Townsville W,hcap,Townsville W -1,0.7246,blend,1
+2026-12-01,WCBA Women,Jiangsu Phoenix W,Wuhan W,match,Jiangsu Phoenix W,0.7555,blend,1
 2026-12-01,NBA,Cleveland Cavaliers,Indiana Pacers,hcap,Cleveland Cavaliers -1.5,0.5854,blend,0
 2026-12-01,Liga Leumit,Maccabi Raanana,Ramat Hasharon,match,Maccabi Raanana,0.7283,blend,1
-2026-12-01,Premier League W,Armann W,Keflavik W,match,Keflavik W,0.7766,blend,1
+2026-12-01,NBA,Miami Heat,Atlanta Hawks,match,Miami Heat,0.5577,blend,1
 2026-12-01,NBA,Chicago Bulls,New York Knicks,match,New York Knicks,0.7169,blend,0
 2026-12-01,NKL,Zalgiris Kaunas 2,Neptunas 2,match,Neptunas 2,0.7195,blend,1
 2026-12-01,Liga Leumit,Ironi Nahariya,Elitzur Maccabi Netanya,match,Elitzur Maccabi Netanya,0.5194,blend,1
-2026-12-01,NBA - G League,Wisconsin Herd,Cleveland Charge,match,Wisconsin Herd,0.5353,blend,1
 2026-12-01,LFB Women,Gdessa Barreiro W,CDEFF W,match,Gdessa Barreiro W,0.5685,blend,0
 2026-12-01,NBA,Portland Trail Blazers,Minnesota Timberwolves,match,Portland Trail Blazers,0.5747,blend,0
 2026-12-01,NBA,Cleveland Cavaliers,Indiana Pacers,match,Cleveland Cavaliers,0.5943,blend,0
 2026-12-01,NBA,Golden State Warriors,Utah Jazz,match,Golden State Warriors,0.5979,blend,0
-2026-12-01,NBA,Miami Heat,Atlanta Hawks,match,Miami Heat,0.5577,blend,1
+2026-12-01,NBA - G League,Wisconsin Herd,Cleveland Charge,match,Wisconsin Herd,0.5353,blend,1
 2026-12-01,Premier League W,Njardvik W,Stjarnan W,match,Njardvik W,0.6195,blend,1
 2026-12-01,NBA,Philadelphia 76ers,Memphis Grizzlies,match,Philadelphia 76ers,0.649,blend,1
 2026-12-01,1. Liga,Basketbal Olomouc,Pardubice 2,match,Pardubice 2,0.6731,blend,1
 2026-12-01,LFB Women,Esgueira W,CAB Madeira W,match,CAB Madeira W,0.6855,blend,1
 2026-12-01,NBA,Houston Rockets,Toronto Raptors,match,Houston Rockets,0.6861,blend,1
-2026-12-01,NBA,Phoenix Suns,Los Angeles Clippers,match,Phoenix Suns,0.687,blend,0
 2026-12-01,LFB Women,Sanjoanense W,Uniao Sportiva W,match,Uniao Sportiva W,0.611,blend,1
-2026-12-02,NBA,Atlanta Hawks,Indiana Pacers,hcap,Atlanta Hawks +3.5,0.6863,blend,0
+2026-12-01,NBA,Phoenix Suns,Los Angeles Clippers,match,Phoenix Suns,0.687,blend,0
 2026-12-02,BLNO,Kongsberg Miners,Ammerud,hcap,Kongsberg Miners -1.5,0.6854,blend,1
 2026-12-02,Korisliiga,Salon Vilpas,Kataja,hcap,Salon Vilpas +2.5,0.6695,blend,1
 2026-12-02,NBA,Los Angeles Clippers,Minnesota Timberwolves,hcap,Minnesota Timberwolves +2,0.6687,blend,1
-2026-12-02,French Cup,Nanterre,JL Bourg,hcap,Nanterre +3.5,0.6383,blend,0
-2026-12-02,Euroleague Women,Emlak Konut W,USK Prague W,hcap,USK Prague W -3.5,0.6474,blend,1
-2026-12-02,NBA,Philadelphia 76ers,Denver Nuggets,hcap,Denver Nuggets +2,0.6247,blend,0
-2026-12-02,NBB,Caxias do Sul,Unifacisa,hcap,Unifacisa +1.5,0.7388,blend,1
 2026-12-02,NBA,Detroit Pistons,Memphis Grizzlies,hcap,Detroit Pistons +3.5,0.6626,blend,1
-2026-12-02,NBA,Oklahoma City Thunder,Brooklyn Nets,hcap,Oklahoma City Thunder +5.5,0.7464,blend,0
-2026-12-02,Latvia-Estonian League,Rigas Zelli,Parnu,hcap,Rigas Zelli +4.5,0.8322,blend,1
+2026-12-02,French Cup,Nanterre,JL Bourg,hcap,Nanterre +3.5,0.6383,blend,0
+2026-12-02,NBA,Philadelphia 76ers,Denver Nuggets,hcap,Denver Nuggets +2,0.6247,blend,0
+2026-12-02,Euroleague Women,Crvena zvezda W,Galatasaray W,hcap,Galatasaray W +2,0.6162,blend,0
+2026-12-02,NBA,Atlanta Hawks,Indiana Pacers,hcap,Atlanta Hawks +3.5,0.6863,blend,0
+2026-12-02,Euroleague Women,Emlak Konut W,USK Prague W,hcap,USK Prague W -3.5,0.6474,blend,1
+2026-12-02,NBB,Caxias do Sul,Unifacisa,hcap,Unifacisa +1.5,0.7388,blend,1
+2026-12-02,SLB,London Lions,Caledonia Gladiators,hcap,London Lions +3.5,0.8282,blend,1
+2026-12-02,NBL,Srsni Pisek,Opava,hcap,Srsni Pisek +4.5,0.7506,blend,1
 2026-12-02,NBA,Phoenix Suns,Sacramento Kings,hcap,Phoenix Suns +5.5,0.7544,blend,1
 2026-12-02,NBA,San Antonio Spurs,Toronto Raptors,hcap,San Antonio Spurs +6.5,0.768,blend,1
 2026-12-02,NBA,Boston Celtics,Charlotte Hornets,hcap,Boston Celtics +6.5,0.7763,blend,1
 2026-12-02,Latvia-Estonian League,BK Liepaja,Latvijas Universitate,hcap,BK Liepaja +6.5,0.7893,blend,1
 2026-12-02,NBB,Franca,Bauru,hcap,Franca +4.5,0.8261,blend,1
-2026-12-02,SLB,London Lions,Caledonia Gladiators,hcap,London Lions +3.5,0.8282,blend,1
-2026-12-02,Euroleague Women,Crvena zvezda W,Galatasaray W,hcap,Galatasaray W +2,0.6162,blend,0
+2026-12-02,NBL,Adelaide,South East Melbourne,hcap,Adelaide -1.5,0.6093,blend,1
+2026-12-02,Latvia-Estonian League,Rigas Zelli,Parnu,hcap,Rigas Zelli +4.5,0.8322,blend,1
 2026-12-02,NBB,Uniao Corinthians,Cearense,hcap,Uniao Corinthians +6.5,0.8324,blend,1
 2026-12-02,Euroleague Women,Bourges W,Lublin W,hcap,Bourges W +2.5,0.8718,blend,1
-2026-12-02,NBL,Srsni Pisek,Opava,hcap,Srsni Pisek +4.5,0.7506,blend,1
-2026-12-02,NBL,Adelaide,South East Melbourne,hcap,Adelaide -1.5,0.6093,blend,1
+2026-12-02,NBA,Oklahoma City Thunder,Brooklyn Nets,hcap,Oklahoma City Thunder +5.5,0.7464,blend,0
 2026-12-02,WKBL W,Hana Bank W,Busan BNK Sum W,hcap,Busan BNK Sum W +1.5,0.6078,blend,1
 2026-12-02,Euroleague Women,Emlak Konut W,USK Prague W,match,USK Prague W,0.6512,blend,1
+2026-12-02,NBA,Oklahoma City Thunder,Brooklyn Nets,match,Oklahoma City Thunder,0.7842,blend,0
+2026-12-02,NBA,Dallas Mavericks,Orlando Magic,hcap,Dallas Mavericks +3.5,0.5417,blend,0
 2026-12-02,NBA,Dallas Mavericks,Orlando Magic,match,Dallas Mavericks,0.5265,blend,0
 2026-12-02,French Cup,Nanterre,JL Bourg,match,Nanterre,0.63,blend,0
-2026-12-02,WCBA Women,Hebei W,Guangdong W,match,Guangdong W,0.637,blend,0
-2026-12-02,NBA,Dallas Mavericks,Orlando Magic,hcap,Dallas Mavericks +3.5,0.5417,blend,0
 2026-12-02,NBA,Los Angeles Clippers,Minnesota Timberwolves,match,Minnesota Timberwolves,0.6536,blend,1
 2026-12-02,Liga Femenina Women,El Talar W,Berazategui W,match,El Talar W,0.6627,blend,1
 2026-12-02,MPBL,Quezon Huskers,Abra Weavers,match,Abra Weavers,0.6636,blend,1
 2026-12-02,Liga Uruguaya,Aguada,Urunday,match,Aguada,0.6641,blend,1
+2026-12-02,ABA League 2,MZT Skopje,KK Triglav Kranj,match,MZT Skopje,0.6806,blend,1
 2026-12-02,NBA,Detroit Pistons,Memphis Grizzlies,match,Detroit Pistons,0.6822,blend,1
 2026-12-02,WCBA Women,Henan W,Hefei W,match,Henan W,0.683,blend,0
-2026-12-02,NBA,Atlanta Hawks,Indiana Pacers,match,Atlanta Hawks,0.6878,blend,0
-2026-12-02,ABA League 2,MZT Skopje,KK Triglav Kranj,match,MZT Skopje,0.6806,blend,1
-2026-12-02,BLNO,Kongsberg Miners,Ammerud,match,Kongsberg Miners,0.6992,blend,1
-2026-12-02,NBA,Oklahoma City Thunder,Brooklyn Nets,match,Oklahoma City Thunder,0.7842,blend,0
-2026-12-02,NBL,Srsni Pisek,Opava,match,Srsni Pisek,0.7802,blend,1
+2026-12-02,WCBA Women,Hebei W,Guangdong W,match,Guangdong W,0.637,blend,0
 2026-12-02,Korisliiga,Salon Vilpas,Kataja,match,Salon Vilpas,0.6884,blend,1
-2026-12-02,NBA,New Orleans Pelicans,Los Angeles Lakers,match,Los Angeles Lakers,0.7567,blend,1
-2026-12-02,NBB,Pato,Pinheiros,match,Pinheiros,0.7471,blend,1
+2026-12-02,NBA,Atlanta Hawks,Indiana Pacers,match,Atlanta Hawks,0.6878,blend,0
+2026-12-02,NBL,Srsni Pisek,Opava,match,Srsni Pisek,0.7802,blend,1
 2026-12-02,NBA,Phoenix Suns,Sacramento Kings,match,Phoenix Suns,0.7767,blend,1
+2026-12-02,NBB,Pato,Pinheiros,match,Pinheiros,0.7471,blend,1
+2026-12-02,NBA,New Orleans Pelicans,Los Angeles Lakers,match,Los Angeles Lakers,0.7567,blend,1
 2026-12-02,NBA,Milwaukee Bucks,New York Knicks,match,New York Knicks,0.7207,blend,0
 2026-12-02,Premier League W,Valur W,Grindavik W,match,Grindavik W,0.718,blend,1
 2026-12-02,Division 1,Chabeb Batroun,Antranik Beirut,match,Antranik Beirut,0.7025,blend,1
+2026-12-02,BLNO,Kongsberg Miners,Ammerud,match,Kongsberg Miners,0.6992,blend,1
 2026-12-02,NBB,Caxias do Sul,Unifacisa,match,Unifacisa,0.7283,blend,1
-2026-12-03,Pro B,Evreux,Caen,hcap,Evreux -2.5,0.6342,blend,1
-2026-12-03,Premier league,Stjarnan,Tindastoll,hcap,Stjarnan +1,0.5695,blend,1
 2026-12-03,BBL,Frankfurt,Wurzburg,hcap,Frankfurt +1.5,0.5727,blend,1
+2026-12-03,Liga A,Ferro,Racing de Chivilcoy,hcap,Ferro +2.5,0.6344,blend,0
 2026-12-03,Energa Basket Liga,Anwil Wloclawek,Slask Wroclaw,hcap,Slask Wroclaw +2.5,0.5732,blend,0
 2026-12-03,Liga Uruguaya,Union Atletica,Defensor,hcap,Defensor +1,0.586,blend,0
 2026-12-03,NBL W,Adelaide Lightning W,Southside W,hcap,Adelaide Lightning W -2.5,0.6235,blend,1
-2026-12-03,Liga A,Ferro,Racing de Chivilcoy,hcap,Ferro +2.5,0.6344,blend,0
-2026-12-03,Euroleague,Virtus Bologna,Partizan Mozzart Bet,hcap,Virtus Bologna +2.5,0.5694,blend,0
-2026-12-03,Euroleague,Fenerbahce,Crvena Zvezda Meridianbet,hcap,Fenerbahce +4.5,0.6957,blend,1
+2026-12-03,Pro B,Evreux,Caen,hcap,Evreux -2.5,0.6342,blend,1
+2026-12-03,Euroleague,Hapoel Tel Aviv,Olimpia Milano,hcap,Hapoel Tel Aviv +3.5,0.6886,blend,0
+2026-12-03,NBB,Paulistano,Osasco,hcap,Paulistano +2.5,0.8147,blend,1
 2026-12-03,NBA,Portland Trail Blazers,Utah Jazz,hcap,Portland Trail Blazers +6.5,0.7484,blend,1
 2026-12-03,Premier league,Grindavik,Hottur,hcap,Grindavik +4.5,0.751,blend,1
 2026-12-03,NBA,Miami Heat,Washington Wizards,hcap,Miami Heat +5.5,0.7534,blend,1
 2026-12-03,Euroleague,Real Madrid,Barcelona,hcap,Real Madrid +4.5,0.7591,blend,1
-2026-12-03,NBB,Paulistano,Osasco,hcap,Paulistano +2.5,0.8147,blend,1
 2026-12-03,NBB,Minas,Cruzeiro,hcap,Minas +6.5,0.8601,blend,1
-2026-12-03,Euroleague,Hapoel Tel Aviv,Olimpia Milano,hcap,Hapoel Tel Aviv +3.5,0.6886,blend,0
-2026-12-03,NKL,Rytas 2,Zalgiris Kaunas 2,hcap,Zalgiris Kaunas 2 +1.5,0.564,blend,1
 2026-12-03,Basketligaen,Bears Academy,Svendborg,hcap,Svendborg +2.5,0.8967,blend,1
-2026-12-03,Higher League,Shymkent,Tigers-KazATU,match,Shymkent,0.804,blend,0
+2026-12-03,Premier league,Stjarnan,Tindastoll,hcap,Stjarnan +1,0.5695,blend,1
+2026-12-03,Euroleague,Fenerbahce,Crvena Zvezda Meridianbet,hcap,Fenerbahce +4.5,0.6957,blend,1
+2026-12-03,Euroleague,Virtus Bologna,Partizan Mozzart Bet,hcap,Virtus Bologna +2.5,0.5694,blend,0
+2026-12-03,NBA,Portland Trail Blazers,Utah Jazz,match,Portland Trail Blazers,0.7817,blend,1
 2026-12-03,NBA,Chicago Bulls,Cleveland Cavaliers,hcap,Cleveland Cavaliers +1.5,0.558,blend,1
-2026-12-03,Liga Uruguaya,Union Atletica,Defensor,match,Defensor,0.6497,blend,0
+2026-12-03,NBA,Chicago Bulls,Cleveland Cavaliers,match,Cleveland Cavaliers,0.5848,blend,1
+2026-12-03,NKL,Rytas 2,Zalgiris Kaunas 2,hcap,Zalgiris Kaunas 2 +1.5,0.564,blend,1
 2026-12-03,Pro B,Evreux,Caen,match,Evreux,0.6568,blend,1
 2026-12-03,LNB,Leones Quilpue,U. De Concepcion,match,Leones Quilpue,0.6603,blend,1
 2026-12-03,NBL W,Adelaide Lightning W,Southside W,match,Adelaide Lightning W,0.6798,blend,1
 2026-12-03,Euroleague,Hapoel Tel Aviv,Olimpia Milano,match,Hapoel Tel Aviv,0.6956,blend,0
 2026-12-03,Liga Nova KBM,Gorica,Perspektiva Ilirija,match,Perspektiva Ilirija,0.7025,blend,1
 2026-12-03,WCBA Women,Jiangsu Phoenix W,Wuhan W,match,Jiangsu Phoenix W,0.7029,blend,0
-2026-12-03,NBA,Chicago Bulls,Cleveland Cavaliers,match,Cleveland Cavaliers,0.5848,blend,1
+2026-12-03,Liga Uruguaya,Union Atletica,Defensor,match,Defensor,0.6497,blend,0
 2026-12-03,Euroleague,Fenerbahce,Crvena Zvezda Meridianbet,match,Fenerbahce,0.7225,blend,1
 2026-12-03,NKL,Vytis VDU,Mazeikiai,match,Vytis VDU,0.7264,blend,0
 2026-12-03,Euroleague,Real Madrid,Barcelona,match,Real Madrid,0.7621,blend,1
 2026-12-03,NKL,Suduva-Mantinga,Neptunas 2,match,Suduva-Mantinga,0.7688,blend,1
 2026-12-03,Premier league,Njardvik,Alftanes,match,Alftanes,0.7711,blend,1
-2026-12-03,NBA,Portland Trail Blazers,Utah Jazz,match,Portland Trail Blazers,0.7817,blend,1
 2026-12-03,NBA,Miami Heat,Washington Wizards,match,Miami Heat,0.7911,blend,1
+2026-12-03,Higher League,Shymkent,Tigers-KazATU,match,Shymkent,0.804,blend,0
 2026-12-03,EuroCup Women,Zabiny Brno W,Charnay Bourgogne Sud W,match,Zabiny Brno W,0.7133,blend,1
+2026-12-04,NB I A,DEAC,OSE Lions,hcap,DEAC +2.5,0.6841,blend,1
 2026-12-04,Basketligan,Koping Stars,BC Lulea,hcap,BC Lulea -1.5,0.6867,blend,1
 2026-12-04,NBL,Illawarra Hawks,Sydney,hcap,Sydney +2.5,0.6933,blend,0
-2026-12-04,BNXT League,Brussels Basketball,Donar Groningen,hcap,Brussels Basketball +1.5,0.6933,blend,0
 2026-12-04,Pro B,Nantes,Le Havre,hcap,Nantes +1.5,0.7148,blend,1
 2026-12-04,Premier league,KR Basket,Keflavik,hcap,KR Basket +1.5,0.7192,blend,1
 2026-12-04,Premier league,Valur,IR Reykjavik,hcap,Valur -2.5,0.7312,blend,0
-2026-12-04,Korisliiga,Salon Vilpas,Pyrinto Tampere,hcap,Salon Vilpas +3.5,0.7899,blend,1
-2026-12-04,NBL W,Perth Lynx W,Sydney W,hcap,Perth Lynx W +3.5,0.7432,blend,0
 2026-12-04,Korisliiga,KTP Kotka Basket,Bisons Loimaa,hcap,KTP Kotka Basket +3.5,0.7737,blend,1
+2026-12-04,NBL W,Perth Lynx W,Sydney W,hcap,Perth Lynx W +3.5,0.7432,blend,0
+2026-12-04,Korisliiga,Salon Vilpas,Pyrinto Tampere,hcap,Salon Vilpas +3.5,0.7899,blend,1
 2026-12-04,Liga Nova KBM,Polzela,Helios Domzale,hcap,Polzela +6.5,0.818,blend,1
 2026-12-04,Euroleague,Olympiacos,Lyon-Villeurbanne,hcap,Olympiacos -4.5,0.9039,blend,1
 2026-12-04,Basketligan,Boras,Umea,hcap,Boras -4.5,0.9049,blend,1
-2026-12-04,NB I A,DEAC,OSE Lions,hcap,DEAC +2.5,0.6841,blend,1
-2026-12-04,Liga A,Olimpico,San Lorenzo,hcap,Olimpico -1.5,0.7326,blend,1
 2026-12-04,Latvia-Estonian League,BK Ogre,Valmiera Glass Via,hcap,Valmiera Glass Via -1.5,0.6819,blend,1
-2026-12-04,Premier league,Valur,IR Reykjavik,match,Valur,0.766,blend,1
-2026-12-04,Pro B,Denain-Voltaire,Hyeres-Toulon,match,Denain-Voltaire,0.7236,blend,0
+2026-12-04,Liga A,Olimpico,San Lorenzo,hcap,Olimpico -1.5,0.7326,blend,1
 2026-12-04,NBL,New Zealand Breakers,Melbourne United,hcap,Melbourne United +2.5,0.6814,blend,1
+2026-12-04,BNXT League,Brussels Basketball,Donar Groningen,hcap,Brussels Basketball +1.5,0.6933,blend,0
+2026-12-04,Liga A,Olimpico,San Lorenzo,match,Olimpico,0.7575,blend,1
+2026-12-04,Premier league,Valur,IR Reykjavik,match,Valur,0.766,blend,1
+2026-12-04,First League,Hercegovac,Kolubara,match,Hercegovac,0.6973,blend,0
 2026-12-04,Basketligan,Koping Stars,BC Lulea,match,BC Lulea,0.7062,blend,1
 2026-12-04,1. Liga,Zlin,Novy Jicin,match,Zlin,0.709,blend,0
 2026-12-04,Latvia-Estonian League,BK Ogre,Valmiera Glass Via,match,Valmiera Glass Via,0.723,blend,1
 2026-12-04,CBA,Guangdong,Shenzhen,match,Guangdong,0.7267,blend,1
 2026-12-04,Energa Basket Liga,Legia,Bydgoszcz,match,Legia,0.7295,blend,1
-2026-12-04,BNXT League,Brussels Basketball,Donar Groningen,match,Brussels Basketball,0.7329,blend,0
-2026-12-04,First League,Hercegovac,Kolubara,match,Hercegovac,0.6973,blend,0
+2026-12-04,Pro B,Denain-Voltaire,Hyeres-Toulon,match,Denain-Voltaire,0.7236,blend,0
+2026-12-04,Pro B,Nantes,Le Havre,match,Nantes,0.7329,blend,1
 2026-12-04,Premier league,KR Basket,Keflavik,match,KR Basket,0.7347,blend,1
 2026-12-04,CBA,Jiangsu Dragons,Sichuan,match,Jiangsu Dragons,0.7355,blend,1
 2026-12-04,FBU Superleague,Niko-Basket Mykolaiv,Kharkivski Sokoly,match,Kharkivski Sokoly,0.7439,blend,1
 2026-12-04,Division 1,NSA,Homenetmen Beirut,match,NSA,0.747,blend,1
 2026-12-04,NBL W,Perth Lynx W,Sydney W,match,Perth Lynx W,0.7528,blend,0
-2026-12-04,Liga A,Olimpico,San Lorenzo,match,Olimpico,0.7575,blend,1
-2026-12-04,Pro B,Nantes,Le Havre,match,Nantes,0.7329,blend,1
-2026-12-05,WKBL W,KB Stars W,Hana Bank W,hcap,KB Stars W -1.5,0.72,blend,1
+2026-12-04,BNXT League,Brussels Basketball,Donar Groningen,match,Brussels Basketball,0.7329,blend,0
+2026-12-05,Liga Femenina W,Estepona W,Cadi La Seu W,hcap,Estepona W +2.5,0.7087,blend,1
+2026-12-05,ACB,Forca Lleida,Tenerife,hcap,Tenerife -3.5,0.6745,blend,1
 2026-12-05,Basket League,Peristeri,AS Karditsas,hcap,Peristeri -1.5,0.6758,blend,1
 2026-12-05,LNB,Le Mans,Roanne,hcap,Le Mans -2.5,0.6917,blend,1
 2026-12-05,LNB,Saint Quentin,Nanterre,hcap,Nanterre +2.5,0.6974,blend,1
-2026-12-05,Liga Femenina W,Estepona W,Cadi La Seu W,hcap,Estepona W +2.5,0.7087,blend,1
 2026-12-05,Energa Basket Liga,Szczecin,Ostrow Wielkopolski,hcap,Szczecin -2.5,0.72,blend,1
-2026-12-05,ACB,Forca Lleida,Tenerife,hcap,Tenerife -3.5,0.6745,blend,1
 2026-12-05,Pro B,Ada Blois,Fos-sur-Mer,hcap,Ada Blois -2.5,0.9115,blend,1
+2026-12-05,Liga Nova KBM,Sencur,Rogaska,hcap,Sencur +1.5,0.7287,blend,1
 2026-12-05,BNXT League,Mechelen,Rotterdam,hcap,Mechelen +2.5,0.7343,blend,0
-2026-12-05,Basketbol Süper Ligi,Petkim Spor,Bahcesehir Kol.,hcap,Bahcesehir Kol. +1.5,0.7594,blend,1
 2026-12-05,NBL,Melbourne United,Brisbane Bullets,hcap,Melbourne United +4.5,0.7745,blend,1
 2026-12-05,NBB,Pato,Franca,hcap,Franca -6.5,0.7883,blend,1
 2026-12-05,B League,Gunma,Shinshu,hcap,Gunma +4.5,0.8258,blend,1
-2026-12-05,Liga Nova KBM,Sencur,Rogaska,hcap,Sencur +1.5,0.7287,blend,1
 2026-12-05,Basketbol Süper Ligi,Esenler Erokspor,Karsiyaka,hcap,Esenler Erokspor +1.5,0.6721,blend,0
-2026-12-05,KBSL W,Botas W,Galatasaray W,match,Galatasaray W,0.7678,blend,1
+2026-12-05,WKBL W,KB Stars W,Hana Bank W,hcap,KB Stars W -1.5,0.72,blend,1
+2026-12-05,Basketligan,Uppsala,Sodertalje,hcap,Sodertalje +2.5,0.67,blend,1
+2026-12-05,Basketbol Süper Ligi,Petkim Spor,Bahcesehir Kol.,hcap,Bahcesehir Kol. +1.5,0.7594,blend,1
+2026-12-05,Zweite Liga,BK Rapid Wien,Salzburg,match,Salzburg,0.7909,blend,1
 2026-12-05,Division 1,Sagesse Beirut,Antonine,match,Sagesse Beirut,0.8065,blend,1
 2026-12-05,WKBL W,KB Stars W,Hana Bank W,match,KB Stars W,0.7497,blend,1
 2026-12-05,Pro A,Crailsheim Merlins,Gottingen,match,Crailsheim Merlins,0.7514,blend,1
 2026-12-05,Segunda FEB,Caceres,Spanish Basketball Academy,match,Caceres,0.7539,blend,1
 2026-12-05,Liga Femenina W,Perfumerias Avenida W,Leganes W,match,Perfumerias Avenida W,0.758,blend,1
-2026-12-05,Basketligan,Uppsala,Sodertalje,hcap,Sodertalje +2.5,0.67,blend,1
 2026-12-05,1 Liga,GKS Tychy,Bytom,match,GKS Tychy,0.7637,blend,0
 2026-12-05,TB2L,Manisa,Tesvikiye,match,Manisa,0.7673,blend,1
 2026-12-05,Pro A,Nurnberger,OrangeAcademy,match,Nurnberger,0.7624,blend,1
+2026-12-05,CBA,Qingdao,Guangzhou,match,Qingdao,0.7699,blend,1
 2026-12-05,Extraliga,BKM Lucenec,Kosice Wolves,match,BKM Lucenec,0.7725,blend,1
 2026-12-05,TBL,Fenerbahce 2,Goztepe,match,Goztepe,0.7778,blend,0
 2026-12-05,Basketbol Süper Ligi,Petkim Spor,Bahcesehir Kol.,match,Bahcesehir Kol.,0.7779,blend,1
 2026-12-05,Segunda FEB,Molina Basket,CB Zaragoza,match,CB Zaragoza,0.7812,blend,1
 2026-12-05,W League Women,Denso Iris W,Hitachi Cougars W,match,Denso Iris W,0.7905,blend,0
-2026-12-05,Zweite Liga,BK Rapid Wien,Salzburg,match,Salzburg,0.7909,blend,1
-2026-12-05,CBA,Qingdao,Guangzhou,match,Qingdao,0.7699,blend,1
-2026-12-06,NBA,Utah Jazz,Milwaukee Bucks,hcap,Utah Jazz +1.5,0.5803,blend,1
+2026-12-05,KBSL W,Botas W,Galatasaray W,match,Galatasaray W,0.7678,blend,1
+2026-12-06,NBA,Minnesota Timberwolves,Los Angeles Clippers,hcap,Minnesota Timberwolves +5.5,0.7191,blend,1
 2026-12-06,Serie A2,Sebastiani Rieti,Mestre,hcap,Sebastiani Rieti +1.5,0.6952,blend,1
 2026-12-06,ACB,Baskonia,Murcia,hcap,Baskonia +5.5,0.6952,blend,1
 2026-12-06,Primera FEB,Granada,Palmer Basket,hcap,Granada +2.5,0.7124,blend,0
 2026-12-06,LFB W,Lattes Montpellier W,Lyon W,hcap,Lattes Montpellier W +2.5,0.717,blend,1
-2026-12-06,NBA,Minnesota Timberwolves,Los Angeles Clippers,hcap,Minnesota Timberwolves +5.5,0.7191,blend,1
-2026-12-06,Lega A,Olimpia Milano,Scafati,hcap,Olimpia Milano +4.5,0.8359,blend,1
-2026-12-06,NBA,Houston Rockets,Phoenix Suns,hcap,Houston Rockets +3.5,0.7307,blend,1
+2026-12-06,Lega A,Basket Napoli,Verona,hcap,Basket Napoli +4.5,0.727,blend,1
+2026-12-06,ACB,Real Madrid,MoraBanc Andorra,hcap,Real Madrid -2.5,0.9145,blend,1
 2026-12-06,Super League,Bnei Herzliya,Hapoel Jerusalem,hcap,Hapoel Jerusalem +1.5,0.7415,blend,1
 2026-12-06,NBA,New York Knicks,Washington Wizards,hcap,New York Knicks +6.5,0.754,blend,1
 2026-12-06,BBL,Bayern,Bonn,hcap,Bayern +2.5,0.8038,blend,1
 2026-12-06,NBA,Denver Nuggets,Sacramento Kings,hcap,Denver Nuggets +6.5,0.8056,blend,1
+2026-12-06,Lega A,Olimpia Milano,Scafati,hcap,Olimpia Milano +4.5,0.8359,blend,1
+2026-12-06,NBA,Utah Jazz,Milwaukee Bucks,hcap,Utah Jazz +1.5,0.5803,blend,1
+2026-12-06,NBA,Houston Rockets,Phoenix Suns,hcap,Houston Rockets +3.5,0.7307,blend,1
 2026-12-06,NBA,Oklahoma City Thunder,Los Angeles Lakers,hcap,Los Angeles Lakers +2,0.5781,blend,1
-2026-12-06,Lega A,Basket Napoli,Verona,hcap,Basket Napoli +4.5,0.727,blend,1
-2026-12-06,NBA,Cleveland Cavaliers,Orlando Magic,hcap,Cleveland Cavaliers +3,0.5554,blend,0
-2026-12-06,LFB Women,Gdessa Barreiro W,CAB Madeira W,match,CAB Madeira W,0.7387,blend,1
-2026-12-06,NBA,New York Knicks,Washington Wizards,match,New York Knicks,0.794,blend,0
-2026-12-06,Energa Basket Liga W,Gorzow W,Sleza Wroclaw W,match,Gorzow W,0.787,blend,0
-2026-12-06,Lega A,Basket Napoli,Verona,match,Basket Napoli,0.7797,blend,1
 2026-12-06,NBA,Houston Rockets,Phoenix Suns,match,Houston Rockets,0.7782,blend,1
-2026-12-06,Energa Basket Liga,Trefl Sopot,Zielona Gora,match,Zielona Gora,0.7438,blend,0
-2026-12-06,Super League,Bnei Herzliya,Hapoel Jerusalem,match,Hapoel Jerusalem,0.7395,blend,1
-2026-12-06,1 Liga,Polonia Warszawa,Poli. Opolska,match,Polonia Warszawa,0.7369,blend,0
-2026-12-06,ABA League,Spartak Subotica,Dubai,match,Dubai,0.7359,blend,1
-2026-12-06,Proliga,Lusitania,Illiabum,match,Lusitania,0.728,blend,1
-2026-12-06,Primera FEB,Granada,Palmer Basket,match,Granada,0.7246,blend,0
-2026-12-06,NBA,Minnesota Timberwolves,Los Angeles Clippers,match,Minnesota Timberwolves,0.7189,blend,1
-2026-12-06,NBA,Utah Jazz,Milwaukee Bucks,match,Utah Jazz,0.5772,blend,1
-2026-12-06,NBA,Oklahoma City Thunder,Los Angeles Lakers,match,Los Angeles Lakers,0.5594,blend,1
-2026-12-06,NBA,Cleveland Cavaliers,Orlando Magic,match,Cleveland Cavaliers,0.5567,blend,0
 2026-12-06,TBL,Darussafaka,Gaziantep,match,Gaziantep,0.7956,blend,1
-2026-12-06,ACB,Real Madrid,MoraBanc Andorra,hcap,Real Madrid -2.5,0.9145,blend,1
+2026-12-06,NBA,Cleveland Cavaliers,Orlando Magic,match,Cleveland Cavaliers,0.5567,blend,0
+2026-12-06,NBA,Oklahoma City Thunder,Los Angeles Lakers,match,Los Angeles Lakers,0.5594,blend,1
+2026-12-06,NBA,Utah Jazz,Milwaukee Bucks,match,Utah Jazz,0.5772,blend,1
+2026-12-06,NBA,Minnesota Timberwolves,Los Angeles Clippers,match,Minnesota Timberwolves,0.7189,blend,1
+2026-12-06,NBA,Cleveland Cavaliers,Orlando Magic,hcap,Cleveland Cavaliers +3,0.5554,blend,0
+2026-12-06,Proliga,Lusitania,Illiabum,match,Lusitania,0.728,blend,1
+2026-12-06,ABA League,Spartak Subotica,Dubai,match,Dubai,0.7359,blend,1
+2026-12-06,Primera FEB,Granada,Palmer Basket,match,Granada,0.7246,blend,0
+2026-12-06,LFB Women,Gdessa Barreiro W,CAB Madeira W,match,CAB Madeira W,0.7387,blend,1
+2026-12-06,Super League,Bnei Herzliya,Hapoel Jerusalem,match,Hapoel Jerusalem,0.7395,blend,1
+2026-12-06,Energa Basket Liga,Trefl Sopot,Zielona Gora,match,Zielona Gora,0.7438,blend,0
+2026-12-06,Lega A,Basket Napoli,Verona,match,Basket Napoli,0.7797,blend,1
+2026-12-06,Energa Basket Liga W,Gorzow W,Sleza Wroclaw W,match,Gorzow W,0.787,blend,0
+2026-12-06,NBA,New York Knicks,Washington Wizards,match,New York Knicks,0.794,blend,0
+2026-12-06,1 Liga,Polonia Warszawa,Poli. Opolska,match,Polonia Warszawa,0.7369,blend,0
+2026-12-07,WCBA Women,Shanghai W,Hebei W,hcap,Shanghai W +1.5,0.5883,blend,0
+2026-12-07,WKBL W,KB Stars W,Woori WON W,hcap,KB Stars W +3.5,0.6371,blend,1
+2026-12-07,B League,Kobe,Ibaraki Robots,hcap,Ibaraki Robots +1.5,0.6416,blend,1
+2026-12-07,B League,Yokohama,Kyoto,hcap,Kyoto +1.5,0.6634,blend,1
+2026-12-07,B League,Hiroshima D.,Akita,hcap,Hiroshima D. +4.5,0.8453,blend,1
