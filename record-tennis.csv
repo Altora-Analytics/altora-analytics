@@ -1,4 +1,9 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-07,Karan   Singh,Moerani Bouzige,0.552,0.553,L
+2026-12-07,Ognjen Milic,Robert Strombachs,0.569,0.565,W
+2026-12-07,Josip Simundza,Yan Cheng Chen,0.826,0.782,W
+2026-12-07,Filip Peliwo,Baoluo Zheng,0.856,0.829,W
+2026-12-07,Max Purcell,Jesse Delaney,0.962,0.929,W
 2026-12-07,Vitaliy Sachko,Oleg Prihodko,0.696,0.674,VOID
 2026-12-06,Yan Cheng Chen,Julien De Cuyper,0.672,0.676,W
 2026-12-06,Filip Misolic,Svyatoslav Gulin,0.636,0.629,L
