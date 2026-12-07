@@ -14,6 +14,7 @@
     ["record-trading.html",    "📈", "Trading",    "#e8b84b"]
   ];
   var LINKS = [
+    ["today.html", "Today"],
     ["start-here.html", "Start here"],
     ["about.html", "About"],
     ["record.html", "Records"],
