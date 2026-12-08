@@ -8,9 +8,11 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-08,Peter Makk,Tomas Lanik,0.775,0.768,W
 2026-12-08,Benito Sanchez Martinez,Lukas Pokorny,0.549,0.555,L
 2026-12-08,John Echeverria,Sergi Perez Contri,0.577,0.585,L
+2026-12-08,Duje Ajdukovic,Eliakim Coulibaly,0.532,0.546,W
 2026-12-08,Jonas Forejtek,Iván Marrero Curbelo,0.872,0.856,L
 2026-12-08,Johannus Monday,Michael Geerts,0.661,0.664,W
 2026-12-08,Kenta   Miyoshi,Federico Arnaboldi,0.758,0.758,W
+2026-12-08,Lucas Andrade Da Silva,Agustin Eduardo Cuellar,0.878,0.831,W
 2026-12-08,Seongchan Hong,Jake Delaney,0.740,0.724,W
 2026-12-08,Yaroslav Demin,Josip Simundza,0.624,0.627,W
 2026-12-08,Max Purcell,James Kent Trotter,0.753,0.720,W
@@ -24,12 +26,17 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-08,Antoine Ghibaudo,Jelle Sels,0.650,0.644,W
 2026-12-08,Filip Pieczonka,Jacopo Vasami,0.702,0.690,W
 2026-12-08,Marek Gengel,Michal Krajci,0.500,0.494,L
+2026-12-08,Giorgio Tabacco,Robin Bertrand,0.531,0.540,L
 2026-12-08,Oskari Paldanius,Jack Loge,0.567,0.571,W
 2026-12-08,Arthur Cazaux,Mert Alkaya,0.796,0.771,W
+2026-12-08,Gabriel Debru,Lorenzo Rottoli,0.793,0.777,L
 2026-12-08,Nino Ehrenschneider,Sebastian Gima,0.575,0.579,W
+2026-12-08,Karl Friberg,William Rejchtman Vinci,0.617,0.632,L
+2026-12-08,Aidan Mchugh,Andrej Martin,0.667,0.667,W
 2026-12-08,Giles Hussey,Karim Bennani,0.614,0.614,L
 2026-12-08,Buvaysar Gadamauri,Geoffrey Blancaneaux,0.551,0.544,W
 2026-12-08,Felix Balshaw,Luca Potenza,0.617,0.604,W
+2026-12-08,Oleksandr Ovcharenko,Fausto Tabacco,0.625,0.620,L
 2026-12-08,Petr Brunclik,John Sperle,0.773,0.734,W
 2026-12-08,Filip Misolic,Lorenzo Carboni,0.681,0.680,L
 2026-12-07,Karan   Singh,Moerani Bouzige,0.552,0.553,L
