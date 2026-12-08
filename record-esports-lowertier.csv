@@ -192,9 +192,9 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-07T17:00,2026-12-08 11:30,CS2,United21,d,3,Teletubisie,Esport Academy Copenhagen,Teletubisie,0.6559,1,2,0-0
 2026-12-07T17:00,2026-12-08 12:00,CS2,CCT Europe,c,3,Nice Try,Leo Team,Leo Team,0.5245,1,1,2-0
 2026-12-07T17:00,2026-12-08 10:00,Valorant,VCT,d,3,Xipto Esports,Oasis Gaming,Oasis Gaming,0.5561,1,1,2-1
-2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,PRIVATE,33,PRIVATE,0.6079,0,,
-2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,Lazer Cats,WBT Academy,WBT Academy,0.6881,0,,
-2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Team Nemesis,Team Nemesis,0.6713,0,,
+2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,PRIVATE,33,PRIVATE,0.6079,1,2,0-2
+2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,Lazer Cats,WBT Academy,WBT Academy,0.6881,1,2,0-2
+2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Team Nemesis,Team Nemesis,0.6713,1,2,1-2
 2026-12-08T08:55,2026-12-08 14:00,CS2,ESL Challenger League,c,3,Infinite,Acend,Acend,0.5468,0,,
 2026-12-08T08:55,2026-12-08 18:00,CS2,CCT Europe,c,3,Butterfly,Donstu Esports,Butterfly,0.6572,0,,
 2026-12-08T08:55,2026-12-08 19:00,CS2,ESEA,d,3,OldBoys,B8 Academy,OldBoys,0.5031,0,,
@@ -202,3 +202,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-08T08:55,2026-12-08 22:00,CS2,ESL Challenger League,c,3,ShindeN,paiN,paiN,0.577,0,,
 2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Marsborne,Marsborne,0.6573,0,,
 2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Voca,LAG Gaming,Voca,0.6831,0,,
+2026-12-08T17:01,2026-12-08 18:00,CS2,ESL Challenger League,c,3,Movistar KOI,33,Movistar KOI,0.5703,0,,
+2026-12-08T17:01,2026-12-08 18:00,CS2,ESL Challenger League,c,3,Virtus.pro,WBT Academy,Virtus.pro,0.7646,0,,
+2026-12-08T17:01,2026-12-09 09:00,CS2,United21,d,3,STATE,Esport Academy Copenhagen,STATE,0.7638,0,,
+2026-12-08T17:01,2026-12-09 10:00,CS2,ESL Challenger League,d,3,Abyssal,Rooster,Abyssal,0.5148,0,,
