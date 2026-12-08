@@ -185,9 +185,9 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-07T17:00,2026-12-07 18:00,CS2,ESL Challenger League,c,3,Johnny Speeds,Acend,Acend,0.5201,1,2,0-2
 2026-12-07T17:00,2026-12-07 18:00,CS2,ESL Challenger League,c,3,Virtus.pro,Infinite,Virtus.pro,0.8459,1,1,2-0
 2026-12-07T17:00,2026-12-08 09:00,CS2,European Pro League,d,3,G2 Ares,Spirit Academy Green,Spirit Academy Green,0.5341,0,,
-2026-12-07T17:00,2026-12-08 09:00,CS2,United21,d,3,STATE,WRAITH PCIFIC,STATE,0.5552,0,,
+2026-12-07T17:00,2026-12-08 09:00,CS2,United21,d,3,STATE,WRAITH PCIFIC,STATE,0.5552,1,2,0-2
 2026-12-07T17:00,2026-12-08 10:00,CS2,ESL Challenger League,d,3,Rooster,MARKandLARRY,Rooster,0.7067,0,,
-2026-12-07T17:00,2026-12-08 10:00,CS2,ESL Challenger League,d,3,Abyssal,Ground Zero,Ground Zero,0.5352,0,,
+2026-12-07T17:00,2026-12-08 10:00,CS2,ESL Challenger League,d,3,Abyssal,Ground Zero,Ground Zero,0.5352,1,2,0-2
 2026-12-07T17:00,2026-12-08 11:30,CS2,European Pro League,d,3,NAVI Junior,Prestige,Prestige,0.5289,0,,
 2026-12-07T17:00,2026-12-08 11:30,CS2,United21,d,3,Teletubisie,Esport Academy Copenhagen,Teletubisie,0.6559,0,,
 2026-12-07T17:00,2026-12-08 12:00,CS2,CCT Europe,c,3,Nice Try,Leo Team,Leo Team,0.5245,0,,
