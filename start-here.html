@@ -1,123 +1,93 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="New to Altora? How to read our prediction cards, what the gates mean, why voids are shown, and how to check the record yourself.">
-<title>Start Here — Altora Analytics</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Altora Analytics">
-<meta property="og:title" content="Start Here — Altora Analytics">
-<meta property="og:description" content="New to Altora? How to read our prediction cards, what the gates mean, why voids are shown, and how to check the record yourself.">
+<title>Start here · Altora Analytics</title>
+<meta name="description" content="Five minutes on how Altora works, so you can judge the record yourself rather than take our word for it.">
+<meta property="og:title" content="Start here · Altora Analytics"><meta property="og:description" content="Five minutes on how Altora works, so you can judge the record yourself rather than take our word for it.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Altora Analytics">
+<meta property="og:image" content="https://altoraanalytics.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://altoraanalytics.com/assets/og.png">
+<link rel="canonical" href="https://altoraanalytics.com/start-here.html">
 <meta property="og:url" content="https://altoraanalytics.com/start-here.html">
-<meta property="og:image" content="https://altoraanalytics.com/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://altoraanalytics.com/assets/og.png">
-<style>
-  :root{--ink:#0b1220;--panel2:#0e1626;--line:#22314a;--white:#f4f7fb;--steel:#c3cdd9;
-        --muted:#8493a8;--blue:#57a9df;--green:#5bc88d;--red:#e25e54}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:radial-gradient(1200px 600px at 50% -200px,#16233c 0%,transparent 60%),var(--ink);
-       color:var(--steel);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.6}
-  .wrap{max-width:820px;margin:0 auto;padding:0 20px 60px}
-  header{padding:44px 0 10px;text-align:center}
-  h1{color:var(--white);font-weight:800;letter-spacing:.06em;font-size:clamp(24px,5vw,34px)}
-  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
-  .sub{color:var(--muted);font-size:14.5px;margin-top:8px;max-width:56ch;margin-left:auto;margin-right:auto}
-  a.back{color:var(--blue);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.08em}
-  .card{border:1px solid var(--line);border-radius:16px;background:var(--panel2);padding:26px 28px;margin:16px 0}
-  .card h2{color:var(--white);font-size:16.5px;margin-bottom:10px;letter-spacing:.04em}
-  .card p{font-size:14.5px;margin-bottom:10px}
-  .card p:last-child{margin-bottom:0}
-  .k{color:var(--white);font-weight:700}
-  .g{color:var(--green);font-weight:700}
-  .r{color:var(--red);font-weight:700}
-  .b{color:var(--blue);font-weight:700}
-  .cta{display:inline-block;margin-top:6px;background:var(--blue);color:#0b1220;font-weight:800;
-       font-size:14px;padding:11px 24px;border-radius:10px;text-decoration:none}
-  footer{margin-top:44px;border-top:1px solid var(--line);padding-top:22px;
-         text-align:center;font-size:12px;color:var(--muted);line-height:1.7}
-</style></head><body>
-<div class="wrap">
-  <header>
-    <p class="eyebrow">Altora Analytics</p>
-    <h1>🧭 START HERE</h1>
-    <p class="sub">Five minutes on how this site works, so you can judge the record for yourself
-      rather than take our word for anything.</p>
-    <p style="margin-top:10px"><a class="back" href="index.html">← home</a></p>
-  </header>
-
-  <div class="card">
-    <h2>What this is, in one sentence</h2>
-    <p>We build statistical models for sports and markets, publish what they predict <span class="k">before
-      the event</span>, and keep every result on the record afterwards, wins and losses alike.
-      We are not here to sell you an edge. We are here to try and prove one, out in the open.</p>
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=3">
+<style>:root{--accent:#e8b84b;--orange:#e8b84b}</style>
+</head><body>
+<header class="phead" style="padding-bottom:clamp(20px,3vw,32px)">
+  <div class="wrap">
+    <a class="crumb" href="index.html">← Home</a>
+    
+    <h1>Start here</h1>
+    <p class="lede">Five minutes on how this site works, so you can judge the record for yourself rather than take our word for anything.</p>
   </div>
+</header>
+<section class="sec" style="padding-top:clamp(16px,2vw,28px)">
+  <div class="wrap prose">
 
-  <div class="card">
-    <h2>How to read a prediction card</h2>
-    <p>Each row on a card shows the fixture, the kick-off time and league, the model's pick, the
-      bookmaker odds at the time we logged it, and the model's probability. <span class="k">The
-      probability is the product.</span> "Model 64%" means: in the model's view this outcome
-      happens 64 times in 100. It does not mean "this will win". A well-built model is wrong
-      about a 64% pick more than a third of the time, on purpose.</p>
-    <p>These are model outputs, not tips. Whether a probability is worth acting on depends on the
-      price, and most days the answer is no.</p>
+<h2>The short version</h2>
+<p>We build statistical models for sports and markets, publish what they predict <b>before</b> each event, and keep
+  every result on the record afterwards, wins and losses alike. We're not here to sell you an edge. We're trying to
+  prove one, in the open, and you can watch.</p>
+
+<h2>How to read a prediction</h2>
+<p>Each row shows the match, the start time and competition, the model's pick, the bookmaker's price when we logged
+  it, and the model's probability. <b>The probability is the product.</b> “Model 64%” means that, in the model's view,
+  this happens about 64 times in 100. It doesn't mean “this will win”. A good model is wrong about its 64% picks a
+  bit more than a third of the time, and that's exactly what it should do.</p>
+<p>These are model outputs, not tips. Whether a probability is worth acting on depends on the price, and on most
+  days the answer is no.</p>
+
+<h2>What PASS and the thresholds mean</h2>
+<p>A prediction only becomes a <b>tracked bet</b> when it clears rules we wrote down <b>before the season</b>:
+  minimum probability or value thresholds for each market, fixed and public. Those rules earned their place by
+  passing an honest test. The strategy had to be profitable on <b>both halves</b> of the historical data separately,
+  with at least thirty bets in each half. One lucky run isn't evidence.</p>
+<p>Everything that misses the thresholds is still published and still settled. We show the misses because a record
+  with the misses taken out isn't a record.</p>
+
+<h2>Why some rows say VOID</h2>
+<p>If a match is cancelled, a player withdraws, or we published a prediction with a wrong setting on our side, the
+  row is marked <b>VOID</b>. It's left out of the accuracy figures but stays on the page, and corrections get their
+  own page with the reasons. Nothing is deleted. An exclusion you can't see is just a deletion with better manners,
+  so we disclose every one.</p>
+
+<h2>The number we watch most: closing line value</h2>
+<p>Closing line value asks a simple question. After we published at the early price, did the market move towards
+  our number by the start? Beating the closing price again and again is the strongest early sign that a model sees
+  something real, long before a profit graph means anything. We record opening and closing prices for every tracked
+  market and publish the comparison, including when it goes against us. See <a href="clv.html">closing line value</a>.</p>
+
+<h2>The money numbers</h2>
+<p>Tracked bets are settled at a flat £10 stake, so anyone can check the sums. The sports records track the models;
+  they aren't our bankroll. Trading is different: three systematic books run live on demo accounts, checked against
+  the broker's own history, and the weekly profit or loss goes up every Monday, good week or bad.</p>
+
+<h2>Check us, don't trust us</h2>
+<p>Every sport's page has a download of its complete history. <a href="methodology.html">How it works</a> explains
+  each model, and the <a href="research-log.html">research log</a> records what we tried, including the ideas that
+  failed and were dropped. If you spot a mistake, we'd genuinely like to hear about it.</p>
+<div class="btns" style="margin:22px 0 8px"><a class="btn primary" href="record.html">See the records →</a>
+  <a class="btn" href="today.html">Today's predictions</a></div>
+
+<h2>The small print that isn't small</h2>
+<p>18+ only. This is analysis, not financial advice, and nothing is guaranteed. If you bet, only bet what you can
+  afford to lose, and if it stops being fun, stop. Free help is at <a href="https://www.begambleaware.org">BeGambleAware.org</a>.</p>
+
   </div>
-
-  <div class="card">
-    <h2>What "PASS" and the gates mean</h2>
-    <p>A prediction only becomes a <span class="g">tracked bet</span> when it clears rules that were
-      written down <span class="k">before the season</span>: minimum probability or value thresholds
-      per market, frozen in public. Those rules earned their place by passing an honest test: the
-      strategy had to be profitable on <span class="k">both halves</span> of the historical data
-      independently, with at least thirty bets in each half. One lucky stretch is not evidence.</p>
-    <p>Everything that fails the gates is still published and still settled. We show the misses
-      because a record with the misses removed is not a record.</p>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <p><span class="age">18+</span><b>Please gamble responsibly.</b> This is model analysis, not tips or financial
+      advice. Never bet more than you can afford to lose. Free support at BeGambleAware.org or the National Gambling
+      Helpline on 0808&nbsp;8020&nbsp;133.</p>
+    
+    <p class="fine">© 2026 Altora Analytics. Every prediction tracked in public. Nothing deleted.
+      <a href="methodology.html">How it works</a> · <a href="corrections.html">Corrections</a> ·
+      <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
   </div>
-
-  <div class="card">
-    <h2>Why some rows say VOID</h2>
-    <p>When a match is cancelled, a player withdraws, or a prediction was published under a wrong
-      setting on our side, the row is marked <span class="r">VOID</span> and excluded from the
-      accuracy numbers, but it stays visible. Corrections are listed on their own page with
-      reasons. Nothing is deleted. An exclusion you cannot see is a deletion with better manners,
-      so every exclusion is disclosed.</p>
-  </div>
-
-  <div class="card">
-    <h2>The number we care about most: CLV</h2>
-    <p><span class="b">Closing-line value</span> asks: after we published at the early price, did
-      the market move towards our number by kick-off? Beating the closing line consistently is
-      the strongest early evidence a model sees something real, long before profit curves mean
-      anything. We record opening and closing prices for every tracked market and publish the
-      comparison, including when it is against us.</p>
-  </div>
-
-  <div class="card">
-    <h2>The money numbers</h2>
-    <p>Tracked bets are settled at a flat £10 stake so the arithmetic is checkable by anyone.
-      Sports records are model tracking, not our bankroll. The trading side is different: three
-      systematic books run live on demo accounts, verified against the broker's own history, and
-      the weekly profit and loss is published every Monday whether it is green or red.</p>
-  </div>
-
-  <div class="card">
-    <h2>Check us, don't trust us</h2>
-    <p>Every sport's page links a CSV of the complete history. The methodology page explains each
-      model. The research log records what we tried, including the ideas that failed and were
-      dropped. If you spot an error, we would genuinely like to know.</p>
-    <p><a class="cta" href="record.html">See the records →</a></p>
-  </div>
-
-  <div class="card">
-    <h2>The small print that is not small</h2>
-    <p>18+ only. This is analysis, not financial advice, and no outcome is guaranteed. If you bet,
-      bet what you can afford to lose, and if it stops being fun, stop:
-      <a class="back" href="https://www.begambleaware.org">BeGambleAware.org</a>.</p>
-  </div>
-
-  <footer>Altora Analytics · model probabilities, not tips · 18+ | BeGambleAware.org</footer>
-</div>
-<script src="nav.js"></script>
+</footer>
+<script src="/nav.js" defer></script><script data-goatcounter="https://altoraanalytics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>

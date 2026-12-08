@@ -1,4 +1,4 @@
-// Altora shared nav — single source of truth, injected on every page.
+// Altora shared nav: single source of truth, injected on every page.
 // Edit THIS file only; every page loads it next to the GoatCounter tag.
 (function () {
   var SPORTS = [
@@ -13,86 +13,114 @@
     ["record-internationals.html", "🌍", "Internationals", "#2dd4bf"],
     ["record-trading.html",    "📈", "Trading",    "#e8b84b"]
   ];
-  var LINKS = [
+  var MAIN = [
     ["today.html", "Today"],
-    ["start-here.html", "Start here"],
-    ["about.html", "About"],
     ["record.html", "Records"],
-    ["methodology.html", "Methodology"],
-    ["faq.html", "FAQ"],
-    ["research-log.html", "Research"],
-    ["corrections.html", "Corrections"],
-    ["reviews.html", "Reviews"],
-    ["https://whop.com/altora-analytics", "📘 Guides"]
+    ["start-here.html", "Start here"],
+    ["methodology.html", "How it works"],
+    ["about.html", "About"]
   ];
+  var MORE = [
+    ["faq.html", "FAQ"],
+    ["research-log.html", "Research log"],
+    ["corrections.html", "Corrections"],
+    ["reviews.html", "Reviews"]
+  ];
+  var GUIDES = "https://whop.com/altora-analytics";
   var here = (location.pathname.split("/").pop() || "index.html");
 
+  var MARK = "<img src='/assets/img/logo-mark-160.webp' width='32' height='32' alt='' style='border-radius:8px;display:block'>";
+
+  var F = "'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif";
   var css = document.createElement("style");
   css.textContent =
-    ".alt-nav{position:sticky;top:0;z-index:999;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);" +
-    "border-bottom:1px solid #22314a;font-family:'Segoe UI',system-ui,Arial,sans-serif}" +
-    ".alt-nav .row1{display:flex;align-items:center;justify-content:space-between;max-width:1080px;" +
-    "margin:0 auto;padding:9px 16px 7px}" +
-    ".alt-nav .brand{color:#e8b84b;font-weight:800;letter-spacing:.18em;font-size:13px;text-decoration:none}" +
-    ".alt-nav .links{display:flex;gap:14px;flex-wrap:wrap}" +
-    ".alt-nav .links a{color:#8493a8;text-decoration:none;font-size:12.5px;font-weight:700}" +
-    ".alt-nav .links a:hover,.alt-nav .links a.on{color:#f4f7fb}" +
-    ".alt-nav .links a.guides{background:#e8b84b;color:#0b1220;padding:4px 12px;border-radius:999px}" +
-    ".alt-nav .links a.guides:hover{color:#0b1220;filter:brightness(1.08)}" +
-    ".alt-nav .chips{display:flex;gap:8px;overflow-x:auto;max-width:1080px;margin:0 auto;" +
-    "padding:0 16px 9px;scrollbar-width:none}" +
+    ".alt-nav{position:sticky;top:0;z-index:999;background:rgba(11,18,32,.86);backdrop-filter:saturate(1.4) blur(12px);" +
+    "-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(148,163,184,.14);font-family:" + F + "}" +
+    ".alt-nav *{box-sizing:border-box}" +
+    ".alt-nav .r1{display:flex;align-items:center;gap:20px;max-width:1120px;margin:0 auto;padding:10px 20px;min-height:60px}" +
+    ".alt-nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f1f4f9;" +
+    "font:700 18px/1 'Inter Tight'," + F + ";letter-spacing:-.02em;flex:none}" +
+    ".alt-nav .brand span{color:#8a96a8;font-weight:500}" +
+    ".alt-nav .links{display:flex;align-items:center;gap:4px;margin-left:auto}" +
+    ".alt-nav .links a,.alt-nav .more>button{color:#c9d2de;text-decoration:none;font-size:15px;font-weight:500;" +
+    "padding:8px 12px;border-radius:8px;background:none;border:0;font-family:inherit;cursor:pointer}" +
+    ".alt-nav .links a:hover,.alt-nav .more>button:hover{color:#f1f4f9;background:rgba(148,163,184,.1)}" +
+    ".alt-nav .links a.on{color:#f1f4f9;background:rgba(148,163,184,.12)}" +
+    ".alt-nav .more{position:relative}" +
+    ".alt-nav .menu{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:190px;padding:6px;" +
+    "background:#121b2d;border:1px solid rgba(148,163,184,.24);border-radius:12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}" +
+    ".alt-nav .menu a{display:block}" +
+    ".alt-nav .more.open .menu{display:block}" +
+    ".alt-nav .guides{margin-left:8px;color:#0a0f18!important;background:#f1f4f9!important;font-weight:600!important;border-radius:999px!important;padding:8px 16px!important}" +
+    ".alt-nav .burger{display:none;margin-left:auto;align-items:center;justify-content:center;width:44px;height:44px;" +
+    "border-radius:10px;border:1px solid rgba(148,163,184,.24);background:none;color:#f1f4f9;cursor:pointer}" +
+    ".alt-nav .chips{display:flex;gap:8px;overflow-x:auto;max-width:1120px;margin:0 auto;padding:0 20px 10px;scrollbar-width:none}" +
     ".alt-nav .chips::-webkit-scrollbar{display:none}" +
-    ".alt-nav .chips a{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:4px 11px;" +
-    "border:1px solid #22314a;border-radius:999px;background:#101d33;color:#c3cdd9;text-decoration:none;" +
-    "font-size:12px;font-weight:700}" +
-    ".alt-nav .chips a:hover{border-color:var(--c)}" +
-    ".alt-nav .chips a.on{border-color:var(--c);color:var(--c)}";
+    ".alt-nav .chips a{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;" +
+    "border:1px solid rgba(148,163,184,.16);border-radius:999px;color:#c9d2de;text-decoration:none;font-size:14px;font-weight:500}" +
+    ".alt-nav .chips a i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}" +
+    ".alt-nav .chips a:hover{border-color:var(--c);color:#f1f4f9}" +
+    ".alt-nav .chips a.on{border-color:var(--c);color:#f1f4f9;background:color-mix(in srgb,var(--c) 16%,transparent)}" +
+    ".alt-nav a:focus-visible,.alt-nav button:focus-visible{outline:2px solid #3fa9ff;outline-offset:2px}" +
+    "@media(max-width:860px){.alt-nav .burger{display:inline-flex}" +
+    ".alt-nav .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:2px;" +
+    "padding:10px 16px 16px;background:#0e1729;border-bottom:1px solid rgba(148,163,184,.24)}" +
+    ".alt-nav.open .links{display:flex}.alt-nav .links a,.alt-nav .more>button{padding:12px;font-size:16px;text-align:left}" +
+    ".alt-nav .more>button{display:none}.alt-nav .menu{display:block;position:static;box-shadow:none;border:0;padding:0;background:none}" +
+    ".alt-nav .guides{margin:8px 0 0;text-align:center}}";
   document.head.appendChild(css);
 
+  function a(l, extra) {
+    var cls = (here === l[0] ? "on" : "") + (extra ? " " + extra : "");
+    return "<a href='" + l[0] + "'" + (cls.trim() ? " class='" + cls.trim() + "'" : "") + ">" + l[1] + "</a>";
+  }
   var nav = document.createElement("nav");
   nav.className = "alt-nav";
-  var links = LINKS.map(function (l) {
-    var cls = [];
-    if (here === l[0]) cls.push("on");
-    if (l[1].indexOf("Guides") !== -1) cls.push("guides");
-    var attr = cls.length ? " class='" + cls.join(" ") + "'" : "";
-    return "<a href='" + l[0] + "'" + attr + ">" + l[1] + "</a>";
-  }).join("");
-  var chips = SPORTS.map(function (s) {
-    var on = here === s[0] ? " class='on'" : "";
-    return "<a href='" + s[0] + "' style='--c:" + s[3] + "'" + on + ">" +
-           "<span>" + s[1] + "</span>" + s[2] + "</a>";
-  }).join("");
+  nav.setAttribute("aria-label", "Site");
   nav.innerHTML =
-    "<div class='row1'><a class='brand' href='index.html'>ALTORA ANALYTICS</a>" +
-    "<div class='links'>" + links + "</div></div>" +
-    "<div class='chips'>" + chips + "</div>";
+    "<div class='r1'><a class='brand' href='index.html'>" + MARK + "Altora <span>Analytics</span></a>" +
+    "<button class='burger' aria-expanded='false' aria-label='Menu'>" +
+    "<svg width='20' height='20' viewBox='0 0 20 20' aria-hidden='true'><path d='M3 6h14M3 10h14M3 14h14' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/></svg></button>" +
+    "<div class='links'>" + MAIN.map(function (l) { return a(l); }).join("") +
+    "<div class='more'><button aria-expanded='false'>More ▾</button><div class='menu'>" +
+    MORE.map(function (l) { return a(l); }).join("") + "</div></div>" +
+    "<a class='guides' href='" + GUIDES + "'>Guides</a></div></div>" +
+    "<div class='chips'>" + SPORTS.map(function (s) {
+      return "<a href='" + s[0] + "' style='--c:" + s[3] + "'" + (here === s[0] ? " class='on' aria-current='page'" : "") +
+             "><i></i>" + s[2] + "</a>";
+    }).join("") + "</div>";
   document.body.insertBefore(nav, document.body.firstChild);
+
+  var burger = nav.querySelector(".burger"), more = nav.querySelector(".more");
+  burger.addEventListener("click", function () {
+    var o = nav.classList.toggle("open"); burger.setAttribute("aria-expanded", o);
+  });
+  more.querySelector("button").addEventListener("click", function (e) {
+    e.stopPropagation(); var o = more.classList.toggle("open");
+    this.setAttribute("aria-expanded", o);
+  });
+  document.addEventListener("click", function () { more.classList.remove("open"); });
+  var on = nav.querySelector(".chips a.on");
+  if (on && on.scrollIntoView) on.scrollIntoView({ block: "nearest", inline: "center" });
 
   // site-wide signature (skip pages whose own footer already carries it)
   if (document.body.innerText.indexOf("Nothing deleted") === -1) {
     var sig = document.createElement("p");
-    sig.style.cssText = "text-align:center;color:#8493a8;font-size:12.5px;" +
-      "margin:34px 16px 22px;font-family:'Segoe UI',system-ui,Arial,sans-serif";
-    sig.textContent = "Every prediction tracked publicly. Nothing deleted.";
+    sig.style.cssText = "text-align:center;color:#8a96a8;font-size:14px;margin:34px 16px 22px;font-family:" + F;
+    sig.textContent = "Every prediction tracked in public. Nothing deleted.";
     document.body.appendChild(sig);
   }
 })();
 
-  // ---- PWA plumbing (2026-07-26): manifest + icons + service worker on every page ----
+  // ---- PWA plumbing + icons (2026-07-26; icons v3 2026-12-08): on every page ----
   (function () {
-    if (!document.querySelector('link[rel="manifest"]')) {
-      var m = document.createElement("link"); m.rel = "manifest"; m.href = "/manifest.webmanifest";
-      document.head.appendChild(m);
-    }
-    if (!document.querySelector('meta[name="theme-color"]')) {
-      var t = document.createElement("meta"); t.name = "theme-color"; t.content = "#0b1220";
-      document.head.appendChild(t);
-    }
-    if (!document.querySelector('link[rel="apple-touch-icon"]')) {
-      var a = document.createElement("link"); a.rel = "apple-touch-icon"; a.href = "/assets/apple-touch-icon.png";
-      document.head.appendChild(a);
-    }
+    function add(tag, attrs) { var e = document.createElement(tag); for (var k in attrs) e.setAttribute(k, attrs[k]); document.head.appendChild(e); }
+    if (!document.querySelector('link[rel="manifest"]')) add("link", { rel: "manifest", href: "/manifest.webmanifest" });
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute("content", "#0b1220"); else add("meta", { name: "theme-color", content: "#0b1220" });
+    if (!document.querySelector('link[rel="apple-touch-icon"]')) add("link", { rel: "apple-touch-icon", href: "/assets/apple-touch-icon.png" });
+    if (!document.querySelector('link[rel="icon"]')) add("link", { rel: "icon", type: "image/png", sizes: "32x32", href: "/assets/favicon-32.png" });
+    if (!document.querySelector('link[href*="site.css"]')) add("link", { rel: "stylesheet", href: "/site.css?v=3" });
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", function () {
         navigator.serviceWorker.register("/sw.js").catch(function () {});
