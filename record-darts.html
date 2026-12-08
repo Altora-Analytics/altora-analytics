@@ -1,107 +1,89 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Altora Analytics — darts model accuracy & record. Calibrated, out-of-sample validated, every pick tracked publicly.">
-<title>Darts Record — Altora Analytics</title>
-<style>
-  :root{--ink:#0b1220;--panel2:#0e1626;--line:#22314a;--white:#f4f7fb;--steel:#c3cdd9;
-        --muted:#8493a8;--orange:#ef4444;--green:#5bc88d;--red:#e25e54}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:radial-gradient(1200px 600px at 50% -200px,#16233c 0%,transparent 60%),var(--ink);
-       color:var(--steel);font-family:"Segoe UI",system-ui,Arial,sans-serif;line-height:1.55}
-  .wrap{max-width:880px;margin:0 auto;padding:0 20px 60px}
-  header{padding:44px 0 10px;text-align:center}
-  h1{color:var(--white);font-weight:800;letter-spacing:.06em;font-size:clamp(24px,5vw,34px)}
-  h2{color:var(--white);font-weight:800;font-size:clamp(19px,4vw,24px);margin:2px 0 6px}
-  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
-  .eyebrow2{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
-  .sub{color:var(--muted);font-size:13px;margin-top:8px}
-  a.back{color:var(--orange);text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.08em}
-  section{margin:30px 0}
-  .valid{border:1px solid var(--line);border-radius:16px;background:var(--panel2);padding:26px 22px}
-  .vlead{color:var(--steel);font-size:14px;margin:6px 0 18px;max-width:64ch}
-  .band{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
-        border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 22px}
-  @media(max-width:460px){.band{grid-template-columns:repeat(2,1fr)}}
-  .band>div{background:var(--panel2);padding:14px 8px;text-align:center}
-  .band b{display:block;color:var(--white);font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}
-  .band span{font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-  .calh{font-size:12px;color:var(--muted);margin:4px 0 12px}
-  .k1{color:var(--muted);font-weight:700} .k2{color:var(--orange);font-weight:700}
-  .cal{display:flex;flex-direction:column;gap:8px}
-  .crow{display:grid;grid-template-columns:44px 1fr 40px 54px;align-items:center;gap:10px;font-size:13px}
-  .csays{color:var(--steel);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
-  .ctrack{position:relative;height:16px;background:#0a1120;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
-  .cpred{position:absolute;top:0;left:0;height:100%;background:repeating-linear-gradient(90deg,#2b3a54,#2b3a54 5px,transparent 5px,transparent 9px)}
-  .cact{position:absolute;top:0;left:0;height:100%;background:linear-gradient(90deg,var(--orange),#f7a24f);opacity:.9}
-  .clbl{color:var(--orange);font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
-  .cn{color:var(--muted);font-size:11px;text-align:right}
-  .note{color:var(--muted);font-size:12.5px;margin-top:16px;line-height:1.6}
-  .band2{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
-        border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:8px 0 6px}
-  .band2>div{background:var(--panel2);padding:16px 8px;text-align:center}
-  .band2 b{display:block;color:var(--white);font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
-  .band2 span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  table{width:100%;border-collapse:collapse;font-size:14px}
-  th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;
-     padding:9px 12px;border-bottom:1px solid var(--line)}
-  td{padding:9px 12px;border-bottom:1px solid #18253f}
-  td.r,th.r{text-align:right}
-  .tbl{border:1px solid var(--line);border-radius:14px;overflow-x:auto;background:var(--panel2)}
-  .wl{display:inline-block;width:22px;text-align:center;border-radius:5px;font-weight:800;font-size:12px}
-  .w{background:var(--green);color:#0c1422}.l{background:var(--red);color:#0c1422}
-  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:20px;text-align:center;
-         font-size:12px;color:var(--muted);line-height:1.7}
-</style></head><body>
-<div class="wrap">
-  <header>
-    <p class="eyebrow">Altora Analysis</p>
-    <h1>🎯 DARTS — ACCURACY &amp; RECORD</h1>
-    <p class="sub">Calibrated model analysis, not tips. Validated out-of-sample, tracked in the open.</p>
-    <p style="margin-top:10px"><a class="back" href="record.html">← all sports</a></p>
-  </header>
-<section style="border:1px solid var(--line);border-radius:16px;background:var(--panel2);padding:22px 20px;margin:26px 0"><p style="font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange, var(--accent, #8b5cf6));margin:0">Today · Tue 08 Dec 2026</p><h2 style="color:var(--white);font-weight:800;font-size:clamp(19px,4vw,24px);margin:2px 0 4px">Today's board</h2><p style="color:var(--steel);font-size:13.5px;margin:4px 0 0">No darts matches on the board today.</p><p style="color:var(--muted);font-size:12.5px;margin:6px 0 0">New matches appear here as soon as they are priced.</p><p style="color:var(--muted);font-size:11px;margin:10px 0 0">Times are UK. Fully automatic: new matches, results and this board update every 2 hours, no human in the loop.</p></section>
-
-  <p class="note"><b>Model updated 22 July 2026:</b> published probabilities now blend the Elo rating with the market opening price through a gradient-boosted calibration layer, validated out-of-sample before switching. The record below spans both model versions.</p>
-  <section class="valid">
-    <p class="eyebrow2">Model validation · 3,373 out-of-sample matches · to 2026-07-26</p>
-    <p style="font-size:11px;color:var(--muted);margin:2px 0 0">Refreshed 26 July 2026 under a
-    documented, reproducible protocol: the serving form + rating blend, priced with each
-    competition's real match format, tested on 2024-onward matches. It replaces an earlier
-    snapshot whose producing script was lost — we rebuilt the harness rather than carry
-    numbers we could no longer verify.</p>
-    <h2>Is the model accurate?</h2>
-    <p class="vlead">These are matches the model never trained on. Two things prove accuracy: it
-      picks the winner about two in three, and — more importantly — its probabilities are
-      <b>calibrated</b>: when it says 71%, it happens 71% of the time.</p>
-    <div class="band">
-      <div><b>62%</b><span>favourite pick accuracy</span></div>
-      <div><b>0.227</b><span>model brier</span></div>
-      <div><b>0.223</b><span>market brier</span></div>
-      
+<title>Darts predictions and record · Altora Analytics</title>
+<meta name="description" content="Calibrated probabilities for every PDC darts match, published before the first dart, with every result kept.">
+<meta property="og:title" content="Darts predictions and record · Altora Analytics"><meta property="og:description" content="Calibrated probabilities for every PDC darts match, published before the first dart, with every result kept.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Altora Analytics">
+<meta property="og:image" content="https://altoraanalytics.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://altoraanalytics.com/assets/og.png">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=3">
+<style>:root{--accent:#ef4444;--orange:#ef4444}</style>
+</head><body>
+<header class="phead">
+  <div class="bg" style="background-image:url(/assets/img/darts-wide.webp)" role="img" aria-label="Three red darts on a pub table"></div>
+  <div class="wrap">
+    <a class="crumb" href="record.html">← All sports</a>
+    <h1>Darts</h1>
+    <p class="lede">A calibrated probability for every PDC match, published before the first dart. Every result stays on the record. This is analysis, not tips.</p>
+    <div class="figs "><div><b>478</b><span>matches settled</span></div><div><b>67%</b><span>favourite won</span></div><div><b>0.209</b><span>our Brier score</span></div><div><b>0.210</b><span>bookmakers' Brier score</span></div></div>
+    <p class="note">Brier score measures how close the percentages were to what happened. Lower is better. On the live record we sit level with the bookmakers.</p>
+  </div>
+</header>
+<section class="sec" style="padding-top:8px">
+  <div class="wrap two">
+    <div><section class="card tb" style="margin:0 0 20px"><p class="kicker">Today · Tuesday 8 December 2026</p><h2 style="font-size:clamp(22px,2.6vw,26px);margin:0 0 6px">Today's board</h2><p style="margin:4px 0 0">No darts on today.</p><p class="note" style="margin:6px 0 0">New matches appear here as soon as they&rsquo;re priced.</p><p class="tb-foot">Times are UK. This board updates itself every two hours: new matches, results and all.</p></section></div>
+    <div class="callout"><b>Model updated 22 July 2026.</b> Our percentages now blend each player's rating with the
+      market's opening price, through a calibration step we tested on unseen matches before switching it on. The record
+      below covers both versions.</div>
+  </div>
+</section>
+<section class="sec alt-band">
+  <div class="wrap">
+    <p class="kicker">Live record · 478 settled picks since going public, to 8 December 2026</p>
+    <div class="two">
+      <div>
+        <h2>Is the model any good?</h2>
+        <p class="vlead">Across all 478 live picks we gave our favourite a 66% chance on average, and
+          it won 67% of the time. That's what we mean by calibrated: the percentages mean what they say.</p>
+        <p class="note">Band by band it's noisier. Our 70 to 80% picks have won 91% of the time so far, well above what we said, but that's only 69 matches, and small samples swing. Check the right-hand column before reading much into any one row.</p>
+      </div>
+      <div class="card">
+        <h3>Live: what we said, and what happened</h3>
+        <p class="note" style="margin-top:4px">Each row groups our live picks by the chance we gave them. The white
+          line is what we said; the coloured bar is how often it happened.</p>
+        <div class="cal"><div class="crow"><span class="said">55%</span><span class="track"><span class="p" style="width:55%"></span><span class="a" style="width:56%"></span></span><span class="got">56%</span><span class="n">178</span></div><div class="crow"><span class="said">65%</span><span class="track"><span class="p" style="width:65%"></span><span class="a" style="width:64%"></span></span><span class="got">64%</span><span class="n">163</span></div><div class="crow"><span class="said">74%</span><span class="track"><span class="p" style="width:74%"></span><span class="a" style="width:91%"></span></span><span class="got">91%</span><span class="n">69</span></div><div class="crow"><span class="said">86%</span><span class="track"><span class="p" style="width:86%"></span><span class="a" style="width:81%"></span></span><span class="got">81%</span><span class="n">68</span></div></div>
+        <div class="cal-key"><span><i style="background:var(--accent,var(--orange))"></i>Happened</span><span><i style="background:#f1f4f9;width:2px"></i>We said</span><span>Right column: number of matches</span></div>
+      </div>
     </div>
-    <p class="calh">Reliability — model probability <span class="k1">predicted</span> vs
-      <span class="k2">what actually happened</span></p>
-    <div class="cal"><div class="crow"><div class="csays">30%</div><div class="ctrack"><div class="cpred" style="width:30%"></div><div class="cact" style="width:28%"></div></div><div class="clbl">28%</div><div class="cn">242</div></div><div class="crow"><div class="csays">44%</div><div class="ctrack"><div class="cpred" style="width:44%"></div><div class="cact" style="width:44%"></div></div><div class="clbl">44%</div><div class="cn">915</div></div><div class="crow"><div class="csays">57%</div><div class="ctrack"><div class="cpred" style="width:57%"></div><div class="cact" style="width:57%"></div></div><div class="clbl">57%</div><div class="cn">1,404</div></div><div class="crow"><div class="csays">71%</div><div class="ctrack"><div class="cpred" style="width:71%"></div><div class="cact" style="width:70%"></div></div><div class="clbl">70%</div><div class="cn">720</div></div><div class="crow"><div class="csays">84%</div><div class="ctrack"><div class="cpred" style="width:84%"></div><div class="cact" style="width:96%"></div></div><div class="clbl">96%</div><div class="cn">84</div></div></div>
-    <p class="note">The two bars line up on every band — that's calibration. Not sharper than the
-      market (that's near-impossible), but demonstrably accurate, and shown in the open.</p>
-  </section>
-  <section>
-    <p class="eyebrow2">The live record · every pick since going public</p>
-    <h2>The live record</h2>
-    <div class="band2">
-      <div><b>478</b><span>settled</span></div>
-      <div><b>67%</b><span>model pick hit</span></div>
-      <div><b>0.209</b><span>model brier</span></div>
-      <div><b>0.210</b><span>market brier</span></div>
+    <div class="two" style="margin-top:clamp(32px,4vw,52px);padding-top:clamp(26px,3.5vw,38px);border-top:1px solid var(--line)">
+      <div>
+        <h2 style="font-size:clamp(21px,2.6vw,27px)">How it tested before going live</h2>
+        <p style="margin-top:12px">Before going public we tested the model on 3,373 matches it never saw while it was being built, up to 26 July 2026. It picked the winner about six times in ten, and its percentages held up band by band.</p>
+        <div class="figs "><div><b>62%</b><span>favourite won</span></div><div><b>63%</b><span>market favourite won</span></div><div><b>0.227</b><span>our Brier</span></div><div><b>0.223</b><span>bookmakers' Brier</span></div></div>
+        <p class="note">On this test the bookmakers' prices were a touch sharper, which is normal: very little beats them. We don't claim an edge. We claim honest percentages, and you can check every one. The 84% row is only 84 matches, so treat it with care.</p>
+      </div>
+      <div class="card">
+        <h3>Backtest: what we said, and what happened</h3>
+        <p class="note" style="margin-top:4px">3,373 out-of-sample matches, grouped by the chance the model gave the favourite.</p>
+        <div class="cal"><div class="crow"><span class="said">30%</span><span class="track"><span class="p" style="width:30%"></span><span class="a" style="width:28%"></span></span><span class="got">28%</span><span class="n">242</span></div><div class="crow"><span class="said">44%</span><span class="track"><span class="p" style="width:44%"></span><span class="a" style="width:44%"></span></span><span class="got">44%</span><span class="n">915</span></div><div class="crow"><span class="said">57%</span><span class="track"><span class="p" style="width:57%"></span><span class="a" style="width:57%"></span></span><span class="got">57%</span><span class="n">1,404</span></div><div class="crow"><span class="said">71%</span><span class="track"><span class="p" style="width:71%"></span><span class="a" style="width:70%"></span></span><span class="got">70%</span><span class="n">720</span></div><div class="crow"><span class="said">84%</span><span class="track"><span class="p" style="width:84%"></span><span class="a" style="width:96%"></span></span><span class="got">96%</span><span class="n">84</span></div></div>
+        <div class="cal-key"><span><i style="background:var(--accent,var(--orange))"></i>Happened</span><span><i style="background:#f1f4f9;width:2px"></i>We said</span><span>Right column: number of matches</span></div>
+      </div>
     </div>
-    <p class="note">Nothing deleted — wins and losses, every one. The live sample is young; the
-      validation above is the model's accuracy over thousands of matches.</p>
-    <div class="tbl"><table>
-      <tr><th>Date</th><th>Model pick</th><th class="r">Prob</th><th class="r">Result</th></tr>
-      <tr><td colspan="4" style="color:var(--muted);font-size:12px;padding:8px 10px">20 voided match(es) shown greyed below — kept on the record, excluded from the accuracy figures (no result to score).</td></tr><tr><td>2026-11-17</td><td><b>Krzysztof Ratajski</b> <span style="color:var(--muted)">v Tom Sykes</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-17</td><td><b>Gabriel Clemens</b> <span style="color:var(--muted)">v Rusty-Jake Rodriguez</span></td><td class="r">75%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-17</td><td><b>Chris Dobey</b> <span style="color:var(--muted)">v Martin Schindler</span></td><td class="r">59%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-17</td><td><b>James Wade</b> <span style="color:var(--muted)">v Ricky Evans</span></td><td class="r">74%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-17</td><td><b>Gian van Veen</b> <span style="color:var(--muted)">v Bradley Brooks</span></td><td class="r">65%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-17</td><td><b>Luke Humphries</b> <span style="color:var(--muted)">v Joe Cullen</span></td><td class="r">87%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-17</td><td><b>Michael van Gerwen</b> <span style="color:var(--muted)">v Jeffrey de Graaf</span></td><td class="r">61%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-17</td><td><b>Nathan Aspinall</b> <span style="color:var(--muted)">v Karel Sedláček</span></td><td class="r">69%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Jermaine Wattimena</b> <span style="color:var(--muted)">v Alan Soutar</span></td><td class="r">57%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Ryan Searle</b> <span style="color:var(--muted)">v Andrew Gilding</span></td><td class="r">65%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Rob Cross</b> <span style="color:var(--muted)">v Anton Ostlund</span></td><td class="r">84%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Kevin Doets</b> <span style="color:var(--muted)">v Tommy Morris</span></td><td class="r">56%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Gerwyn Price</b> <span style="color:var(--muted)">v Sebastian Bialecki</span> <span style="background:var(--orange);color:#0c1422;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:800">EXACT 5-2</span></td><td class="r">76%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-16</td><td><b>Luke Littler</b> <span style="color:var(--muted)">v Niels Zonneveld</span></td><td class="r">87%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-16</td><td><b>Stephen Bunting</b> <span style="color:var(--muted)">v Cameron Menzies</span></td><td class="r">57%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-16</td><td><b>Wessel Nijman</b> <span style="color:var(--muted)">v Niko Springer</span></td><td class="r">64%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Karel Sedláček</b> <span style="color:var(--muted)">v Maik Kuivenhoven</span></td><td class="r">65%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Niko Springer</b> <span style="color:var(--muted)">v Adam Sevada</span></td><td class="r">68%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Alan Soutar</b> <span style="color:var(--muted)">v Lisa Ashton</span> <span style="background:var(--orange);color:#0c1422;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:800">EXACT 5-2</span></td><td class="r">85%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Cameron Menzies</b> <span style="color:var(--muted)">v Raymond Smith</span></td><td class="r">64%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Luke Woodhouse</b> <span style="color:var(--muted)">v Krzysztof Ratajski</span></td><td class="r">55%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Charlie Manby</b> <span style="color:var(--muted)">v Andrew Gilding</span></td><td class="r">52%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Jonny Clayton</b> <span style="color:var(--muted)">v Rob Cross</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Kevin Doets</b> <span style="color:var(--muted)">v Josh Rock</span> <span style="background:var(--orange);color:#0c1422;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:800">EXACT 5-3</span></td><td class="r">58%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Martin Schindler</b> <span style="color:var(--muted)">v Jan Schmidt</span></td><td class="r">75%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Joe Cullen</b> <span style="color:var(--muted)">v Paolo Nebrida</span></td><td class="r">66%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td>2026-11-15</td><td><b>Sebastian Bialecki</b> <span style="color:var(--muted)">v Joe Hunt</span></td><td class="r">55%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Bradley Brooks</b> <span style="color:var(--muted)">v Carl Sneyd</span> <span style="background:var(--orange);color:#0c1422;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:800">EXACT 5-3</span></td><td class="r">66%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Ricky Evans</b> <span style="color:var(--muted)">v Cam Crabtree</span></td><td class="r">51%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td>2026-11-15</td><td><b>Niels Zonneveld</b> <span style="color:var(--muted)">v Beau Greaves</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr>
-    </table></div>
-    <p style="text-align:center;margin:14px 0 0;font-size:12.5px;color:var(--muted)"><a href="record-darts.csv" download style="color:var(--orange);font-weight:700;text-decoration:none">⬇ Download the full record (CSV — opens in Excel / Sheets)</a> · showing the most recent 30 of 478</p>
-  </section>
-  <footer>Updated 2026-12-08 · 18+ · Bet responsibly · BeGambleAware.org<br>
-  Model output, not financial advice. © 2026 Altora Analytics</footer>
-</div><script src="nav.js" defer></script><script data-goatcounter="https://altoraanalytics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
+    <p class="note">We refreshed the backtest on 26 July 2026 with a documented, repeatable test: the live model, priced with each event's real match format, tested on matches from 2024 onwards. It replaces an older snapshot whose script had been lost. We rebuilt the test rather than keep numbers we could no longer check.</p>  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head"><h2>The live record</h2><p>Every darts prediction since we went public, wins and losses alike.</p></div>
+    <div class="tbl"><table><thead><tr><th>Date</th><th>Our pick</th><th class="r">Prob</th><th class="r">Result</th></tr></thead><tbody><tr><td colspan="4" class="note" style="margin:0">20 void matches are shown below. They stay on the record but are left out of the accuracy figures, because there's no result to score.</td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Krzysztof Ratajski</b> <span class="vs">v Tom Sykes</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Gabriel Clemens</b> <span class="vs">v Rusty-Jake Rodriguez</span></td><td class="r">75%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Chris Dobey</b> <span class="vs">v Martin Schindler</span></td><td class="r">59%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>James Wade</b> <span class="vs">v Ricky Evans</span></td><td class="r">74%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Gian van Veen</b> <span class="vs">v Bradley Brooks</span></td><td class="r">65%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Luke Humphries</b> <span class="vs">v Joe Cullen</span></td><td class="r">87%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Michael van Gerwen</b> <span class="vs">v Jeffrey de Graaf</span></td><td class="r">61%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">17 November 2026</td><td><b>Nathan Aspinall</b> <span class="vs">v Karel Sedláček</span></td><td class="r">69%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Jermaine Wattimena</b> <span class="vs">v Alan Soutar</span></td><td class="r">57%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Ryan Searle</b> <span class="vs">v Andrew Gilding</span></td><td class="r">65%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Rob Cross</b> <span class="vs">v Anton Ostlund</span></td><td class="r">84%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Kevin Doets</b> <span class="vs">v Tommy Morris</span></td><td class="r">56%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Gerwyn Price</b> <span class="vs">v Sebastian Bialecki</span><span class="tag">Exact 5-2</span></td><td class="r">76%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Luke Littler</b> <span class="vs">v Niels Zonneveld</span></td><td class="r">87%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Stephen Bunting</b> <span class="vs">v Cameron Menzies</span></td><td class="r">57%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">16 November 2026</td><td><b>Wessel Nijman</b> <span class="vs">v Niko Springer</span></td><td class="r">64%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Karel Sedláček</b> <span class="vs">v Maik Kuivenhoven</span></td><td class="r">65%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Niko Springer</b> <span class="vs">v Adam Sevada</span></td><td class="r">68%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Alan Soutar</b> <span class="vs">v Lisa Ashton</span><span class="tag">Exact 5-2</span></td><td class="r">85%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Cameron Menzies</b> <span class="vs">v Raymond Smith</span></td><td class="r">64%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Luke Woodhouse</b> <span class="vs">v Krzysztof Ratajski</span></td><td class="r">55%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Charlie Manby</b> <span class="vs">v Andrew Gilding</span></td><td class="r">52%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Jonny Clayton</b> <span class="vs">v Rob Cross</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Kevin Doets</b> <span class="vs">v Josh Rock</span><span class="tag">Exact 5-3</span></td><td class="r">58%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Martin Schindler</b> <span class="vs">v Jan Schmidt</span></td><td class="r">75%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Joe Cullen</b> <span class="vs">v Paolo Nebrida</span></td><td class="r">66%</td><td class="r"><span class="wl l">L</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Sebastian Bialecki</b> <span class="vs">v Joe Hunt</span></td><td class="r">55%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Bradley Brooks</b> <span class="vs">v Carl Sneyd</span><span class="tag">Exact 5-3</span></td><td class="r">66%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Ricky Evans</b> <span class="vs">v Cam Crabtree</span></td><td class="r">51%</td><td class="r"><span class="wl w">W</span></td></tr><tr><td style="white-space:nowrap">15 November 2026</td><td><b>Niels Zonneveld</b> <span class="vs">v Beau Greaves</span></td><td class="r">54%</td><td class="r"><span class="wl l">L</span></td></tr></tbody></table></div>
+    <p class="note"><span class="tag" style="margin:0">Exact 5-2</span> means we also called the exact score.</p>
+    <div class="btns" style="margin-top:18px"><a class="btn" href="record-darts.csv" download>Download the full record (CSV)</a><span class="note" style="margin:0;align-self:center">Showing the latest 30 of 478. Opens in Excel or Google Sheets.</span></div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <p><span class="age">18+</span><b>Please gamble responsibly.</b> This is model analysis, not tips or financial
+      advice. Never bet more than you can afford to lose. Free support at BeGambleAware.org or the National Gambling
+      Helpline on 0808&nbsp;8020&nbsp;133.</p>
+    
+    <p class="fine">Updated 8 December 2026 · © 2026 Altora Analytics. Every prediction tracked in public. Nothing deleted.
+      <a href="methodology.html">How it works</a> · <a href="corrections.html">Corrections</a> ·
+      <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+<script src="/nav.js" defer></script><script data-goatcounter="https://altoraanalytics.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
