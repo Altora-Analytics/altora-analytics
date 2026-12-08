@@ -1,5 +1,6 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-08,Maxime Janvier,Nicolas Zanellato,0.615,0.621,L
+2026-12-08,Oriol Roca Batalla,Daniel Dutra da Silva,0.868,0.846,W
 2026-12-08,Kasidit Samrej,Luca Castelnuovo,0.646,0.631,W
 2026-12-08,Naoya Honda,Koki Matsuda,0.549,0.550,W
 2026-12-08,Hiroki Moriya,Florent Bax,0.555,0.566,L
@@ -9,10 +10,13 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-08,Benito Sanchez Martinez,Lukas Pokorny,0.549,0.555,L
 2026-12-08,John Echeverria,Sergi Perez Contri,0.577,0.585,L
 2026-12-08,Duje Ajdukovic,Eliakim Coulibaly,0.532,0.546,W
+2026-12-08,Roberto Carballes Baena,Yannik Kelm,0.526,0.526,W
 2026-12-08,Jonas Forejtek,Iván Marrero Curbelo,0.872,0.856,L
 2026-12-08,Johannus Monday,Michael Geerts,0.661,0.664,W
 2026-12-08,Kenta   Miyoshi,Federico Arnaboldi,0.758,0.758,W
+2026-12-08,Franco Agamenone,Ryan Dickerson,0.855,0.831,W
 2026-12-08,Lucas Andrade Da Silva,Agustin Eduardo Cuellar,0.878,0.831,W
+2026-12-08,Mateus Alves,Federico Zeballos,0.864,0.840,W
 2026-12-08,Seongchan Hong,Jake Delaney,0.740,0.724,W
 2026-12-08,Yaroslav Demin,Josip Simundza,0.624,0.627,W
 2026-12-08,Max Purcell,James Kent Trotter,0.753,0.720,W
@@ -29,16 +33,20 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-08,Giorgio Tabacco,Robin Bertrand,0.531,0.540,L
 2026-12-08,Oskari Paldanius,Jack Loge,0.567,0.571,W
 2026-12-08,Arthur Cazaux,Mert Alkaya,0.796,0.771,W
+2026-12-08,Gilles Arnaud Bailly,Alberto Barroso Campos,0.736,0.723,W
 2026-12-08,Gabriel Debru,Lorenzo Rottoli,0.793,0.777,L
 2026-12-08,Nino Ehrenschneider,Sebastian Gima,0.575,0.579,W
 2026-12-08,Karl Friberg,William Rejchtman Vinci,0.617,0.632,L
 2026-12-08,Aidan Mchugh,Andrej Martin,0.667,0.667,W
 2026-12-08,Giles Hussey,Karim Bennani,0.614,0.614,L
 2026-12-08,Buvaysar Gadamauri,Geoffrey Blancaneaux,0.551,0.544,W
+2026-12-08,Daniel De Jonge,Oskar Brostrøm Poulsen,0.596,0.613,W
 2026-12-08,Felix Balshaw,Luca Potenza,0.617,0.604,W
 2026-12-08,Oleksandr Ovcharenko,Fausto Tabacco,0.625,0.620,L
 2026-12-08,Petr Brunclik,John Sperle,0.773,0.734,W
 2026-12-08,Filip Misolic,Lorenzo Carboni,0.681,0.680,L
+2026-12-08,Adhithya Ganesan,Tomas Farjat,0.586,0.585,W
+2026-12-08,Juan Pablo Ficovich,Brandon Perez,0.929,0.870,W
 2026-12-07,Karan   Singh,Moerani Bouzige,0.552,0.553,L
 2026-12-07,Ognjen Milic,Robert Strombachs,0.569,0.565,W
 2026-12-07,Alastair Gray,Milos Karol,0.527,0.531,L
