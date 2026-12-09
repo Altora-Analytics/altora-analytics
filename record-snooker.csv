@@ -1,6 +1,15 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-09,Alfie Burden,Fergal Quinn,0.811,0.648,W
 2026-12-09,Mark Allen,Brian Ochoiski,0.732,0.732,L
+2026-12-09,Michael Larkov,Mahmoud El Hareedy,0.606,0.538,L
+2026-12-09,Liam Pullen,On Yee Ng,0.737,0.625,W
+2026-12-09,Riley Powell,Steven Wardropper,0.685,0.685,W
+2026-12-09,Gong Chenzhi,Sean OSullivan,0.561,0.561,L
+2026-12-09,Chang Bingyu,Joe OConnor,0.610,0.592,L
+2026-12-09,Hossein Vafaei,Mitchell Mann,0.769,0.649,W
+2026-12-09,Jamie Rhys Clarke,Deng Haohui,0.585,0.585,W
+2026-12-09,Vladislav Gradinari,Neal Jones,0.563,0.563,L
+2026-12-09,Zhang Anda,Matthew Stevens,0.625,0.625,VOID
 2026-12-06,Judd Trump,Wu Yize,0.548,0.539,W
 2026-12-05,Judd Trump,Chang Bingyu,0.529,0.544,W
 2026-12-05,Wu Yize,Zhang Anda,0.567,0.593,W
