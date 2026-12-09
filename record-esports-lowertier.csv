@@ -199,10 +199,17 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-08T08:55,2026-12-08 18:00,CS2,CCT Europe,c,3,Butterfly,Donstu Esports,Butterfly,0.6572,1,2,1-2
 2026-12-08T08:55,2026-12-08 19:00,CS2,ESEA,d,3,OldBoys,B8 Academy,OldBoys,0.5031,1,2,1-2
 2026-12-08T08:55,2026-12-08 22:00,CS2,ESL Challenger League,c,3,DENDELE CS,BARCA,DENDELE CS,0.68,1,1,2-0
-2026-12-08T08:55,2026-12-08 22:00,CS2,ESL Challenger League,c,3,ShindeN,paiN,paiN,0.577,0,,
-2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Marsborne,Marsborne,0.6573,0,,
-2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Voca,LAG Gaming,Voca,0.6831,0,,
+2026-12-08T08:55,2026-12-08 22:00,CS2,ESL Challenger League,c,3,ShindeN,paiN,paiN,0.577,1,1,2-0
+2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Overtake Sector,Marsborne,Marsborne,0.6573,1,2,1-2
+2026-12-08T08:55,2026-12-09 02:00,CS2,ESL Challenger League,c,3,Voca,LAG Gaming,Voca,0.6831,1,2,1-2
 2026-12-08T17:01,2026-12-08 18:00,CS2,ESL Challenger League,c,3,Movistar KOI,33,Movistar KOI,0.5703,1,2,1-2
 2026-12-08T17:01,2026-12-08 18:00,CS2,ESL Challenger League,c,3,Virtus.pro,WBT Academy,Virtus.pro,0.7646,1,2,0-2
 2026-12-08T17:01,2026-12-09 09:00,CS2,United21,d,3,STATE,Esport Academy Copenhagen,STATE,0.7638,0,,
 2026-12-08T17:01,2026-12-09 10:00,CS2,ESL Challenger League,d,3,Abyssal,Rooster,Abyssal,0.5148,0,,
+2026-12-09T08:55,2026-12-09 14:00,CS2,ESL Challenger League,c,3,magic,33,magic,0.7909,0,,
+2026-12-09T08:55,2026-12-09 14:00,CS2,ESL Challenger League,c,3,WBT Academy,Team Nemesis,Team Nemesis,0.5835,0,,
+2026-12-09T08:55,2026-12-09 17:00,CS2,ESEA,d,3,OLDBOYS PL,Al Ahli,OLDBOYS PL,0.683,0,,
+2026-12-09T08:55,2026-12-09 18:00,CS2,CCT Europe,c,3,Butterfly,Leo Team,Butterfly,0.6056,0,,
+2026-12-09T08:55,2026-12-09 21:30,CS2,Gamers Club Liga Série A,d,3,QUINTESSÊNCIA,Rush,Rush,0.6142,0,,
+2026-12-09T08:55,2026-12-09 22:00,CS2,ESL Challenger League,c,3,paiN,DENDELE CS,paiN,0.5091,0,,
+2026-12-09T08:55,2026-12-10 02:00,CS2,ESL Challenger League,c,3,Voca,Marsborne,Voca,0.555,0,,
