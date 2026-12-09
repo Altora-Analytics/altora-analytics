@@ -1,4 +1,5 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-09,Alan Magadan,Juan Sebastian Gomez,0.799,0.761,L
 2026-12-09,Max Wiskandt,Vadym Ursu,0.614,0.617,W
 2026-12-09,Ognjen Milic,Moerani Bouzige,0.735,0.724,W
 2026-12-09,Georgii Kravchenko,Oliver Okonkwo,0.681,0.651,W
@@ -22,6 +23,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-09,Carl Emil Overbeck,Daniel De Jonge,0.660,0.651,L
 2026-12-09,Lui Maxted,Tomas Talajka,0.973,0.953,W
 2026-12-09,Elmer Moller,Olle Wallin,0.713,0.674,W
+2026-12-09,Darwin Blanch,Federico Cina,0.517,0.504,W
 2026-12-09,Oskari Paldanius,Daniel Siniakov,0.505,0.509,W
 2026-12-09,Semen Pankin,Sergi Perez Contri,0.546,0.543,L
 2026-12-09,Petr Brunclik,Michal Krajci,0.743,0.717,W
@@ -32,6 +34,8 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-09,Eunhye Lee,Sandra Samir,0.512,0.528,L
 2026-12-09,Victoria Milovanova,Alyssa Reguer,0.793,0.788,W
 2026-12-09,Weronika Ewald,Nellie Taraba Wallberg,0.557,0.571,W
+2026-12-09,Julia Adams,Carolina Bohrer Martins,0.502,0.497,L
+2026-12-09,Nicolas Zanellato,Leonardo Storck Franca,0.505,0.512,L
 2026-12-09,Calvin Hemery,Nikolai Barsukov,0.758,0.754,VOID
 2026-12-09,Victoria Hu,Ana Grubor,0.872,0.858,VOID
 2026-12-08,Pedro Boscardin Dias,Leonardo Storck Franca,0.859,0.817,L
