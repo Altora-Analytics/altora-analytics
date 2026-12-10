@@ -21,6 +21,12 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-10,Iulian Boiko,Oliver Brown,0.602,0.602,L
 2026-12-10,Tom Ford,Antoni Kowalski,0.612,0.593,L
 2026-12-10,Thanawat Tirapongpaiboon,Ashley Hugill,0.524,0.524,W
+2026-12-10,Julien Leclercq,Jamie Jones,0.503,0.503,W
+2026-12-10,Liam Graham,Ian Martin,0.514,0.574,L
+2026-12-10,Mark Williams,Pang Junxu,0.578,0.578,W
+2026-12-10,Ryan Day,Ashley Carty,0.613,0.550,W
+2026-12-10,Lei Peifan,Sean Maddocks,0.701,0.701,W
+2026-12-10,Zhao Xintong,Yang Liu,0.921,0.766,L
 2026-12-10,Martin O'Donnell,Rory McLeod,0.643,,L
 2026-12-09,Alfie Burden,Fergal Quinn,0.811,0.648,W
 2026-12-09,Mark Allen,Brian Ochoiski,0.732,0.732,L
