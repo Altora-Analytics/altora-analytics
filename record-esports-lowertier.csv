@@ -218,8 +218,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-09T17:01,2026-12-10 10:00,CS2,ESL Challenger League,d,3,Ground Zero,Abyssal,Ground Zero,0.6006,1,2,1-2
 2026-12-09T17:01,2026-12-10 11:30,CS2,European Pro League,d,3,Drama eSports,Vexar,Drama eSports,0.531,1,1,0-0
 2026-12-09T17:01,2026-12-10 09:00,Valorant,VALORANT Radiant International Invitational,c,5,Leviatán Esports,Trace Esports,Leviatán Esports,0.8195,1,1,3-0
-2026-12-09T17:01,2026-12-10 10:00,Valorant,VCT,d,3,Oasis Gaming,Sharper Esport,Oasis Gaming,0.5184,0,,
-2026-12-10T08:55,2026-12-10 12:00,CS2,CCT Europe,c,3,GenOne,ex-RUSTEC,ex-RUSTEC,0.6292,0,,
+2026-12-09T17:01,2026-12-10 10:00,Valorant,VCT,d,3,Oasis Gaming,Sharper Esport,Oasis Gaming,0.5184,1,2,1-2
+2026-12-10T08:55,2026-12-10 12:00,CS2,CCT Europe,c,3,GenOne,ex-RUSTEC,ex-RUSTEC,0.6292,1,2,0-2
 2026-12-10T08:55,2026-12-10 15:00,CS2,CCT Europe,c,3,Envy,Johnny Speeds,Johnny Speeds,0.5876,0,,
 2026-12-10T08:55,2026-12-10 22:00,CS2,ESL Challenger League,c,3,ShindeN,DENDELE CS,DENDELE CS,0.5585,0,,
 2026-12-10T08:55,2026-12-10 23:00,CS2,CROSSFIRE,d,3,Marsborne,Detonate,Marsborne,0.7572,0,,
