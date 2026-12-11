@@ -1,6 +1,8 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-11,Tommy Morris,Joe Cullen,0.589,0.556,L
 2026-12-11,Max Hopp,Greg Ritchie,0.560,0.585,W
+2026-12-11,Luke Littler,Christian Kist,0.946,0.957,W
+2026-12-11,Jeffrey de Graaf,David Fidler,0.824,0.836,W
 2026-11-17,Krzysztof Ratajski,Tom Sykes,0.545,0.571,L
 2026-11-17,Gabriel Clemens,Rusty-Jake Rodriguez,0.750,0.756,W
 2026-11-17,Chris Dobey,Martin Schindler,0.586,0.599,L
