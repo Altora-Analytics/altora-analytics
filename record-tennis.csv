@@ -1,4 +1,6 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-11,Aoi Ito,Naho Sato,0.803,0.800,W
+2026-12-11,Rada Zolotareva,Cheuk Ying Shek,0.694,0.687,W
 2026-12-10,Marat Sharipov,Filip Peliwo,0.862,0.840,L
 2026-12-10,Max Purcell,Yaroslav Demin,0.765,0.761,W
 2026-12-10,Kasidit Samrej,Casey Hoole,0.578,0.584,L
@@ -39,6 +41,7 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-10,Nuria Brancaccio,Gaia Maduzzi,0.817,0.811,W
 2026-12-10,Daria Egorova,Marie Mettraux,0.785,0.775,W
 2026-12-10,Federico Cina,Joel Schwaerzler,0.604,0.604,L
+2026-12-10,Martin Landaluce,Darwin Blanch,0.612,0.607,W
 2026-12-10,Valeriya Strakhova,Luiza Fullana,0.875,0.849,VOID
 2026-12-09,Alan Magadan,Juan Sebastian Gomez,0.799,0.761,L
 2026-12-09,Max Wiskandt,Vadym Ursu,0.614,0.617,W
