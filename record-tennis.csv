@@ -1,8 +1,10 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-11,Gonzalo Villanueva,Santiago Rodriguez Tave,0.612,0.603,W
 2026-12-11,Ognjen Milic,Matthew Dellavedova,0.576,0.582,L
 2026-12-11,Milos Karol,Oskari Paldanius,0.630,0.614,W
 2026-12-11,Felix Balshaw,Tiago Pereira,0.662,0.654,W
 2026-12-11,Pavel Lagutin,Sergi Perez Contri,0.767,0.752,W
+2026-12-11,Buvaysar Gadamauri,Daniel De Jonge,0.706,0.670,W
 2026-12-11,Petr Brunclik,Ivan Ivanov,0.527,0.528,L
 2026-12-11,Rei Sakamoto,Moise Kouame,0.509,0.537,W
 2026-12-11,Max Purcell,Filip Peliwo,0.937,0.893,W
@@ -12,12 +14,17 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-11,Aidan Mchugh,Max Wiskandt,0.519,0.537,L
 2026-12-11,Aoi Ito,Naho Sato,0.803,0.800,W
 2026-12-11,Rada Zolotareva,Cheuk Ying Shek,0.694,0.687,W
+2026-12-11,Luis Carlos Alvarez Val,Franco Agamenone,0.699,0.694,W
 2026-12-11,Roberto Carballes Baena,Aziz Ouakaa,0.811,0.803,W
 2026-12-11,Lui Maxted,Lukas Pokorny,0.665,0.657,W
 2026-12-11,Johannus Monday,Kenta   Miyoshi,0.583,0.588,W
+2026-12-11,Federico Agustin Gomez,Javier Barranco Cosano,0.511,0.532,W
+2026-12-11,Arthur Cazaux,Elmer Moller,0.761,0.720,W
 2026-12-11,Connie Ma,Sandra Samir,0.947,0.919,W
 2026-12-11,Ekaterina Tupitsyna,Lamis Alhussein Abdel Aziz,0.610,0.592,L
 2026-12-11,Victoria Milovanova,Laima Vladson,0.568,0.566,W
+2026-12-11,Luciano Emanuel Ambrogi,Felipe De Dios,0.923,0.886,W
+2026-12-11,Oriol Roca Batalla,Alvaro Guillen Meza,0.694,0.685,W
 2026-12-11,Maximus Jones,Yasutaka Uchiyama,0.580,0.579,VOID
 2026-12-10,Marat Sharipov,Filip Peliwo,0.862,0.840,L
 2026-12-10,Max Purcell,Yaroslav Demin,0.765,0.761,W
