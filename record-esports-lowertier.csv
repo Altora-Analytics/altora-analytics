@@ -226,10 +226,10 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-10T08:55,2026-12-11 02:00,CS2,ESL Challenger League,c,3,LAG Gaming,Voca,Voca,0.6435,1,2,1-2
 2026-12-10T08:55,2026-12-11 04:00,Valorant,VCT,d,3,Murash,QT DIG∞,QT DIG∞,0.5894,1,2,0-2
 2026-12-10T17:00,2026-12-11 09:00,CS2,CCT Europe,c,3,Nuclear TigeRES,Butterfly,Nuclear TigeRES,0.7093,1,1,2-0
-2026-12-10T17:00,2026-12-11 10:00,CS2,DACH CS Masters,d,3,Entropy,Playing Ducks,Entropy,0.7455,0,,
+2026-12-10T17:00,2026-12-11 10:00,CS2,DACH CS Masters,d,3,Entropy,Playing Ducks,Entropy,0.7455,1,2,1-2
 2026-12-10T17:00,2026-12-11 12:00,CS2,CCT Europe,c,3,UNiTY esports,Phantom,UNiTY esports,0.547,0,,
 2026-12-10T17:00,2026-12-11 08:00,Valorant,VCT,d,3,Xipto Esports,Fancy United,Fancy United,0.6057,1,1,2-0
-2026-12-10T17:00,2026-12-11 09:00,Valorant,VALORANT Radiant International Invitational,c,5,All Gamers,Team Vitality,Team Vitality,0.7339,0,,
+2026-12-10T17:00,2026-12-11 09:00,Valorant,VALORANT Radiant International Invitational,c,5,All Gamers,Team Vitality,Team Vitality,0.7339,1,1,3-2
 2026-12-11T08:55,2026-12-11 15:00,CS2,ESEA,d,3,Fire Flux Esports,JUMBO TEAM,Fire Flux Esports,0.6898,0,,
 2026-12-11T08:55,2026-12-11 15:00,CS2,CCT Europe,c,3,Infinite,Hype Tech,Infinite,0.5053,0,,
 2026-12-11T08:55,2026-12-11 18:00,CS2,CCT Europe,c,3,Metizport,Donstu Esports,Metizport,0.7107,0,,
