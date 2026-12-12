@@ -1,6 +1,14 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-12,Liam Pullen,Alfie Burden,0.555,0.501,L
 2026-12-12,Zhang Anda,Xu Si,0.604,0.604,W
+2026-12-12,Gary Wilson,Liu Hongyu,0.568,0.568,W
+2026-12-12,Stuart Bingham,Jimmy Robertson,0.571,0.571,L
+2026-12-12,Long Zehuang,Oliver Lines,0.569,0.455,W
+2026-12-12,Michael Holt,Stuart Carrington,0.637,0.604,L
+2026-12-12,Ian Martin,Sean OSullivan,0.662,0.429,W
+2026-12-12,Hossein Vafaei,Jordan Brown,0.680,0.620,W
+2026-12-12,Daniel Wells,Antoni Kowalski,0.563,0.571,L
+2026-12-12,Luo Zetao,Lan Yuhao,0.597,0.522,L
 2026-12-11,Dylan Emery,Alfie Burden,0.516,0.514,L
 2026-12-11,Mahmoud El Hareedy,Bai Yulu,0.540,0.492,L
 2026-12-11,Hossein Vafaei,Andrew Higginson,0.671,0.621,W
