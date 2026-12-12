@@ -4,6 +4,9 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-12,Harlequins,Ospreys,0.627,0.641,L
 2026-12-12,Montpellier,Bulls,0.856,0.844,L
 2026-12-12,Leicester,Clermont,0.879,0.869,W
+2026-12-12,Sharks,Scarlets,0.880,0.875,W
+2026-12-12,Leinster,Sale,0.965,0.962,L
+2026-12-12,Saracens,La Rochelle,0.597,0.581,L
 2026-12-11,Northampton,Stade Francais,0.575,0.592,W
 2026-12-06,Sale,Exeter,0.787,0.768,VOID
 2026-12-05,Bulls,Lions,0.586,0.605,L
