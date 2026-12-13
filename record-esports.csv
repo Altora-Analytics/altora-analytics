@@ -1,4 +1,6 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-13,furia,natus vincere,0.577,0.614,W
+2026-12-13,g2,1win,0.672,0.642,W
 2026-12-12,natus vincere,g2,0.566,0.640,W
 2026-12-12,furia,1win,0.778,0.788,W
 2026-12-11,team vitality,1w team,0.848,0.835,L
