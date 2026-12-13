@@ -245,7 +245,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-12T08:55,2026-12-12 15:00,CS2,CCT Europe,c,3,Apogee Esports,ex-RUSTEC,ex-RUSTEC,0.5225,1,2,0-2
 2026-12-12T08:55,2026-12-12 18:00,CS2,CCT Europe,c,3,Metizport,Infinite,Metizport,0.6667,1,2,0-2
 2026-12-12T17:00,2026-12-12 18:00,CS2,DACH CS Masters,d,3,BIG Academy,Entropy,BIG Academy,0.6145,1,1,2-0
-2026-12-12T17:00,2026-12-13 09:00,CS2,European Pro League,d,3,Fire Flux Esports,Noir Verse,Fire Flux Esports,0.5762,0,,
+2026-12-12T17:00,2026-12-13 09:00,CS2,European Pro League,d,3,Fire Flux Esports,Noir Verse,Fire Flux Esports,0.5762,1,1,0-0
 2026-12-12T17:00,2026-12-13 11:30,CS2,European Pro League,d,3,NAVI Junior,Prestige,Prestige,0.5489,0,,
 2026-12-12T17:00,2026-12-13 08:00,Valorant,VCT,d,5,Xipto Esports,Sharper Esport,Sharper Esport,0.5209,0,,
 2026-12-13T08:55,2026-12-13 11:00,CS2,CCT Europe,c,3,Nuclear TigeRES,ex-RUSTEC,Nuclear TigeRES,0.6751,0,,
