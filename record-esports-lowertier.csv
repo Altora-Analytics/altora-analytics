@@ -252,5 +252,11 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-13T08:55,2026-12-13 14:00,CS2,CCT Europe,c,3,Envy,Infinite,Infinite,0.5665,1,1,2-1
 2026-12-13T08:55,2026-12-13 19:00,CS2,ESEA,d,3,TTG Esports,JUMBO TEAM,TTG Esports,0.7118,1,1,2-1
 2026-12-13T08:55,2026-12-13 19:00,CS2,ESEA,d,3,ZOTIX,OLDBOYS PL,OLDBOYS PL,0.6469,1,2,0-2
-2026-12-13T08:55,2026-12-14 01:00,CS2,CROSSFIRE,d,5,regain,Marsborne,Marsborne,0.6984,0,,
+2026-12-13T08:55,2026-12-14 01:00,CS2,CROSSFIRE,d,5,regain,Marsborne,Marsborne,0.6984,1,2,2-3
 2026-12-13T17:00,2026-12-13 19:00,CS2,CCT Europe,d,3,DNK,MASQ,MASQ,0.5547,1,1,2-1
+2026-12-14T08:55,2026-12-14 14:00,CS2,ESL Challenger League,c,3,magic,Young TigeRES,magic,0.9036,0,,
+2026-12-14T08:55,2026-12-14 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Noir Verse,Inner Circle Academy,0.6509,0,,
+2026-12-14T08:55,2026-12-14 14:00,CS2,ESL Challenger League,c,3,Team Nemesis,Sökerorg,Team Nemesis,0.7807,0,,
+2026-12-14T08:55,2026-12-14 14:00,CS2,ESL Challenger League,c,3,Metizport,Fire Flux Esports,Metizport,0.6667,0,,
+2026-12-14T08:55,2026-12-14 14:00,CS2,ESL Challenger League,c,3,BASEMENT BOYS,MOUZ NXT,BASEMENT BOYS,0.6202,0,,
+2026-12-14T08:55,2026-12-14 16:00,CS2,Epicbet Open,d,3,INFURITY Gaming,Þór,Þór,0.5983,0,,
