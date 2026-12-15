@@ -267,8 +267,25 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-14T17:01,2026-12-15 11:30,CS2,European Pro League,d,3,Nice Try,Drama eSports,Nice Try,0.5643,1,1,2-0
 2026-12-14T17:01,2026-12-15 11:45,CS2,DraculaN,c,1,Luminosity,Monte,Monte,0.8241,1,1,1-0
 2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,Noir Verse,Sökerorg,Sökerorg,0.5358,1,2,0-0
-2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Fire Flux Esports,Fire Flux Esports,0.5861,0,,
-2026-12-15T08:55,2026-12-15 15:15,CS2,DraculaN,c,1,Monte,Infinite,Monte,0.8483,0,,
+2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Fire Flux Esports,Fire Flux Esports,0.5861,1,2,1-2
+2026-12-15T08:55,2026-12-15 15:15,CS2,DraculaN,c,1,Monte,Infinite,Monte,0.8483,1,1,1-0
 2026-12-15T08:55,2026-12-15 17:00,CS2,DraculaN,c,1,BBL,WBT,BBL,0.6711,0,,
 2026-12-15T08:55,2026-12-15 18:45,CS2,DraculaN,c,1,Luminosity,Infinite,Luminosity,0.5291,0,,
 2026-12-15T08:55,2026-12-15 21:45,CS2,CCT Europe,d,3,yngods,DNK,yngods,0.6856,0,,
+2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,BASEMENT BOYS,Sökerorg,BASEMENT BOYS,0.5386,0,,
+2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Fire Flux Esports,Inner Circle Academy,0.5896,0,,
+2026-12-15T17:01,2026-12-16 01:00,CS2,NSTLGA League,d,3,Marsborne,EMPIRE,Marsborne,0.8721,0,,
+2026-12-15T17:01,2026-12-16 02:00,CS2,NSTLGA League,d,3,Iowa Stormboar,Chicken Coop Esports,Chicken Coop Esports,0.5302,0,,
+2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,ASTRAL,ZOTIX,ASTRAL,0.6049,0,,
+2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,REVENIX,Lazer Cats,0.6744,0,,
+2026-12-15T17:01,2026-12-16 09:00,CS2,Svenska Cupen,d,3,Sökerorg,Kappa Bar,Sökerorg,0.6725,0,,
+2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,Lazer Cats,ASTRAL,ASTRAL,0.5539,0,,
+2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,WBT Academy,ZOTIX,WBT Academy,0.7828,0,,
+2026-12-15T17:01,2026-12-16 11:30,CS2,Roman Imperium Cup,d,1,ZOTIX,REVENIX,ZOTIX,0.6546,0,,
+2026-12-15T17:01,2026-12-16 11:30,CS2,Roman Imperium Cup,d,1,WBT Academy,ASTRAL,WBT Academy,0.7143,0,,
+2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,HOTU,9INE,HOTU,0.7837,0,,
+2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,Heroic,PURE,Heroic,0.8944,0,,
+2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,Inner Circle Esports,ILLYRIANS,Inner Circle Esports,0.7923,0,,
+2026-12-15T17:01,2026-12-16 12:45,CS2,Roman Imperium Cup,d,1,Lazer Cats,ZOTIX,Lazer Cats,0.5372,0,,
+2026-12-15T17:01,2026-12-16 12:45,CS2,Roman Imperium Cup,d,1,REVENIX,WBT Academy,WBT Academy,0.8508,0,,
+2026-12-15T17:01,2026-12-16 13:00,CS2,Svenska Cupen,d,3,Johnny Speeds,Lilmix,Johnny Speeds,0.8208,0,,
