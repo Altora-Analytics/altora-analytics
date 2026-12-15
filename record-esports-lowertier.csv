@@ -262,8 +262,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-14T08:55,2026-12-14 16:00,CS2,Epicbet Open,d,3,INFURITY Gaming,Þór,Þór,0.5983,1,1,2-0
 2026-12-14T17:01,2026-12-14 18:00,CS2,ESL Challenger League,c,3,WBT Academy,magic,magic,0.7405,1,2,1-2
 2026-12-14T17:01,2026-12-14 18:00,CS2,ESL Challenger League,c,3,fnatic,WRAITH PCIFIC,fnatic,0.7382,1,1,2-1
-2026-12-14T17:01,2026-12-15 09:00,CS2,European Pro League,d,3,GenOne,G2 Ares,GenOne,0.5438,0,,
-2026-12-14T17:01,2026-12-15 10:00,CS2,ESL Challenger League,d,3,MARKandLARRY,TYLOO,TYLOO,0.906,0,,
+2026-12-14T17:01,2026-12-15 09:00,CS2,European Pro League,d,3,GenOne,G2 Ares,GenOne,0.5438,1,1,2-0
+2026-12-14T17:01,2026-12-15 10:00,CS2,ESL Challenger League,d,3,MARKandLARRY,TYLOO,TYLOO,0.906,1,2,0-2
 2026-12-14T17:01,2026-12-15 11:30,CS2,European Pro League,d,3,Nice Try,Drama eSports,Nice Try,0.5643,0,,
 2026-12-14T17:01,2026-12-15 11:45,CS2,DraculaN,c,1,Luminosity,Monte,Monte,0.8241,0,,
 2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,Noir Verse,Sökerorg,Sökerorg,0.5358,0,,
