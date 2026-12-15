@@ -1,4 +1,5 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-15,Seongchan Hong,Spencer Johnson,0.591,0.582,W
 2026-12-14,Marat Sharipov,Markus Malaszszak,0.933,0.897,W
 2026-12-14,Robert Strombachs,Karan   Singh,0.598,0.613,W
 2026-12-14,Florent Bax,Thijs Boogaard,0.511,0.527,L
@@ -10,15 +11,23 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-14,Jesse Delaney,Kunanan Pantaratorn,0.819,0.763,W
 2026-12-14,M Rifqi Fitriadi,Daniil Sarksian,0.661,0.640,W
 2026-12-14,Theo Papamalamis,Kai Wehnelt,0.674,0.646,L
+2026-12-14,Andrey Chepelev,Agustin Eduardo Cuellar,0.859,0.811,W
 2026-12-14,Svyatoslav Gulin,Fausto Tabacco,0.727,0.724,W
+2026-12-14,Juan Pablo Ficovich,Juan Sebastian Gomez,0.872,0.827,W
+2026-12-14,Bruno Fernandez,Tomas Farjat,0.557,0.561,W
 2026-12-14,Alec Deckers,Robin Catry,0.537,0.548,W
 2026-12-14,Martin Borisiouk,Federico Iannaccone,0.578,0.576,L
 2026-12-14,Joao Goncalves,Tsz Fu Wong,0.970,0.913,W
+2026-12-14,Tomas Martinez,Enrique Bogo,0.931,0.886,W
 2026-12-14,Leonardo Rossi,Loann Massard,0.508,0.500,L
+2026-12-14,Gabriel Schenekenberg,Ignacio Carou,0.628,0.623,W
+2026-12-14,Enzo Camargo Lima,Bruno Malacarne,0.724,0.708,L
 2026-12-14,Oliver Bonding,Andrea Colombo,0.750,0.747,L
 2026-12-14,Felipe De Dios,Brandon Perez,0.707,0.685,L
+2026-12-14,Francisco Fontes D Amor,Vitor Costa Goncalves,0.633,0.628,W
 2026-12-14,Yanaki Milev,Giulio Perego,0.600,0.598,L
 2026-12-14,Valentin Basel,Nicolas Hollender,0.881,0.826,L
+2026-12-14,Lawrence Bataljin,Mateus Goncalves Dos Sa,0.577,0.571,L
 2026-12-14,Federico Zeballos,Franco Arancibia,0.973,0.915,W
 2026-12-13,Max Purcell,Matthew Dellavedova,0.764,0.749,L
 2026-12-13,Pierre Delage,Penn Charusorn,0.909,0.844,W
