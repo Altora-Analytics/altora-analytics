@@ -3,7 +3,10 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-15,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodrigu,0.770,0.752,L
 2026-12-15,Juan Estevez,Federico Aguilar Cardoz,0.743,0.705,L
 2026-12-15,Luciano Emanuel Ambrogi,Murkel Dellien,0.590,0.592,W
+2026-12-15,Valerio Aboian,Ryan Dickerson,0.870,0.848,W
 2026-12-15,Franco Agamenone,Alex Hernandez,0.707,0.682,L
+2026-12-15,Radu David Turcanu,Alan Magadan,0.523,0.525,L
+2026-12-15,Pedro Boscardin Dias,Rafael Tosetto,0.890,0.832,W
 2026-12-15,Nicolas Kicker,Victor Hugo Remondy Pag,0.907,0.881,W
 2026-12-15,Vladyslav Orlov,Fermin Tenti,0.890,0.829,W
 2026-12-15,Mitsuki Wei Kang Leong,Pawit Sornlaksup,0.631,0.634,L
@@ -28,9 +31,12 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-15,Peter Makk,Giulio Perego,0.599,0.593,W
 2026-12-15,Oliver Bonding,Kai Wehnelt,0.578,0.569,W
 2026-12-15,Hugo Grenier,Federico Iannaccone,0.658,0.638,L
+2026-12-15,Remy Bertola,Alec Deckers,0.576,0.560,L
+2026-12-15,Anna-Lena Friedsam,Tamara Korpatsch,0.513,0.501,W
 2026-12-15,Alvaro Guillen Meza,Carlos Eduardo Lino,0.967,0.953,W
 2026-12-15,Lucas Andrade Da Silva,Federico Zeballos,0.834,0.815,W
 2026-12-15,Lorenzo Claverie,Nicolas Hollender,0.926,0.878,W
+2026-12-15,Joao Victor Couto Loure,Gabriel Schenekenberg,0.811,0.788,L
 2026-12-14,Marat Sharipov,Markus Malaszszak,0.933,0.897,W
 2026-12-14,Robert Strombachs,Karan   Singh,0.598,0.613,W
 2026-12-14,Florent Bax,Thijs Boogaard,0.511,0.527,L

@@ -272,8 +272,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-15T08:55,2026-12-15 17:00,CS2,DraculaN,c,1,BBL,WBT,BBL,0.6711,1,1,1-0
 2026-12-15T08:55,2026-12-15 18:45,CS2,DraculaN,c,1,Luminosity,Infinite,Luminosity,0.5291,1,1,1-0
 2026-12-15T08:55,2026-12-15 21:45,CS2,CCT Europe,d,3,yngods,DNK,yngods,0.6856,0,,
-2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,BASEMENT BOYS,Sökerorg,BASEMENT BOYS,0.5386,0,,
-2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Fire Flux Esports,Inner Circle Academy,0.5896,0,,
+2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,BASEMENT BOYS,Sökerorg,BASEMENT BOYS,0.5386,1,2,1-2
+2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Fire Flux Esports,Inner Circle Academy,0.5896,1,1,2-1
 2026-12-15T17:01,2026-12-16 01:00,CS2,NSTLGA League,d,3,Marsborne,EMPIRE,Marsborne,0.8721,0,,
 2026-12-15T17:01,2026-12-16 02:00,CS2,NSTLGA League,d,3,Iowa Stormboar,Chicken Coop Esports,Chicken Coop Esports,0.5302,0,,
 2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,ASTRAL,ZOTIX,ASTRAL,0.6049,0,,
