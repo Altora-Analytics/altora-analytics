@@ -266,7 +266,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-14T17:01,2026-12-15 10:00,CS2,ESL Challenger League,d,3,MARKandLARRY,TYLOO,TYLOO,0.906,1,2,0-2
 2026-12-14T17:01,2026-12-15 11:30,CS2,European Pro League,d,3,Nice Try,Drama eSports,Nice Try,0.5643,1,1,2-0
 2026-12-14T17:01,2026-12-15 11:45,CS2,DraculaN,c,1,Luminosity,Monte,Monte,0.8241,1,1,1-0
-2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,Noir Verse,Sökerorg,Sökerorg,0.5358,0,,
+2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,Noir Verse,Sökerorg,Sökerorg,0.5358,1,2,0-0
 2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Fire Flux Esports,Fire Flux Esports,0.5861,0,,
 2026-12-15T08:55,2026-12-15 15:15,CS2,DraculaN,c,1,Monte,Infinite,Monte,0.8483,0,,
 2026-12-15T08:55,2026-12-15 17:00,CS2,DraculaN,c,1,BBL,WBT,BBL,0.6711,0,,
