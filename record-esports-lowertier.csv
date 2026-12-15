@@ -269,8 +269,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,Noir Verse,Sökerorg,Sökerorg,0.5358,1,2,0-0
 2026-12-15T08:55,2026-12-15 14:00,CS2,ESL Challenger League,c,3,MOUZ NXT,Fire Flux Esports,Fire Flux Esports,0.5861,1,2,1-2
 2026-12-15T08:55,2026-12-15 15:15,CS2,DraculaN,c,1,Monte,Infinite,Monte,0.8483,1,1,1-0
-2026-12-15T08:55,2026-12-15 17:00,CS2,DraculaN,c,1,BBL,WBT,BBL,0.6711,0,,
-2026-12-15T08:55,2026-12-15 18:45,CS2,DraculaN,c,1,Luminosity,Infinite,Luminosity,0.5291,0,,
+2026-12-15T08:55,2026-12-15 17:00,CS2,DraculaN,c,1,BBL,WBT,BBL,0.6711,1,1,1-0
+2026-12-15T08:55,2026-12-15 18:45,CS2,DraculaN,c,1,Luminosity,Infinite,Luminosity,0.5291,1,1,1-0
 2026-12-15T08:55,2026-12-15 21:45,CS2,CCT Europe,d,3,yngods,DNK,yngods,0.6856,0,,
 2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,BASEMENT BOYS,Sökerorg,BASEMENT BOYS,0.5386,0,,
 2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Fire Flux Esports,Inner Circle Academy,0.5896,0,,
