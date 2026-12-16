@@ -276,8 +276,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-15T17:01,2026-12-15 18:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Fire Flux Esports,Inner Circle Academy,0.5896,1,1,2-1
 2026-12-15T17:01,2026-12-16 01:00,CS2,NSTLGA League,d,3,Marsborne,EMPIRE,Marsborne,0.8721,1,1,2-0
 2026-12-15T17:01,2026-12-16 02:00,CS2,NSTLGA League,d,3,Iowa Stormboar,Chicken Coop Esports,Chicken Coop Esports,0.5302,1,1,2-0
-2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,ASTRAL,ZOTIX,ASTRAL,0.6049,0,,
-2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,REVENIX,Lazer Cats,0.6744,0,,
+2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,ASTRAL,ZOTIX,ASTRAL,0.6049,1,2,0-1
+2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,REVENIX,Lazer Cats,0.6744,1,1,1-0
 2026-12-15T17:01,2026-12-16 09:00,CS2,Svenska Cupen,d,3,Sökerorg,Kappa Bar,Sökerorg,0.6725,0,,
 2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,Lazer Cats,ASTRAL,ASTRAL,0.5539,0,,
 2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,WBT Academy,ZOTIX,WBT Academy,0.7828,0,,
