@@ -291,10 +291,10 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-15T17:01,2026-12-16 13:00,CS2,Svenska Cupen,d,3,Johnny Speeds,Lilmix,Johnny Speeds,0.8208,1,1,2-1
 2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,Sökerorg,WRAITH PCIFIC,WRAITH PCIFIC,0.6667,1,1,2-0
 2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,WBT Academy,Inner Circle Academy,WBT Academy,0.643,1,2,0-0
-2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,Team Nemesis,magic,magic,0.6451,0,,
+2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,Team Nemesis,magic,magic,0.6451,1,2,1-2
 2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,Metizport,fnatic,fnatic,0.7271,1,2,0-2
-2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,REVENIX,ASTRAL,ASTRAL,0.7077,0,,
-2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,WBT Academy,WBT Academy,0.7564,0,,
+2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,REVENIX,ASTRAL,ASTRAL,0.7077,1,2,0-1
+2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,WBT Academy,WBT Academy,0.7564,1,2,0-1
 2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Monte,Infinite,Monte,0.847,0,,
 2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,B8,Hype Tech,B8,0.8326,0,,
 2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Eternal Fire,STATE,Eternal Fire,0.6939,0,,
