@@ -1,8 +1,11 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-16,Marat Sharipov,Seongchan Hong,0.578,0.581,W
+2026-12-16,Yaroslav Demin,James Kent Trotter,0.565,0.575,L
 2026-12-15,Santiago Rodriguez Tave,Daniel Dutra da Silva,0.739,0.723,W
 2026-12-15,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodrigu,0.770,0.752,L
 2026-12-15,Juan Estevez,Federico Aguilar Cardoz,0.743,0.705,L
 2026-12-15,Luciano Emanuel Ambrogi,Murkel Dellien,0.590,0.592,W
+2026-12-15,Juan Sebastian Osorio,Boris Arias,0.788,0.766,W
 2026-12-15,Valerio Aboian,Ryan Dickerson,0.870,0.848,W
 2026-12-15,Franco Agamenone,Alex Hernandez,0.707,0.682,L
 2026-12-15,Radu David Turcanu,Alan Magadan,0.523,0.525,L
@@ -35,8 +38,12 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-15,Anna-Lena Friedsam,Tamara Korpatsch,0.513,0.501,W
 2026-12-15,Alvaro Guillen Meza,Carlos Eduardo Lino,0.967,0.953,W
 2026-12-15,Lucas Andrade Da Silva,Federico Zeballos,0.834,0.815,W
+2026-12-15,Sergio Luis Hernandez R,Matteo Covato,0.534,0.548,W
+2026-12-15,Adhithya Ganesan,Santiago Lora,0.867,0.838,W
+2026-12-15,Brandon Perez,Manuel Mouilleron Salvo,0.654,0.637,W
 2026-12-15,Lorenzo Claverie,Nicolas Hollender,0.926,0.878,W
 2026-12-15,Joao Victor Couto Loure,Gabriel Schenekenberg,0.811,0.788,L
+2026-12-15,Yuki Naito,Elyse Tse,0.793,0.768,W
 2026-12-14,Marat Sharipov,Markus Malaszszak,0.933,0.897,W
 2026-12-14,Robert Strombachs,Karan   Singh,0.598,0.613,W
 2026-12-14,Florent Bax,Thijs Boogaard,0.511,0.527,L
