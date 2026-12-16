@@ -295,12 +295,12 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-16T08:55,2026-12-16 14:00,CS2,ESL Challenger League,c,3,Metizport,fnatic,fnatic,0.7271,1,2,0-2
 2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,REVENIX,ASTRAL,ASTRAL,0.7077,1,2,0-1
 2026-12-16T08:55,2026-12-16 14:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,WBT Academy,WBT Academy,0.7564,1,2,0-1
-2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Monte,Infinite,Monte,0.847,0,,
-2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,B8,Hype Tech,B8,0.8326,0,,
-2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Eternal Fire,STATE,Eternal Fire,0.6939,0,,
-2026-12-16T08:55,2026-12-16 16:00,CS2,Epicbet Open,d,3,KUUSAMO.gg,DUSTY,DUSTY,0.531,0,,
-2026-12-16T08:55,2026-12-16 16:00,CS2,Roman Imperium Cup,d,1,FC Famalicão Esports,SemperFi Esports,SemperFi Esports,0.8397,0,,
-2026-12-16T08:55,2026-12-16 16:00,CS2,Roman Imperium Cup,d,1,Rebels Gaming,BIG Academy,BIG Academy,0.5208,0,,
+2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Monte,Infinite,Monte,0.847,1,1,2-1
+2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,B8,Hype Tech,B8,0.8326,1,1,2-1
+2026-12-16T08:55,2026-12-16 15:30,CS2,DraculaN,c,3,Eternal Fire,STATE,Eternal Fire,0.6939,1,2,0-2
+2026-12-16T08:55,2026-12-16 16:00,CS2,Epicbet Open,d,3,KUUSAMO.gg,DUSTY,DUSTY,0.531,1,2,0-2
+2026-12-16T08:55,2026-12-16 16:00,CS2,Roman Imperium Cup,d,1,FC Famalicão Esports,SemperFi Esports,SemperFi Esports,0.8397,1,1,1-0
+2026-12-16T08:55,2026-12-16 16:00,CS2,Roman Imperium Cup,d,1,Rebels Gaming,BIG Academy,BIG Academy,0.5208,1,1,1-0
 2026-12-16T08:55,2026-12-16 17:15,CS2,Roman Imperium Cup,d,1,ABT Esports,BIG Academy,BIG Academy,0.7072,0,,
 2026-12-16T08:55,2026-12-16 17:15,CS2,Roman Imperium Cup,d,1,Rebels Gaming,SemperFi Esports,SemperFi Esports,0.5756,0,,
 2026-12-16T08:55,2026-12-16 18:30,CS2,Roman Imperium Cup,d,1,FC Famalicão Esports,BIG Academy,BIG Academy,0.8076,0,,
@@ -314,7 +314,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,Marsborne,Iowa Stormboar,Marsborne,0.7787,0,,
 2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,Without a Roof,Detonate,Without a Roof,0.6221,0,,
 2026-12-16T08:55,2026-12-17 02:00,CS2,ESL Challenger League,c,3,Voca,Chicken Coop Esports,Voca,0.8204,0,,
-2026-12-16T08:55,2026-12-16 15:00,Valorant,TESFED Turkish Cup,d,5,Pcific Esports,Fire Flux Esports,Fire Flux Esports,0.5004,0,,
+2026-12-16T08:55,2026-12-16 15:00,Valorant,TESFED Turkish Cup,d,5,Pcific Esports,Fire Flux Esports,Fire Flux Esports,0.5004,1,1,3-0
 2026-12-16T17:01,2026-12-16 18:00,CS2,ESL Challenger League,c,3,Metizport,Inner Circle Academy,Metizport,0.613,0,,
 2026-12-16T17:01,2026-12-16 19:00,CS2,DraculaN,c,3,Inner Circle Esports,PURE,Inner Circle Esports,0.7963,0,,
 2026-12-16T17:01,2026-12-16 19:00,CS2,Svenska Cupen,d,3,EYEBALLERS,Johnny Speeds,EYEBALLERS,0.7201,0,,
