@@ -278,12 +278,12 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-15T17:01,2026-12-16 02:00,CS2,NSTLGA League,d,3,Iowa Stormboar,Chicken Coop Esports,Chicken Coop Esports,0.5302,1,1,2-0
 2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,ASTRAL,ZOTIX,ASTRAL,0.6049,1,2,0-1
 2026-12-15T17:01,2026-12-16 09:00,CS2,Roman Imperium Cup,d,1,Lazer Cats,REVENIX,Lazer Cats,0.6744,1,1,1-0
-2026-12-15T17:01,2026-12-16 09:00,CS2,Svenska Cupen,d,3,Sökerorg,Kappa Bar,Sökerorg,0.6725,0,,
-2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,Lazer Cats,ASTRAL,ASTRAL,0.5539,0,,
-2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,WBT Academy,ZOTIX,WBT Academy,0.7828,0,,
+2026-12-15T17:01,2026-12-16 09:00,CS2,Svenska Cupen,d,3,Sökerorg,Kappa Bar,Sökerorg,0.6725,1,2,1-2
+2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,Lazer Cats,ASTRAL,ASTRAL,0.5539,1,1,1-0
+2026-12-15T17:01,2026-12-16 10:15,CS2,Roman Imperium Cup,d,1,WBT Academy,ZOTIX,WBT Academy,0.7828,1,1,1-0
 2026-12-15T17:01,2026-12-16 11:30,CS2,Roman Imperium Cup,d,1,ZOTIX,REVENIX,ZOTIX,0.6546,0,,
 2026-12-15T17:01,2026-12-16 11:30,CS2,Roman Imperium Cup,d,1,WBT Academy,ASTRAL,WBT Academy,0.7143,0,,
-2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,HOTU,9INE,HOTU,0.7837,0,,
+2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,HOTU,9INE,HOTU,0.7837,1,1,2-0
 2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,Heroic,PURE,Heroic,0.8944,0,,
 2026-12-15T17:01,2026-12-16 12:00,CS2,DraculaN,c,3,Inner Circle Esports,ILLYRIANS,Inner Circle Esports,0.7923,0,,
 2026-12-15T17:01,2026-12-16 12:45,CS2,Roman Imperium Cup,d,1,Lazer Cats,ZOTIX,Lazer Cats,0.5372,0,,
