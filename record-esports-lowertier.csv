@@ -328,7 +328,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,STATE,Balkan Outlaws,STATE,0.8306,1,1,2-0
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,B8,Monte,Monte,0.5507,1,1,2-1
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Envy,Eternal Fire,Eternal Fire,0.791,1,1,2-1
-2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Sökerorg,Inner Circle Academy,0.5662,0,,
+2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Sökerorg,Inner Circle Academy,0.5662,1,2,1-2
 2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,fnatic,magic,magic,0.5249,1,2,1-2
 2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,FC Famalicão Esports,Lazer Cats,Lazer Cats,0.6336,1,2,0-2
 2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6787,1,1,2-1
@@ -340,7 +340,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-17T08:55,2026-12-17 22:00,CS2,ESL Challenger League,c,3,BARCA,Imperial,Imperial,0.7537,0,,
 2026-12-17T08:55,2026-12-18 02:00,CS2,ESL Challenger League,c,3,LAG Gaming,Marsborne,Marsborne,0.6068,0,,
 2026-12-17T08:55,2026-12-18 04:30,CS2,IESF World Championship,d,1,Mongolia,Argentina,Mongolia,0.5112,0,,
-2026-12-17T08:55,2026-12-17 14:30,Valorant,TESFED Turkish Cup,d,3,FUT Esports,Eternal Fire,FUT Esports,0.5611,0,,
+2026-12-17T08:55,2026-12-17 14:30,Valorant,TESFED Turkish Cup,d,3,FUT Esports,Eternal Fire,FUT Esports,0.5611,1,1,2-1
 2026-12-17T08:55,2026-12-17 17:30,Valorant,TESFED Turkish Cup,d,3,BBL Esports,Pcific Esports,BBL Esports,0.7237,0,,
 2026-12-17T08:55,2026-12-17 18:00,Valorant,VCT,c,3,YFP Gaming,Elevate,YFP Gaming,0.5755,0,,
 2026-12-17T17:00,2026-12-17 17:30,CS2,Roman Imperium Cup,c,3,ZOTIX,WBT Academy,WBT Academy,0.7859,0,,
