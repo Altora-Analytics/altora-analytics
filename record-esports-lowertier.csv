@@ -329,10 +329,10 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,B8,Monte,Monte,0.5507,1,1,2-1
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Envy,Eternal Fire,Eternal Fire,0.791,1,1,2-1
 2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Sökerorg,Inner Circle Academy,0.5662,0,,
-2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,fnatic,magic,magic,0.5249,0,,
+2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,fnatic,magic,magic,0.5249,1,2,1-2
 2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,FC Famalicão Esports,Lazer Cats,Lazer Cats,0.6336,1,2,0-2
-2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6787,0,,
-2026-12-17T08:55,2026-12-17 15:30,CS2,DraculaN,c,3,ILLYRIANS,9INE,9INE,0.6592,0,,
+2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6787,1,1,2-1
+2026-12-17T08:55,2026-12-17 15:30,CS2,DraculaN,c,3,ILLYRIANS,9INE,9INE,0.6592,1,2,0-2
 2026-12-17T08:55,2026-12-17 15:30,CS2,DraculaN,c,3,PURE,HOTU,HOTU,0.8696,0,,
 2026-12-17T08:55,2026-12-17 18:30,CS2,ESEA,d,3,TrafficPills Esports,against All authority,TrafficPills Esports,0.6994,0,,
 2026-12-17T08:55,2026-12-17 19:00,CS2,DraculaN,c,3,Heroic,BBL,Heroic,0.7321,0,,
@@ -343,3 +343,12 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-17T08:55,2026-12-17 14:30,Valorant,TESFED Turkish Cup,d,3,FUT Esports,Eternal Fire,FUT Esports,0.5611,0,,
 2026-12-17T08:55,2026-12-17 17:30,Valorant,TESFED Turkish Cup,d,3,BBL Esports,Pcific Esports,BBL Esports,0.7237,0,,
 2026-12-17T08:55,2026-12-17 18:00,Valorant,VCT,c,3,YFP Gaming,Elevate,YFP Gaming,0.5755,0,,
+2026-12-17T17:00,2026-12-17 17:30,CS2,Roman Imperium Cup,c,3,ZOTIX,WBT Academy,WBT Academy,0.7859,0,,
+2026-12-17T17:00,2026-12-17 18:00,CS2,Svenska Cupen,d,3,EYEBALLERS,Lilmix,EYEBALLERS,0.9154,0,,
+2026-12-17T17:00,2026-12-17 19:00,CS2,DraculaN,c,3,STATE,Luminosity,STATE,0.6273,0,,
+2026-12-17T17:00,2026-12-17 19:00,CS2,DraculaN,c,3,Envy,B8,B8,0.8136,0,,
+2026-12-17T17:00,2026-12-18 05:00,CS2,eXTREMESLAND,d,1,Chinggis Warriors,TYLOO,TYLOO,0.7293,0,,
+2026-12-17T17:00,2026-12-18 09:00,CS2,European Pro League,d,3,Acend,NAVI Junior,Acend,0.5613,0,,
+2026-12-17T17:00,2026-12-18 11:00,CS2,Roman Imperium Cup,c,3,ABT Esports,FC Famalicão Esports,ABT Esports,0.5954,0,,
+2026-12-17T17:00,2026-12-18 11:00,CS2,Roman Imperium Cup,c,3,M80,BIG Academy,M80,0.7843,0,,
+2026-12-17T17:00,2026-12-18 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.5866,0,,
