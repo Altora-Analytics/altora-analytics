@@ -324,13 +324,13 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-16T17:01,2026-12-17 08:00,Valorant,VCT,d,3,Revenant XSpark,Sharper Esport,Sharper Esport,0.5146,1,2,0-2
 2026-12-17T08:55,2026-12-17 11:00,CS2,Roman Imperium Cup,c,3,SAW,ABT Esports,SAW,0.7322,1,1,2-0
 2026-12-17T08:55,2026-12-17 11:00,CS2,Roman Imperium Cup,c,3,M80,ZOTIX,M80,0.8771,1,2,0-0
-2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Luminosity,Hype Tech,Luminosity,0.6194,0,,
-2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,STATE,Balkan Outlaws,STATE,0.8306,0,,
-2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,B8,Monte,Monte,0.5507,0,,
-2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Envy,Eternal Fire,Eternal Fire,0.791,0,,
+2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Luminosity,Hype Tech,Luminosity,0.6194,1,1,2-0
+2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,STATE,Balkan Outlaws,STATE,0.8306,1,1,2-0
+2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,B8,Monte,Monte,0.5507,1,1,2-1
+2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Envy,Eternal Fire,Eternal Fire,0.791,1,1,2-1
 2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,Inner Circle Academy,Sökerorg,Inner Circle Academy,0.5662,0,,
 2026-12-17T08:55,2026-12-17 14:00,CS2,ESL Challenger League,c,3,fnatic,magic,magic,0.5249,0,,
-2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,FC Famalicão Esports,Lazer Cats,Lazer Cats,0.6336,0,,
+2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,FC Famalicão Esports,Lazer Cats,Lazer Cats,0.6336,1,2,0-2
 2026-12-17T08:55,2026-12-17 14:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6787,0,,
 2026-12-17T08:55,2026-12-17 15:30,CS2,DraculaN,c,3,ILLYRIANS,9INE,9INE,0.6592,0,,
 2026-12-17T08:55,2026-12-17 15:30,CS2,DraculaN,c,3,PURE,HOTU,HOTU,0.8696,0,,
