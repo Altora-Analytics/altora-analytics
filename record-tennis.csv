@@ -1,9 +1,11 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-17,Valentina Ivanov,Mia Wan,0.518,0.535,W
 2026-12-16,Gonzalo Villanueva,Nicolas Zanellato,0.830,0.781,W
 2026-12-16,Oriol Roca Batalla,Nicolas Oliveira,0.903,0.879,W
 2026-12-16,Tomas Martinez,Franco Ribero,0.555,0.566,L
 2026-12-16,Francisco Fontes D Amor,Henrique Ortenblad Nogu,0.800,0.788,W
 2026-12-16,Thiago Cigarran,Tsz Fu Wong,0.951,0.911,W
+2026-12-16,Eduardo Ribeiro,Bruno Malacarne,0.973,0.962,W
 2026-12-16,Stefano Travaglia,Kenta   Miyoshi,0.520,0.528,W
 2026-12-16,Elsa Jacquemot,Sara Sorribes Tormo,0.656,0.640,L
 2026-12-16,Shuai Zhang,Julia Avdeeva,0.827,0.804,W
@@ -26,6 +28,11 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-16,Daria Egorova,Luisa Meyer Auf Der Heide,0.828,0.820,W
 2026-12-16,Barbara Gatica,Sofia Johnson,0.596,0.604,L
 2026-12-16,Carolina Bohrer Martins,Rachael Smith,0.776,0.740,W
+2026-12-16,Aurora Zantedeschi,Ema Burgic,0.800,0.786,W
+2026-12-16,Greet Minnen,Maria Timofeeva,0.551,0.556,W
+2026-12-16,Yuki Naito,Ashley Lahey,0.575,0.578,W
+2026-12-16,Kayo Nishimura,Vivian Yang,0.526,0.545,L
+2026-12-16,Astra Sharma,Chihiro Muramatsu,0.959,0.936,W
 2026-12-15,Santiago Rodriguez Tave,Daniel Dutra da Silva,0.739,0.723,W
 2026-12-15,Joaquin Aguilar Cardozo,Lorenzo Joaquin Rodrigu,0.770,0.752,L
 2026-12-15,Juan Estevez,Federico Aguilar Cardoz,0.743,0.705,L
