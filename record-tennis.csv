@@ -1,10 +1,12 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-17,Alvaro Guillen Meza,Lorenzo Joaquin Rodrigu,0.529,0.522,W
 2026-12-17,Santiago Rodriguez Tave,Federico Aguilar Cardoz,0.612,0.616,W
 2026-12-17,Hiroki Moriya,S D Prajwal Dev,0.802,0.761,W
 2026-12-17,Max Purcell,Hayato Matsuoka,0.745,0.729,L
 2026-12-17,Joanna Garland,Ekaterine Gorgodze,0.902,0.878,W
 2026-12-17,Jie Cui,Pawit Sornlaksup,0.800,0.781,W
 2026-12-17,Billy Harris,Ognjen Milic,0.502,0.524,L
+2026-12-17,Nicolas Kicker,Vladyslav Orlov,0.802,0.788,W
 2026-12-17,Alejo Sanchez Quilez,Federico Iannaccone,0.588,0.584,W
 2026-12-17,Ekaterina Alexandrova,Mia Ristic,0.943,0.911,W
 2026-12-17,Valentina Ivanov,Mia Wan,0.518,0.535,W
@@ -23,7 +25,9 @@ date,favourite,opponent,model_prob,market_prob,result
 2026-12-17,Arantxa Rus,Ksenia Efremova,0.803,0.785,L
 2026-12-17,Margaux Rouvroy,Luiza Fullana,0.831,0.818,L
 2026-12-17,Ana Sanchez,Ireland O'brien,0.981,0.936,W
+2026-12-17,Daria Egorova,Ana Zamburek,0.912,0.891,W
 2026-12-17,Eduardo Ribeiro,Franco Ribero,0.909,0.877,W
+2026-12-17,Aurora Zantedeschi,Dune Vaissaud,0.853,0.833,L
 2026-12-16,Gonzalo Villanueva,Nicolas Zanellato,0.830,0.781,W
 2026-12-16,Oriol Roca Batalla,Nicolas Oliveira,0.903,0.879,W
 2026-12-16,Tomas Martinez,Franco Ribero,0.555,0.566,L
