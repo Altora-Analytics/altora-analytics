@@ -319,10 +319,10 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-16T17:01,2026-12-16 19:00,CS2,DraculaN,c,3,Inner Circle Esports,PURE,Inner Circle Esports,0.7963,1,1,2-1
 2026-12-16T17:01,2026-12-16 19:00,CS2,Svenska Cupen,d,3,EYEBALLERS,Johnny Speeds,EYEBALLERS,0.7201,1,2,1-2
 2026-12-16T17:01,2026-12-17 07:30,CS2,IESF World Championship,d,1,Romania,Argentina,Romania,0.7296,1,1,1-0
-2026-12-16T17:01,2026-12-17 09:00,CS2,European Pro League,d,3,Phantom,Donstu Esports,Phantom,0.7273,0,,
-2026-12-16T17:01,2026-12-17 10:00,CS2,ESL Challenger League,d,3,NEXVOID,TYLOO,TYLOO,0.6751,0,,
+2026-12-16T17:01,2026-12-17 09:00,CS2,European Pro League,d,3,Phantom,Donstu Esports,Phantom,0.7273,1,1,2-1
+2026-12-16T17:01,2026-12-17 10:00,CS2,ESL Challenger League,d,3,NEXVOID,TYLOO,TYLOO,0.6751,1,2,0-2
 2026-12-16T17:01,2026-12-17 08:00,Valorant,VCT,d,3,Revenant XSpark,Sharper Esport,Sharper Esport,0.5146,1,2,0-2
-2026-12-17T08:55,2026-12-17 11:00,CS2,Roman Imperium Cup,c,3,SAW,ABT Esports,SAW,0.7322,0,,
+2026-12-17T08:55,2026-12-17 11:00,CS2,Roman Imperium Cup,c,3,SAW,ABT Esports,SAW,0.7322,1,1,2-0
 2026-12-17T08:55,2026-12-17 11:00,CS2,Roman Imperium Cup,c,3,M80,ZOTIX,M80,0.8771,1,2,0-0
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,Luminosity,Hype Tech,Luminosity,0.6194,0,,
 2026-12-17T08:55,2026-12-17 12:00,CS2,DraculaN,c,3,STATE,Balkan Outlaws,STATE,0.8306,0,,
