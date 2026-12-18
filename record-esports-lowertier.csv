@@ -351,11 +351,11 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-17T17:00,2026-12-18 09:00,CS2,European Pro League,d,3,Acend,NAVI Junior,Acend,0.5613,1,2,0-2
 2026-12-17T17:00,2026-12-18 11:00,CS2,Roman Imperium Cup,c,3,ABT Esports,FC Famalicão Esports,ABT Esports,0.5954,1,2,0-2
 2026-12-17T17:00,2026-12-18 11:00,CS2,Roman Imperium Cup,c,3,M80,BIG Academy,M80,0.7843,1,2,0-0
-2026-12-17T17:00,2026-12-18 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.5866,0,,
-2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,Luminosity,HOTU,HOTU,0.7726,0,,
+2026-12-17T17:00,2026-12-18 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,Mandatory,Eintracht Frankfurt,0.5866,1,1,2-0
+2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,Luminosity,HOTU,HOTU,0.7726,1,2,0-2
 2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,BBL,Monte,Monte,0.7042,1,1,2-0
 2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,Envy,9INE,9INE,0.5898,1,1,2-0
-2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,WBT,Hype Tech,WBT,0.5976,0,,
+2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,WBT,Hype Tech,WBT,0.5976,1,1,2-0
 2026-12-18T08:55,2026-12-18 14:00,CS2,Roman Imperium Cup,c,3,Lazer Cats,BIG Academy,BIG Academy,0.6047,0,,
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Heroic,STATE,Heroic,0.7404,0,,
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Inner Circle Esports,B8,B8,0.5976,0,,
