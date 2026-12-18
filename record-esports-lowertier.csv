@@ -360,12 +360,12 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Heroic,STATE,Heroic,0.7404,1,1,2-0
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Inner Circle Esports,B8,B8,0.5976,1,1,2-1
 2026-12-18T08:55,2026-12-18 16:30,CS2,Svenska Cupen,d,3,Johnny Speeds,Kappa Bar,Johnny Speeds,0.6701,1,1,2-0
-2026-12-18T08:55,2026-12-18 17:00,CS2,Roman Imperium Cup,c,3,WBT Academy,SAW,WBT Academy,0.6459,0,,
+2026-12-18T08:55,2026-12-18 17:00,CS2,Roman Imperium Cup,c,3,WBT Academy,SAW,WBT Academy,0.6459,1,2,1-2
 2026-12-18T08:55,2026-12-18 18:00,CS2,ESL Challenger League,c,5,magic,fnatic,magic,0.57,0,,
-2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,TTG Esports,fish123,TTG Esports,0.5213,0,,
-2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,BANGARANGA,TrafficPills Esports,BANGARANGA,0.6048,0,,
-2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,OLDBOYS PL,VP.Prodigy,OLDBOYS PL,0.6246,0,,
-2026-12-18T08:55,2026-12-18 19:30,CS2,Svenska Cupen,d,3,Alliance,EYEBALLERS,Alliance,0.5309,0,,
+2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,TTG Esports,fish123,TTG Esports,0.5213,1,1,2-0
+2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,BANGARANGA,TrafficPills Esports,BANGARANGA,0.6048,1,2,0-2
+2026-12-18T08:55,2026-12-18 18:30,CS2,ESEA,d,3,OLDBOYS PL,VP.Prodigy,OLDBOYS PL,0.6246,1,2,1-2
+2026-12-18T08:55,2026-12-18 19:30,CS2,Svenska Cupen,d,3,Alliance,EYEBALLERS,Alliance,0.5309,1,1,2-0
 2026-12-18T08:55,2026-12-18 21:45,CS2,CCT Europe,d,3,DNK,Fortress,DNK,0.5534,0,,
 2026-12-18T08:55,2026-12-18 22:00,CS2,ESL Challenger League,c,5,DENDELE CS,BARCA,DENDELE CS,0.707,0,,
 2026-12-18T08:55,2026-12-18 23:45,CS2,NSTLGA League,d,3,Without a Roof,Marsborne,Marsborne,0.6157,0,,
@@ -376,7 +376,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T08:55,2026-12-19 01:00,Valorant,SEN City Classic,c,3,Sentinels,LOUD,LOUD,0.5313,0,,
 2026-12-18T08:55,2026-12-19 03:30,Valorant,SEN City Classic,c,3,Fnatic,100 Thieves,Fnatic,0.5327,0,,
 2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,HOTU,BBL,HOTU,0.7031,0,,
-2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,Envy,WBT,WBT,0.5367,0,,
+2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,Envy,WBT,WBT,0.5367,1,2,0-2
 2026-12-18T17:01,2026-12-19 05:00,CS2,eXTREMESLAND,d,1,BC.Game Esports,6yuBoJlbl,BC.Game Esports,0.7584,0,,
 2026-12-18T17:01,2026-12-19 09:00,CS2,United21,d,3,Esport Academy Copenhagen,TheChampionGG,Esport Academy Copenhagen,0.7007,0,,
 2026-12-18T17:01,2026-12-19 09:00,CS2,European Pro League,d,3,GenOne,Nice Try,GenOne,0.5205,0,,
