@@ -356,7 +356,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,BBL,Monte,Monte,0.7042,1,1,2-0
 2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,Envy,9INE,9INE,0.5898,1,1,2-0
 2026-12-18T08:55,2026-12-18 12:00,CS2,DraculaN,c,3,WBT,Hype Tech,WBT,0.5976,1,1,2-0
-2026-12-18T08:55,2026-12-18 14:00,CS2,Roman Imperium Cup,c,3,Lazer Cats,BIG Academy,BIG Academy,0.6047,0,,
+2026-12-18T08:55,2026-12-18 14:00,CS2,Roman Imperium Cup,c,3,Lazer Cats,BIG Academy,BIG Academy,0.6047,1,2,0-2
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Heroic,STATE,Heroic,0.7404,0,,
 2026-12-18T08:55,2026-12-18 15:30,CS2,DraculaN,c,3,Inner Circle Esports,B8,B8,0.5976,0,,
 2026-12-18T08:55,2026-12-18 16:30,CS2,Svenska Cupen,d,3,Johnny Speeds,Kappa Bar,Johnny Speeds,0.6701,0,,
@@ -371,7 +371,15 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T08:55,2026-12-18 23:45,CS2,NSTLGA League,d,3,Without a Roof,Marsborne,Marsborne,0.6157,0,,
 2026-12-18T08:55,2026-12-19 01:30,CS2,ESEA,d,3,Marsborne,Swole Patrol,Marsborne,0.7655,0,,
 2026-12-18T08:55,2026-12-19 02:00,CS2,ESL Challenger League,c,5,Voca,LAG Gaming,Voca,0.6712,0,,
-2026-12-18T08:55,2026-12-18 16:00,Valorant,Project Blender,c,3,CGN Esports,Team Liquid,CGN Esports,0.6079,0,,
+2026-12-18T08:55,2026-12-18 16:00,Valorant,Project Blender,c,3,CGN Esports,Team Liquid,CGN Esports,0.6079,1,2,0-2
 2026-12-18T08:55,2026-12-18 19:00,Valorant,Project Blender,c,3,BBL Esports,Gentle Mates,BBL Esports,0.6157,0,,
 2026-12-18T08:55,2026-12-19 01:00,Valorant,SEN City Classic,c,3,Sentinels,LOUD,LOUD,0.5313,0,,
 2026-12-18T08:55,2026-12-19 03:30,Valorant,SEN City Classic,c,3,Fnatic,100 Thieves,Fnatic,0.5327,0,,
+2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,HOTU,BBL,HOTU,0.7031,0,,
+2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,Envy,WBT,WBT,0.5367,0,,
+2026-12-18T17:01,2026-12-19 05:00,CS2,eXTREMESLAND,d,1,BC.Game Esports,6yuBoJlbl,BC.Game Esports,0.7584,0,,
+2026-12-18T17:01,2026-12-19 09:00,CS2,United21,d,3,Esport Academy Copenhagen,TheChampionGG,Esport Academy Copenhagen,0.7007,0,,
+2026-12-18T17:01,2026-12-19 09:00,CS2,European Pro League,d,3,GenOne,Nice Try,GenOne,0.5205,0,,
+2026-12-18T17:01,2026-12-19 11:30,CS2,United21,d,3,Passion Academy,Fortress,Fortress,0.5323,0,,
+2026-12-18T17:01,2026-12-19 11:30,CS2,European Pro League,d,3,FORZE Reload,Fire Flux Esports,FORZE Reload,0.6398,0,,
+2026-12-18T17:01,2026-12-19 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,FUT Esports,Eintracht Frankfurt,0.5607,0,,
