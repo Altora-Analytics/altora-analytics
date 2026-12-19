@@ -385,7 +385,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T17:01,2026-12-19 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,FUT Esports,Eintracht Frankfurt,0.5607,0,,
 2026-12-19T08:55,2026-12-19 12:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6688,0,,
 2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,B8,HOTU,HOTU,0.5322,0,,
-2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,STATE,WBT,STATE,0.6196,0,,
+2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,STATE,WBT,STATE,0.6196,1,2,0-2
 2026-12-19T08:55,2026-12-19 13:00,CS2,Epicbet Open,d,3,HAVU,MASONIC,HAVU,0.5489,0,,
 2026-12-19T08:55,2026-12-19 13:00,CS2,Svenska Cupen,d,3,Kappa Bar,EYEBALLERS,EYEBALLERS,0.7923,0,,
 2026-12-19T08:55,2026-12-19 15:30,CS2,DraculaN,c,3,Inner Circle Esports,Heroic,Heroic,0.6586,0,,
