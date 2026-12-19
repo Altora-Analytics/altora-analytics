@@ -380,14 +380,14 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T17:01,2026-12-19 05:00,CS2,eXTREMESLAND,d,1,BC.Game Esports,6yuBoJlbl,BC.Game Esports,0.7584,1,1,1-0
 2026-12-18T17:01,2026-12-19 09:00,CS2,United21,d,3,Esport Academy Copenhagen,TheChampionGG,Esport Academy Copenhagen,0.7007,1,1,2-0
 2026-12-18T17:01,2026-12-19 09:00,CS2,European Pro League,d,3,GenOne,Nice Try,GenOne,0.5205,1,2,0-2
-2026-12-18T17:01,2026-12-19 11:30,CS2,United21,d,3,Passion Academy,Fortress,Fortress,0.5323,0,,
-2026-12-18T17:01,2026-12-19 11:30,CS2,European Pro League,d,3,FORZE Reload,Fire Flux Esports,FORZE Reload,0.6398,0,,
-2026-12-18T17:01,2026-12-19 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,FUT Esports,Eintracht Frankfurt,0.5607,0,,
-2026-12-19T08:55,2026-12-19 12:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6688,0,,
-2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,B8,HOTU,HOTU,0.5322,0,,
+2026-12-18T17:01,2026-12-19 11:30,CS2,United21,d,3,Passion Academy,Fortress,Fortress,0.5323,1,2,1-2
+2026-12-18T17:01,2026-12-19 11:30,CS2,European Pro League,d,3,FORZE Reload,Fire Flux Esports,FORZE Reload,0.6398,1,2,0-2
+2026-12-18T17:01,2026-12-19 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,FUT Esports,Eintracht Frankfurt,0.5607,1,1,2-0
+2026-12-19T08:55,2026-12-19 12:00,CS2,Roman Imperium Cup,c,3,WBT Academy,BIG Academy,WBT Academy,0.6688,1,2,0-2
+2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,B8,HOTU,HOTU,0.5322,1,1,2-1
 2026-12-19T08:55,2026-12-19 12:00,CS2,DraculaN,c,3,STATE,WBT,STATE,0.6196,1,2,0-2
-2026-12-19T08:55,2026-12-19 13:00,CS2,Epicbet Open,d,3,HAVU,MASONIC,HAVU,0.5489,0,,
-2026-12-19T08:55,2026-12-19 13:00,CS2,Svenska Cupen,d,3,Kappa Bar,EYEBALLERS,EYEBALLERS,0.7923,0,,
+2026-12-19T08:55,2026-12-19 13:00,CS2,Epicbet Open,d,3,HAVU,MASONIC,HAVU,0.5489,1,1,2-1
+2026-12-19T08:55,2026-12-19 13:00,CS2,Svenska Cupen,d,3,Kappa Bar,EYEBALLERS,EYEBALLERS,0.7923,1,2,0-2
 2026-12-19T08:55,2026-12-19 15:30,CS2,DraculaN,c,3,Inner Circle Esports,Heroic,Heroic,0.6586,0,,
 2026-12-19T08:55,2026-12-19 17:00,CS2,Svenska Cupen,d,5,Johnny Speeds,Alliance,Alliance,0.6885,0,,
 2026-12-19T08:55,2026-12-19 18:30,CS2,ESEA,d,3,TrafficPills Esports,TTG Esports,TTG Esports,0.6479,0,,
