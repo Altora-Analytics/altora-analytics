@@ -394,7 +394,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-19T08:55,2026-12-19 18:30,CS2,ESEA,d,3,Falcons Force,VP.Prodigy,Falcons Force,0.5137,1,1,2-1
 2026-12-19T08:55,2026-12-20 03:00,CS2,IESF World Championship,d,3,Mongolia,Romania,Romania,0.7521,0,,
 2026-12-19T08:55,2026-12-19 16:00,Valorant,Project Blender,c,3,Team Liquid,Gentle Mates,Team Liquid,0.5894,1,2,1-2
-2026-12-19T08:55,2026-12-19 20:00,Valorant,SEN City Classic,c,3,Fnatic,LOUD,Fnatic,0.5605,0,,
+2026-12-19T08:55,2026-12-19 20:00,Valorant,SEN City Classic,c,3,Fnatic,LOUD,Fnatic,0.5605,1,1,2-1
 2026-12-19T08:55,2026-12-19 22:30,Valorant,SEN City Classic,c,3,Sentinels,Fnatic,Fnatic,0.5538,0,,
 2026-12-19T08:55,2026-12-20 01:00,Valorant,SEN City Classic,c,3,LOUD,100 Thieves,100 Thieves,0.5391,0,,
 2026-12-19T08:55,2026-12-20 03:30,Valorant,SEN City Classic,c,3,Sentinels,100 Thieves,100 Thieves,0.5677,0,,
