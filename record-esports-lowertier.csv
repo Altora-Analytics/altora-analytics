@@ -378,8 +378,8 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,HOTU,BBL,HOTU,0.7031,1,1,2-1
 2026-12-18T17:01,2026-12-18 19:00,CS2,DraculaN,c,3,Envy,WBT,WBT,0.5367,1,2,0-2
 2026-12-18T17:01,2026-12-19 05:00,CS2,eXTREMESLAND,d,1,BC.Game Esports,6yuBoJlbl,BC.Game Esports,0.7584,1,1,1-0
-2026-12-18T17:01,2026-12-19 09:00,CS2,United21,d,3,Esport Academy Copenhagen,TheChampionGG,Esport Academy Copenhagen,0.7007,0,,
-2026-12-18T17:01,2026-12-19 09:00,CS2,European Pro League,d,3,GenOne,Nice Try,GenOne,0.5205,0,,
+2026-12-18T17:01,2026-12-19 09:00,CS2,United21,d,3,Esport Academy Copenhagen,TheChampionGG,Esport Academy Copenhagen,0.7007,1,1,2-0
+2026-12-18T17:01,2026-12-19 09:00,CS2,European Pro League,d,3,GenOne,Nice Try,GenOne,0.5205,1,2,0-2
 2026-12-18T17:01,2026-12-19 11:30,CS2,United21,d,3,Passion Academy,Fortress,Fortress,0.5323,0,,
 2026-12-18T17:01,2026-12-19 11:30,CS2,European Pro League,d,3,FORZE Reload,Fire Flux Esports,FORZE Reload,0.6398,0,,
 2026-12-18T17:01,2026-12-19 13:00,Valorant,Project Blender,c,3,Eintracht Frankfurt,FUT Esports,Eintracht Frankfurt,0.5607,0,,
