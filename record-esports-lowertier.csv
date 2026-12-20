@@ -399,7 +399,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-19T08:55,2026-12-20 01:00,Valorant,SEN City Classic,c,3,LOUD,100 Thieves,100 Thieves,0.5391,1,2,0-2
 2026-12-19T08:55,2026-12-20 03:30,Valorant,SEN City Classic,c,3,Sentinels,100 Thieves,100 Thieves,0.5677,1,2,0-2
 2026-12-19T17:01,2026-12-19 19:00,CS2,DraculaN,c,3,B8,WBT,B8,0.7648,1,1,2-0
-2026-12-19T17:01,2026-12-20 07:00,CS2,eXTREMESLAND,d,3,FlyQuest,BC.Game Esports,FlyQuest,0.7473,0,,
+2026-12-19T17:01,2026-12-20 07:00,CS2,eXTREMESLAND,d,3,FlyQuest,BC.Game Esports,FlyQuest,0.7473,1,2,0-2
 2026-12-19T17:01,2026-12-20 11:30,CS2,European Pro League,d,3,NAVI Junior,QUAZAR,QUAZAR,0.6332,0,,
 2026-12-20T08:55,2026-12-20 14:00,CS2,DraculaN,c,3,Inner Circle Esports,B8,B8,0.6024,0,,
 2026-12-20T08:55,2026-12-20 18:30,CS2,ESEA,d,3,Falcons Force,TTG Esports,TTG Esports,0.625,0,,
