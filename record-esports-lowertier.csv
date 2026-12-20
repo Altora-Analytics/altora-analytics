@@ -310,7 +310,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-16T08:55,2026-12-16 21:00,CS2,Roman Imperium Cup,d,1,ABT Esports,SemperFi Esports,SemperFi Esports,0.7509,1,1,1-0
 2026-12-16T08:55,2026-12-16 21:00,CS2,Roman Imperium Cup,d,1,Rebels Gaming,FC Famalicão Esports,Rebels Gaming,0.804,1,2,0-1
 2026-12-16T08:55,2026-12-16 22:00,CS2,ESL Challenger League,c,3,DENDELE CS,Turma do Pagode,DENDELE CS,0.7423,1,1,2-0
-2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,EMPIRE,Chicken Coop Esports,Chicken Coop Esports,0.6397,0,,
+2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,EMPIRE,Chicken Coop Esports,Chicken Coop Esports,0.6397,1,expired,
 2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,Marsborne,Iowa Stormboar,Marsborne,0.7787,1,1,2-1
 2026-12-16T08:55,2026-12-16 23:30,CS2,NSTLGA League,d,3,Without a Roof,Detonate,Without a Roof,0.6221,1,1,2-0
 2026-12-16T08:55,2026-12-17 02:00,CS2,ESL Challenger League,c,3,Voca,Chicken Coop Esports,Voca,0.8204,1,1,2-0
@@ -402,7 +402,7 @@ logged_at,start,title,league,tier,bo,p1,p2,model_fav,fav_prob,settled,winner,act
 2026-12-19T17:01,2026-12-20 07:00,CS2,eXTREMESLAND,d,3,FlyQuest,BC.Game Esports,FlyQuest,0.7473,1,2,0-2
 2026-12-19T17:01,2026-12-20 11:30,CS2,European Pro League,d,3,NAVI Junior,QUAZAR,QUAZAR,0.6332,1,1,2-1
 2026-12-20T08:55,2026-12-20 14:00,CS2,DraculaN,c,3,Inner Circle Esports,B8,B8,0.6024,1,2,1-2
-2026-12-20T08:55,2026-12-20 18:30,CS2,ESEA,d,3,Falcons Force,TTG Esports,TTG Esports,0.625,0,,
+2026-12-20T08:55,2026-12-20 18:30,CS2,ESEA,d,3,Falcons Force,TTG Esports,TTG Esports,0.625,1,1,2-1
 2026-12-20T08:55,2026-12-21 01:30,CS2,ESEA,d,3,Marsborne,FarmVille,Marsborne,0.8062,0,,
 2026-12-20T08:55,2026-12-20 16:00,Valorant,Project Blender,c,5,Gentle Mates,Eintracht Frankfurt,Eintracht Frankfurt,0.5586,1,1,3-1
 2026-12-20T08:55,2026-12-20 17:30,Valorant,Spike Series,d,3,Misa Esports,Fire Flux Esports,Misa Esports,0.5807,1,1,2-0
