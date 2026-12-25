@@ -1,12 +1,22 @@
 date,favourite,opponent,model_prob,market_prob,result
 2026-12-25,Aryna Sabalenka,Naomi Osaka,0.625,0.611,W
+2026-12-25,Iga Swiatek,Jasmine Paolini,0.791,0.769,W
 2026-12-25,Andreea Prisacariu,Lucie Pawlak,0.579,0.572,W
 2026-12-25,Ilay Yoruk,Beatris Spasova,0.843,0.805,W
 2026-12-25,Filip Jianu,Dragos Madaras,0.615,0.608,W
 2026-12-25,Nikita Mashtakov,Ali Yazdani,0.717,0.704,W
 2026-12-25,Heorhii Shylov,Daniil Stepanov,0.899,0.837,W
+2026-12-25,Adelina Lacinova,Duru Soke,0.615,0.591,W
 2026-12-25,Dmitry Popko,Arda Azkara,0.838,0.795,W
 2026-12-25,Sara Balan,Valeria Garnevska,0.783,0.759,W
+2026-12-25,Roan Jones,Amir Omarkhanov,0.556,0.562,W
+2026-12-25,Arvid Nordquist,Yassine Smiej,0.787,0.766,W
+2026-12-25,Ada Kumru,Valeriia Artemeva,0.644,0.651,W
+2026-12-25,Amarni Banks,Ma Ruoxi,0.861,0.815,W
+2026-12-25,Sophia Biolay,Sarah Boussaffir,0.879,0.825,W
+2026-12-25,Gala Ivanovic,Georgina Hays,0.894,0.861,W
+2026-12-25,Kris Van Wyk,Ammar Elamin,0.705,0.673,L
+2026-12-25,Pyotr Nesterov,Kylian Collignon,0.956,0.932,W
 2026-12-24,Valeriia Artemeva,Dominika Podhajecka,0.753,0.743,W
 2026-12-24,Yasmin Ezzat,Barbora Michalkova,0.848,0.836,W
 2026-12-24,Andreea Prisacariu,Anna Kartseva,0.773,0.733,W
