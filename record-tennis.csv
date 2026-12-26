@@ -1,4 +1,9 @@
 date,favourite,opponent,model_prob,market_prob,result
+2026-12-26,Aryna Sabalenka,Elena Rybakina,0.569,0.552,W
+2026-12-26,Ella Seidel,Victoria Milovanova,0.731,0.710,L
+2026-12-26,Sahaja Yamalapalli,Franziska Sziedat,0.776,0.784,W
+2026-12-26,Adelina Lacinova,Andreea Prisacariu,0.630,0.620,L
+2026-12-26,Nikita Mashtakov,Heorhii Shylov,0.836,0.825,W
 2026-12-25,Aryna Sabalenka,Naomi Osaka,0.625,0.611,W
 2026-12-25,Iga Swiatek,Jasmine Paolini,0.791,0.769,W
 2026-12-25,Andreea Prisacariu,Lucie Pawlak,0.579,0.572,W
