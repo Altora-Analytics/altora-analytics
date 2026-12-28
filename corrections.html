@@ -2,16 +2,6 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Altora Analytics corrections policy: we never delete a prediction. When one was produced from faulty data we say so here, in public, and the row stays on the record.">
 <title>Corrections | Altora Analytics</title>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Altora Analytics">
-<meta property="og:title" content="Corrections | Altora Analytics">
-<meta property="og:description" content="Altora Analytics corrections policy: we never delete a prediction. When one was produced from faulty data we say so here, in public, and the row stays on the record.">
-<meta property="og:url" content="https://altoraanalytics.com/corrections.html">
-<meta property="og:image" content="https://altoraanalytics.com/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://altoraanalytics.com/assets/og.png">
 <style>
   :root{--ink:#0b1220;--panel:#0e1626;--line:#22314a;--white:#f4f7fb;--steel:#c3cdd9;
         --muted:#8493a8;--gold:#e8b84b;--green:#5bc88d;--red:#e25e54}
@@ -77,11 +67,21 @@
 
   <section>
     <h2>Record</h2>
-    <p><b>14</b> corrections published ·
+    <p><b>15</b> corrections published ·
     <b>0</b> resulting in any exclusion from headline statistics ·
     <b>0</b> predictions deleted, since day one.</p>
   </section>
 
+  <article>
+    <div class="top"><span class="dt">2026-12-28</span>
+      <span class="tag ann">Annotated, still counted</span></div>
+    <h3>We said our football model used no betting odds, and it did</h3>
+    <p class="sp">Football</p>
+    <p><b>What happened.</b> From 29 August 2026 our board page said the football model &quot;carries no odds features at all&quot;, and some of our social captions said it was built &quot;without a single odds feature&quot;. That was wrong. When we removed bookmaker prices from our correct-score model in August 2026, we searched for them by name and missed nine inputs. They are bookmaker prices for match result, over/under 2.5 goals and both teams to score, converted into percentages. We found them on 28 December 2026 while checking which inputs drive the model.</p>
+    <p><b>Why it matters.</b> The correct-score model supplies most of every football percentage we publish: 80% of match result, 65% of over/under 2.5 and 85% of both teams to score. The nine inputs carry roughly 6% to 9% of the influence inside that model, alongside more than 300 football inputs. So our football percentages were never fully independent of the betting market, and we told readers they were.</p>
+    <p><b>What we did.</b> Wording corrected. No published pick, percentage or result has been changed or removed, because each one is what the model said at the time.</p>
+    <p class="fix"><b>Fixed.</b> The wording was corrected on the board page and in our caption templates on 28 December 2026. We are now testing the same model with the nine inputs removed, and we will add the result here. <a href="board.html">Read the detail</a></p>
+  </article>
   <article>
     <div class="top"><span class="dt">2026-12-05</span>
       <span class="tag ann">Annotated, still counted</span></div>
