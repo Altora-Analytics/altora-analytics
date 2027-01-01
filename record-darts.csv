@@ -1,4 +1,6 @@
 date,favourite,opponent,model_prob,market_prob,result
+2027-01-01,Ryan Joyce,Alan Soutar,0.505,0.487,W
+2027-01-01,Gary Anderson,Ross Smith,0.548,0.578,L
 2026-12-30,Alan Soutar,Cam Crabtree,0.624,0.611,W
 2026-12-30,Martin Schindler,Andrew Gilding,0.725,0.705,L
 2026-12-30,Gary Anderson,Daryl Gurney,0.804,0.809,W
