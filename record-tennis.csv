@@ -1,15 +1,26 @@
 date,favourite,opponent,model_prob,market_prob,result
 2027-01-02,Clara Tauson,Elisabetta Cocciaretto,0.594,0.603,W
+2027-01-02,Holger Rune,Flavio Cobolli,0.577,0.580,W
 2027-01-02,Olivia Gadecki,Noma Noha Akugue,0.681,0.657,L
 2027-01-02,Aliaksandra Sasnovich,Lizette Cabrera,0.913,0.894,W
+2027-01-02,Rebecca Sramkova,Lucia Bronzetti,0.611,0.615,L
 2027-01-02,Robin Montgomery,Nadia Podoroska,0.662,0.650,L
 2027-01-02,Oksana Selekhmeteva,Monique Barry,0.970,0.914,W
 2027-01-02,Sara Sorribes Tormo,Lisa Pigato,0.505,0.505,L
 2027-01-02,Robert Strombachs,Manas Dhamne,0.594,0.608,L
+2027-01-02,Moez Echargui,Aziz Dougaz,0.527,0.518,W
 2027-01-02,Soonwoo Kwon,Henrique Rocha,0.669,0.659,L
 2027-01-02,Max Purcell,Marco Trungelliti,0.644,0.647,W
 2027-01-02,Toby Samuel,Stefano Travaglia,0.727,0.724,L
 2027-01-02,Jacob Fearnley,Alexandre Muller,0.739,0.730,W
+2027-01-02,Grigor Dimitrov,Zachary Svajda,0.550,0.551,W
+2027-01-02,Benjamin Bonzi,Aidan Mayo,0.674,0.653,W
+2027-01-02,Lloyd Harris,Dane Sweeny,0.651,0.648,W
+2027-01-02,Otto Virtanen,Borna Gojo,0.564,0.576,W
+2027-01-02,Nishesh Basavareddy,Sho Shimabukuro,0.764,0.751,W
+2027-01-02,Ethan Quinn,Casey Hoole,0.724,0.704,W
+2027-01-02,Sahaja Yamalapalli,Ekaterina Yashina,0.911,0.878,W
+2027-01-02,Maria Sakkari,Laura Samson,0.811,0.803,W
 2027-01-02,Arthur Fils,Arthur Fery,0.808,0.790,VOID
 2027-01-02,Linda Noskova,Maria Sakkari,0.602,0.598,VOID
 2027-01-01,Dino Prizmic,Aleksandr Shevchenko,0.603,0.609,W
