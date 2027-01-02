@@ -1,4 +1,16 @@
 date,favourite,opponent,model_prob,market_prob,result
+2027-01-02,Clara Tauson,Elisabetta Cocciaretto,0.594,0.603,W
+2027-01-02,Olivia Gadecki,Noma Noha Akugue,0.681,0.657,L
+2027-01-02,Aliaksandra Sasnovich,Lizette Cabrera,0.913,0.894,W
+2027-01-02,Robin Montgomery,Nadia Podoroska,0.662,0.650,L
+2027-01-02,Oksana Selekhmeteva,Monique Barry,0.970,0.914,W
+2027-01-02,Sara Sorribes Tormo,Lisa Pigato,0.505,0.505,L
+2027-01-02,Robert Strombachs,Manas Dhamne,0.594,0.608,L
+2027-01-02,Soonwoo Kwon,Henrique Rocha,0.669,0.659,L
+2027-01-02,Max Purcell,Marco Trungelliti,0.644,0.647,W
+2027-01-02,Toby Samuel,Stefano Travaglia,0.727,0.724,L
+2027-01-02,Jacob Fearnley,Alexandre Muller,0.739,0.730,W
+2027-01-02,Arthur Fils,Arthur Fery,0.808,0.790,VOID
 2027-01-02,Linda Noskova,Maria Sakkari,0.602,0.598,VOID
 2027-01-01,Dino Prizmic,Aleksandr Shevchenko,0.603,0.609,W
 2027-01-01,Yulia Putintseva,Donna Vekic,0.564,0.570,W
@@ -16,11 +28,17 @@ date,favourite,opponent,model_prob,market_prob,result
 2027-01-01,Astrid Cirotte,Ke Ren,0.802,0.762,W
 2027-01-01,Amarni Banks,Eva Zabolotnaia,0.941,0.914,W
 2027-01-01,Amir Omarkhanov,Toufik Sahtali,0.614,0.595,L
+2027-01-01,Emma Raducanu,Diane Parry,0.639,0.645,W
 2027-01-01,Ada Kumru,Ma Ruoxi,0.778,0.748,W
 2027-01-01,Branko Djuric,Kirill Kivattsev,0.817,0.768,L
 2027-01-01,Tiago Pereira,Ryan Nijboer,0.509,0.512,W
 2027-01-01,Sandro Kopp,Ivan Gakhov,0.526,0.535,L
 2027-01-01,Calvin Hemery,Alex Marti Pujolras,0.531,0.539,W
+2027-01-01,Anna Siskova,Anna-Lena Friedsam,0.587,0.587,W
+2027-01-01,Mary Stoiana,Ekaterine Gorgodze,0.814,0.783,W
+2027-01-01,Elizabeth Mandlik,Veronika Erjavec,0.583,0.577,W
+2027-01-01,Mai Hontama,Irene Burillo,0.777,0.730,W
+2027-01-01,Yeonwoo Ku,Julia Grabher,0.587,0.591,W
 2026-12-31,Amarni Banks,Charlotte Pikkaart,0.963,0.947,W
 2026-12-31,Jiangxue Han,Eva Zabolotnaia,0.907,0.856,L
 2026-12-31,Louna Zoppas,Ke Ren,0.617,0.610,L
