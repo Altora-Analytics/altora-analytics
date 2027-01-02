@@ -1,6 +1,8 @@
 date,favourite,opponent,model_prob,market_prob,result
 2027-01-02,Clara Tauson,Elisabetta Cocciaretto,0.594,0.603,W
 2027-01-02,Holger Rune,Flavio Cobolli,0.577,0.580,W
+2027-01-02,Jiri Lehecka,Stefanos Tsitsipas,0.623,0.610,W
+2027-01-02,Coco Gauff,Yulia Putintseva,0.902,0.880,W
 2027-01-02,Olivia Gadecki,Noma Noha Akugue,0.681,0.657,L
 2027-01-02,Aliaksandra Sasnovich,Lizette Cabrera,0.913,0.894,W
 2027-01-02,Rebecca Sramkova,Lucia Bronzetti,0.611,0.615,L
@@ -16,10 +18,13 @@ date,favourite,opponent,model_prob,market_prob,result
 2027-01-02,Grigor Dimitrov,Zachary Svajda,0.550,0.551,W
 2027-01-02,Benjamin Bonzi,Aidan Mayo,0.674,0.653,W
 2027-01-02,Lloyd Harris,Dane Sweeny,0.651,0.648,W
+2027-01-02,Titouan Droguet,Philip Sekulic,0.766,0.755,W
 2027-01-02,Otto Virtanen,Borna Gojo,0.564,0.576,W
 2027-01-02,Nishesh Basavareddy,Sho Shimabukuro,0.764,0.751,W
 2027-01-02,Ethan Quinn,Casey Hoole,0.724,0.704,W
 2027-01-02,Sahaja Yamalapalli,Ekaterina Yashina,0.911,0.878,W
+2027-01-02,Maria Golovina,Shrivalli Bhamidipaty,0.644,0.633,W
+2027-01-02,Kasra Rahmani,Gabriele Bosio,0.855,0.796,L
 2027-01-02,Maria Sakkari,Laura Samson,0.811,0.803,W
 2027-01-02,Arthur Fils,Arthur Fery,0.808,0.790,VOID
 2027-01-02,Linda Noskova,Maria Sakkari,0.602,0.598,VOID
